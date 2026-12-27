@@ -2,7 +2,7 @@
 id: contact-support
 title: Contact & Support
 sidebar_position: 3
-description: Contact 4SCH support team. Get help with technical issues, submit tickets, emergency contact information, and escalation procedures.
+description: How to contact the 4SCH support team, and what to have ready so we can help you quickly.
 keywords: [contact support, help desk, technical support, submit ticket, customer service, emergency contact, 4SCH support team]
 ---
 
@@ -27,9 +27,8 @@ Want to register your school? Visit [www.4sch.com](https://www.4sch.com) to get 
 ## Getting Support by Role
 
 ### School Administrators
-- Contact your 4SCH success manager directly
-- Submit a ticket via **Admin Console → Support**
-- For urgent issues, use the emergency contact listed in **Admin Console → Support → On-call**
+- Open **Support** in the menu to see your 4SCH contact person
+- Or write to our support email address above
 
 ### Teachers, Parents & Students
 1. **First:** Reach out to your school office—they can help with most issues
@@ -54,7 +53,6 @@ Want to register your school? Visit [www.4sch.com](https://www.4sch.com) to get 
 - How-to questions
 - Best practices
 - Feature walkthroughs
-- Workshop requests
 
 ## Response Times
 
@@ -103,40 +101,8 @@ Before reaching out, check if these resources can help:
 We're always improving! Share your thoughts:
 
 - **Feature Requests:** Email support@ng.4sch.com with "Feature Request" in the subject
-- **Bug Reports:** Use the in-app feedback button or email us
+- **Bug Reports:** Email support@ng.4sch.com with a screenshot
 - **Compliments:** We love hearing what's working well!
-
----
-
-## Appendix: Data Import Templates
-
-Need to import data? Use the built-in templates from **Admin Console → Import**.
-
-### Typical CSV Headers
-
-**Students:**
-```
-student_id, first_name, last_name, class, section, date_of_birth, guardian_email
-```
-
-**Staff:**
-```
-staff_id, first_name, last_name, email, role, subject
-```
-
-**Subjects:**
-```
-subject_code, subject_name, class, elective
-```
-
-**Enrollments:**
-```
-student_id, class, section, session, term
-```
-
-:::tip
-Download the template from the import section to ensure your CSV matches our format exactly.
-:::
 
 ---
 

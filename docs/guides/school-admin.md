@@ -1,1174 +1,231 @@
 ---
 id: school-admin
 title: School Administrator Guide
-description: Complete guide for school administrators managing 4SCH. Learn how to set up classes, manage fees, create timetables, enroll students, and configure your Nigerian school management system.
+description: How School Admins set up and run a school in 4SCH, from classes and people to fees, exams and settings.
 keywords: [school administration, school management system, Nigerian schools, student enrollment, fee management, timetable creation, academic sessions, 4SCH admin guide, school software Nigeria]
 sidebar_position: 1
 ---
 
-import Screenshot from '@site/src/components/Screenshot';
-import Link from '@docusaurus/Link';
-import TOCInline from '@theme/TOCInline';
-import CardGrid from '@site/src/components/CardGrid';
-import DashboardIcon from '@site/src/components/icons/Dashboard';
-import AcademicIcon from '@site/src/components/icons/Academic';
-import UsersIcon from '@site/src/components/icons/Users';
-import FinanceIcon from '@site/src/components/icons/Finance';
-import ReportsIcon from '@site/src/components/icons/Reports';
-import SecurityIcon from '@site/src/components/icons/Security';
+# School Admin Guide
 
-# School Administrator Guide
+This guide follows the menu you see when you sign in to the website as **School Admin**. Each section is short and links to a full page when there is one.
 
-Welcome! As a school administrator, you have complete control over your school's 4SCH system. This comprehensive guide will walk you through setting up and managing all aspects of your school management system.
-
-:::info Who is this guide for?
-This guide is specifically for **School Administrators** who manage the school system through the **web-based admin panel**. If you're a teacher or staff member, see the <Link to="/guides/teacher-guide">Teacher Guide</Link> or <Link to="/guides/non-teaching-staff-guide">Staff Guide</Link>.
-:::
-
-<Screenshot
-  src="/img/screens/admin/admin-dashboard.svg"
-  alt="School Admin Dashboard"
-  caption="School Admin Dashboard - Your command center"
-/>
-
-## Quick Navigation
-
-<CardGrid
-  cards={[
-    { to: '#initial-setup', title: 'Initial Setup', description: 'First-time configuration', icon: <DashboardIcon /> },
-    { to: '#academic-management', title: 'Academic Setup', description: 'Sessions, classes, subjects', icon: <AcademicIcon /> },
-    { to: '#user-management', title: 'User Management', description: 'Students, teachers, staff', icon: <UsersIcon /> },
-    { to: '#fee-management', title: 'Fee Management', description: 'Structure, invoices, payments', icon: <FinanceIcon /> },
-    { to: '#reports-analytics', title: 'Reports & Analytics', description: 'Insights and exports', icon: <ReportsIcon /> },
-    { to: '#system-settings', title: 'System Settings', description: 'Configuration and security', icon: <SecurityIcon /> },
-  ]}
-/>
-
----
-
-## <span className="heading-icon"><DashboardIcon size={18} /></span> Getting Started {#initial-setup}
-
-### First Login
-
-When you first access the admin panel:
-
-1. Navigate to your school's admin URL (e.g., `https://yourschool.4sch.com/admin`)
-2. Enter your **Admin Email** and **Password**
-3. Click **Login**
-
-:::note Verifying your email
-Before your very first sign-in, 4SCH sends a one-time **Verify Email** message to your admin address. Click the link in that email and you'll land on a friendly success page with a brief countdown — you're then automatically signed in and taken to your dashboard. The link still works if you've closed your browser since the email arrived. If you can't find the message, check your Spam / Junk folder.
-:::
-
-:::tip Security Best Practice
-Change your default password immediately after first login. Go to **Profile → Change Password**.
-:::
-
-### Understanding the Admin Dashboard
-
-Your dashboard provides a complete overview of your school's key metrics and recent activity at a glance.
-
-**Key Features:**
-- Student and teacher statistics
-- Fee collection status (fully paid, partially paid, unpaid)
-- Upcoming holidays and recent announcements
-- Quick actions and shortcuts
-
-:::tip Detailed Dashboard Guide
-For a comprehensive guide on using the dashboard, understanding all metrics, filtering data, and exporting reports, see the [Admin Dashboard & Analytics Guide](admin-dashboard-analytics.md).
+:::note Your menu may look different
+Some menu items appear only if your plan includes them, or if your role has permission. If something is missing, check **Subscription & Plans** first, then **Role & Permission**.
 :::
 
 ---
 
-## <span className="heading-icon"><AcademicIcon size={18} /></span> Academic Management {#academic-management}
+## Signing In
 
-<!-- Anchor for "academic setup" links -->
-<a id="academic-setup"></a>
+1. Go to [ng.4sch.com](https://ng.4sch.com) and click **Login**
+2. Enter your email address, your password and your **School Code**
+3. Click **Sign in**
 
-### Setting Up Academic Sessions
+If you forgot your password, click **Forgot password?** and follow the link in the email. With **Two Factor Verification** switched on for your account, you also enter a code we send by email.
 
-Academic sessions represent school years (e.g., 2024-2025).
-
-**To create a new session:**
-
-1. Go to **Academics → Session Years**
-2. Click **Add New Session**
-3. Fill in:
-   - **Session Name**: e.g., "2024-2025"
-   - **Start Date**: First day of school
-   - **End Date**: Last day of school
-   - **Default Session**: Check if this is the current active session
-4. Click **Save**
-
-:::caution Important
-Only one session can be marked as "default" (active). This is the session students and teachers see.
-:::
-
-### Creating Classes and Sections
-
-Classes represent grade levels (e.g., Class 10), and sections are divisions within a class (e.g., 10-A, 10-B).
-
-**Step 1: Create Classes**
-
-1. Go to **Academics → Classes**
-2. Click **Add New Class**
-3. Enter:
-   - **Class Name**: e.g., "Class 10"
-   - **Medium**: Language of instruction (e.g., English)
-4. Click **Save**
-
-**Step 2: Add Sections**
-
-1. Select the class you just created
-2. Click **Add Section**
-3. Enter:
-   - **Section Name**: e.g., "A", "B", "Science", "Commerce"
-   - **Capacity**: Maximum students (optional)
-4. Click **Save**
-
-### Setting Up Subjects
-
-Subjects are the courses taught in your school.
-
-**To add subjects:**
-
-1. Go to **Academics → Subjects**
-2. Click **Add New Subject**
-3. Fill in:
-   - **Subject Name**: e.g., "Mathematics", "English"
-   - **Subject Code**: e.g., "MATH101"
-   - **Type**: Core or Elective
-4. Click **Save**
-
-**Assigning Subjects to Classes:**
-
-1. Go to **Academics → Class Subjects**
-2. Select a class and section
-3. Choose subjects from the list
-4. Assign teachers to each subject (see [Teacher-Subject Assignment Guide](teacher-subject-assignment.md))
-5. Click **Save**
-
-### Syllabus Pattern Management
-
-:::tip New in v1.9.2
-Organize and structure curriculum content with pattern-based syllabus organization for better academic planning.
-:::
-
-**Creating Syllabus Patterns:**
-
-1. Open the sidebar and navigate to **Academics → Class → Syllabus**
-
-   :::note Where to Find Syllabus
-   Syllabus is grouped under the **Class** menu (within the **Academics** section).
-   It appears between **Class** and **Class Subject** in the sidebar.
-   :::
-
-2. Click **Add Syllabus**
-3. Configure:
-   - **Class**: Select the class
-   - **Subject**: Choose the subject
-   - **Title**: Enter syllabus title (auto-populated as "Class - Subject")
-   - **Status**: Set as Active or Inactive
-4. Click **Submit**
-
-:::tip Permissions Required
-The Syllabus management requires the `syllabus-list` permission.
-For schools created before v1.9.2 that don't see the Syllabus menu link,
-your administrator must run the syllabus permissions backfill migration to grant
-the required permissions to the School Admin role.
-:::
-
-**Benefits:**
-- Standardize curriculum structure across classes
-- Link lessons and topics to specific syllabus patterns
-- Track syllabus completion progress
-- Generate syllabus-based reports
-- Ensure consistency in curriculum delivery
-
-### Creating Timetables
-
-**To create a class timetable:**
-
-1. Go to **Academics → Timetable**
-2. Select **Class**, **Section**, and **Session**
-3. Click **Create Timetable**
-4. For each day:
-   - Add time slots (e.g., 9:00 AM - 10:00 AM)
-   - Assign subject and teacher
-   - Add room/venue (optional)
-5. Click **Save Timetable**
-
-:::tip Time-Saving Feature
-Use the **Copy Timetable** feature to duplicate a similar class's schedule and modify it.
-:::
-
-**Timetable Validation & Conflicts:**
-
-The system checks for:
-- **Teacher double-booking**: A teacher can't be scheduled for two classes at the same time
-- **Classroom conflicts**: If room assignments are used, same room can't be used simultaneously
-- **Time slot overlaps**: Ensure start/end times don't conflict
-
-If you encounter conflicts, review teacher assignments or adjust time slots.
-
-### Managing Exams
-
-**Creating Exam Schedules:**
-
-1. Go to **Exams → Exam Types**
-2. Add exam types (e.g., Mid-Term, Final, Monthly Test)
-3. Go to **Exams → Create Exam**
-4. Fill in:
-   - **Exam Name**: e.g., "Mid-Term Exam - Term 1"
-   - **Session** and **Class**
-   - **Start Date** and **End Date**
-5. Click **Save**
-
-**Publishing Exam Timetable:**
-
-1. Select the exam
-2. Click **Add Timetable**
-3. For each subject:
-   - **Date** and **Time**
-   - **Duration**
-   - **Total Marks**
-   - **Passing Marks**
-   - **Venue/Room**
-4. Click **Publish Timetable**
-
-#### Offline Exam Marks with Draft and Publish
-
-:::tip New in v1.9.2
-Offline exam marks now support **Draft and Publish** workflow for better control over marks release and enhanced security for online exams.
-:::
-
-**Using Draft and Publish for Offline Exam Marks:**
-
-1. Go to **Exams → Upload Marks**
-2. Select class, exam, and subject
-3. Choose **Status**:
-   - **Draft**: Save marks without making them visible to students/parents
-   - **Published**: Make marks visible to students and parents
-4. Enter marks for each student
-5. Click **Submit**
-
-**Benefits of Draft Status:**
-- Review and verify marks before publication
-- Collaborative marking with multiple teachers
-- Correct errors before students see results
-- Control timing of results release
-- Maintain academic integrity
-
-**Security Enhancements:**
-- Online exams now include screen recording and screenshot protection
-- Fee payment screens include screenshot protection
-- Enhanced data security during sensitive operations
-
-For detailed exam workflows, see:
-- [Online Exams Guide](/guides/online-exams)
-- [Offline Exams Guide](/guides/offline-exams)
-- [Exams Master Index](/guides/exams-master-index)
+At the top of every page you can search for any page or setting, change the session year and term you are viewing, choose the language, and switch between light and dark mode.
 
 ---
 
-## <span className="heading-icon"><UsersIcon size={18} /></span> User Management {#user-management}
+## Setting Up a New School
 
-### Adding Students
+Do these steps in order. Each one needs the one before it.
 
-**Single Student Admission:**
+| Step | Where | What to do |
+|---|---|---|
+| 1 | **System Settings → General Settings** | Enter the school's name, contacts, logo and time zone |
+| 2 | **System Settings → Session Year** | Create the school year and make it the default |
+| 3 | **Academics → Medium, Section, Shift, Stream, Semester** | Create the building blocks you need |
+| 4 | **Academics → Subject** | Add the subjects |
+| 5 | **Academics → Class** | Create classes with their sections |
+| 6 | **Academics → Class Subject** | Give each class its core and elective subjects |
+| 7 | **Teacher → Manage Teacher** | Add the teachers |
+| 8 | **Academics → Class Section & Teachers** | Choose class teachers and subject teachers |
+| 9 | **Students** | Add students and their guardians |
+| 10 | **Fees**, **Timetable**, **Exams** | Set up the rest |
 
-1. Go to **Students → Add Student**
-2. Fill in **Personal Details**:
-   - First Name, Last Name
-   - Date of Birth
-   - Gender
-   - Photo (optional)
-3. Add **Contact Information**:
-   - Email (if applicable)
-   - Mobile Number
-   - Current Address
-4. Set **Academic Details**:
-   - Admission Number
-   - Class and Section
-   - Roll Number
-   - Admission Date
-5. Add **Guardian/Parent Information**:
-   - Name, Email, Phone
-   - Relationship to student
-6. Click **Submit**
-
-**Bulk Student Import:**
-
-1. Go to **Students → Import Students**
-2. Download the CSV template
-3. Fill in student details in the template
-4. Upload the completed CSV file
-5. Review and confirm the import
-
-:::warning Data Validation
-Ensure email addresses and admission numbers are unique. Duplicates will cause import errors.
-:::
-
-### Managing Teachers
-
-**Adding a Teacher:**
-
-1. Go to **Staff → Teachers → Add Teacher**
-2. Fill in:
-   - **Personal Details**: Name, DOB, Gender, Photo
-   - **Contact**: Email, Phone, Address
-   - **Employment Details**:
-     - Employee ID
-     - Joining Date
-     - Qualification
-     - Designation (e.g., Senior Teacher, HOD)
-3. **Assign Subjects**:
-   - Select classes and subjects they teach
-   - See the [Teacher-Subject Assignment Guide](teacher-subject-assignment.md) for detailed workflows
-4. **Set Login Credentials**:
-   - Email (used for login)
-   - Generate password
-5. Click **Save**
-
-### Adding Non-Teaching Staff
-
-Non-teaching staff includes accountants, admission officers, librarians, transport coordinators, etc.
-
-**To add staff:**
-
-1. Go to **Staff → Non-Teaching Staff → Add Staff**
-2. Fill in personal and contact details
-3. Set **Role**:
-   - Accountant
-   - Admission Officer
-   - Transport Coordinator
-   - Librarian
-   - Office Clerk
-4. Assign **Permissions** based on their role
-5. Create login credentials
-6. Click **Save**
-
-### Managing Parents/Guardians
-
-Parents are automatically created when you add a student. To manage them:
-
-1. Go to **Parents → All Parents**
-2. View parent details linked to students
-3. Edit contact information if needed
-4. Reset passwords if parents forget credentials
+See [Session Year Setup](./session-year-calendar-setup.md) and [Teacher Subject Assignment](./teacher-subject-assignment.md).
 
 ---
 
-## <span className="heading-icon"><FinanceIcon size={18} /></span> Fee Management {#fee-management}
+## User Management {#user-management}
 
-### Setting Up Fee Structure
+### Students
 
-**Step 1: Create Fee Types**
+| Page | What it does |
+|---|---|
+| **Students Admission** | Adds one student with their guardian. If the guardian already has a child in the school, search for their email so that both children are in one account |
+| **Admission Inquiries** | Shows applications from your school website. Accept or reject them and assign a class section |
+| **Student Details** | Lists, edits, activates and deactivates students |
+| **Add Bulk Data** | Adds many students from a file. See [Data Import & Export](../reference/data-import-export.md) |
+| **Guardian** | Lists and edits guardians |
+| **Assign Roll Number** | Numbers the students of a section by first or last name |
+| **Upload Profile Images** | Adds pictures for many students and guardians on one page |
+| **Assign Elective Subject** | Chooses elective subjects for students |
+| **Transfer student** | Moves a student to another section in the current session year |
+| **Promote students** | Moves students to their next class and session year |
+| **Students reset password** | Lists students who asked for a new password |
 
-1. Go to **Fees → Fee Types**
-2. Click **Add Fee Type**
-3. Examples:
-   - Tuition Fee
-   - Sports Fee
-   - Library Fee
-   - Lab Fee
-   - Transport Fee
-   - Exam Fee
-4. For each, set:
-   - **Name**
-   - **Description**
-   - **Optional or Compulsory**
+:::note Accepted applicants start as inactive
+After you accept an application, open **Student Details** and activate the student. Active students count towards your subscription.
+:::
 
-**Step 2: Define Fee Structures for Classes**
+### Teachers and Staff
 
-1. Go to **Fees → Fee Structures**
-2. Select **Class** and **Session**
-3. Add fee types with amounts:
-   - Tuition Fee: ₦50,000
-   - Sports Fee: ₦5,000
-   - Library Fee: ₦3,000
-4. Set **Payment Schedule**:
-   - Full Payment
-   - Installments (e.g., 3 installments)
-5. Set **Due Dates** for each installment
-6. Click **Save**
+- **Teacher → Manage Teacher** adds teachers. **Bulk Upload** adds many from a file
+- **Staff Management → Staff** adds other staff and gives them a role
+- **Staff Management → Role & Permission** decides what each role can see and do. See [Roles & Permissions](../reference/roles-permissions.md)
 
-### Creating Invoices
+You can set each person's salary, allowances, deductions and staff shift on their form.
 
-**Manual Invoice Generation:**
+When someone leaves, **deactivate** the account. This keeps their records. New users get their sign-in details by email. Ask everyone to change the first password.
 
-1. Go to **Fees → Generate Invoices**
-2. Select **Class**, **Section**, **Session**
-3. Choose students (or select all)
-4. The system generates invoices based on fee structure
-5. Click **Generate Invoices**
+### Promoting Students at the End of the Year
 
-**Auto-Generated Invoices:**
-- Set up automatic invoice generation for new admissions
-- Go to **Settings → Fee Settings**
-- Enable **Auto-Generate Invoices**
-
-### Recording Payments
-
-**Cash/Offline Payments:**
-
-1. Go to **Fees → Record Payment**
-2. Search for student
-3. View outstanding balance
-4. Enter:
-   - **Amount Paid**
-   - **Payment Date**
-   - **Payment Method**: Cash, Cheque, Bank Transfer
-   - **Receipt Number**
-   - **Notes** (optional)
-5. Click **Record Payment**
-6. Print receipt for parent
-
-**Online Payments:**
-
-Online payments through payment gateways are recorded automatically. You can:
-- View transaction details
-- Download payment receipts
-- Reconcile with bank statements
-
-### Payment Gateway Setup
-
-To enable online fee payments:
-
-1. Go to **Settings → Payment Gateway**
-2. Choose your provider:
-   - Paystack
-   - Flutterwave
-   - Stripe
-   - RazorPay
-3. Paste the **access keys you copied from your provider's website**:
-   - Public Key
-   - Secret Key
-4. Set **Payment Settings**:
-   - Minimum amount
-   - Convenience fee (if applicable)
-5. Test the connection
-6. **Enable** the gateway
-
-### Fee Reports
-
-Generate comprehensive fee reports:
-
-1. Go to **Fees → Reports**
-2. Choose report type:
-   - **Fee Collection Report**: Total collected vs pending
-   - **Class-wise Collection**: Collection by class
-   - **Defaulters Report**: Students with pending fees
-   - **Payment Method Report**: Cash vs online
-3. Select date range
-4. Export as PDF or Excel
+1. Create the new session year first
+2. Go to **Students → Promote students**
+3. Choose the current class section, then the new session year and class section
+4. For each student, set the result (pass or fail) and whether they continue or leave
+5. Submit
 
 ---
 
-## <span className="heading-icon"><ReportsIcon size={18} /></span> Reports & Analytics {#reports-analytics}
+## Timetable and Attendance
 
-### Student Reports
-
-**Attendance Reports:**
-1. Go to **Reports → Attendance**
-2. Filter by:
-   - Class/Section
-   - Date range
-   - Student
-3. View statistics:
-   - Total present/absent days
-   - Attendance percentage
-   - Monthly trends
-4. Export report
-
-**Academic Performance Reports:**
-1. Go to **Reports → Exam Results**
-2. Select exam and class
-3. View:
-   - Subject-wise performance
-   - Class average
-   - Top performers
-   - Students needing attention
-4. Generate report cards
-
-:::tip Enhanced in v1.9.2
-Reports feature improved UI/UX with:
-- Clearer data presentation and better navigation
-- Session year filtering (view historical data without changing active session)
-- Enhanced student and teacher report interfaces
-- Improved route vehicle reports with better filtering options
-:::
-
-### Financial Reports
-
-**Fee Collection Summary:**
-- Total fees due
-- Amount collected
-- Pending amount
-- Collection rate
-
-**Income vs Expense:**
-- Track school revenue through fee collection
-- Monitor operational expenses (see [Expense Management](expense-management.md))
-- View profit/loss trends
-- Monthly financial comparisons
-
-:::tip
-For detailed expense tracking and categorization, use the dedicated [Expense Management](expense-management.md) feature. This allows you to record utilities, supplies, maintenance, and other operational costs with proper categorization and reporting.
-:::
-
-### Staff Reports
-
-**Teacher Performance:**
-- Classes taught
-- Attendance marking
-- Assignment grading rate
-- Student feedback
-
-**Leave Reports:**
-- Leave applications
-- Approved/rejected
-- Leave balance
-- Attendance record
+- **Timetable**: build it by hand or let 4SCH do it. See [Automatic Timetable](./timetable.md)
+- **Online Class**: see [Online Classes](./online-classes.md)
+- **Attendance**: **Add Attendance**, **View Attendance** and **Month Wise**. See [Attendance Reports](./attendance-reports.md)
+- **Student Entry & Exit**: see [gate scanning](./student-entry-exit.md)
+- **Student Leave**: see [Student Leave](./student-leave.md)
+- **Holiday**: see [Holidays](./holidays.md)
 
 ---
 
-## <span className="heading-icon"><SecurityIcon size={18} /></span> System Settings {#system-settings}
+## Lessons, Assignments and Exams
 
-### School Profile & General Settings {#general-settings}
+- [Lessons & Topics](./lessons-and-topics.md) and [Assignments](./assignments.md)
+- [Offline Exams](./offline-exams.md), [Online Exams](./online-exams.md) and [Continuous Assessment](./continuous-assessment.md)
+- [Result Assessment](./result-assessment.md) for one final result per student, with a report card
 
-Update your school's information:
+---
 
-1. Go to **Settings → School Profile**
-2. Edit:
-   - **School Name**
-   - **Logo** (upload image)
-   - **Address**
-   - **Contact Numbers**
-   - **Email**
-   - **Website**
-   - **School Code**
-3. Click **Save**
+## Fee Management {#fee-management}
 
-#### Custom Fields in General Settings
+1. **Fees Type**: create the names, for example Tuition, Exam Fee, School Bus
+2. **Manage Fee**: put fee types together for one or more classes, with amounts, due date, late charges and installments
+3. **Student Fees**: collect cash and cheques, check payments and print receipts
+4. **Optional Fee**: see who chose optional fees
+5. **Relief**: give a discount or waiver
+6. **Fees Transaction Logs**: follow online payments
 
-:::tip New in v1.9.1
-School custom fields have been restored and relocated to **General Settings** for better organization and easier access.
-:::
+The full steps are in the [Accountant Guide](./accountant.md) and in [Fee Relief, Manual Payments & Cheques](./fee-relief-and-manual-payments.md).
 
-**Setting Up Custom Fields:**
+### Payment Gateway Setup {#payment-gateway-setup}
 
-1. Go to **Settings → General Settings**
-2. Scroll to **Custom Fields** section
-3. Click **Add Custom Field**
-4. Configure:
-   - **Field Name**: Give your field a descriptive name
-   - **Field Type**: Text, Number, Date, Dropdown, etc.
-   - **Required**: Make field mandatory or optional
-   - **Visibility**: Control who can see this field
-5. Click **Save**
+1. Go to **System Settings → Payment Settings**
+2. Choose your **Currency**
+3. Enter the keys from **Paystack**, **Flutterwave**, **Stripe** or **Razorpay**, and enable the one you use
+4. Copy the webhook URL shown on the page into your account with the provider
+5. Submit, then test with a small payment
 
-**Use Cases:**
-- School registration number
-- Affiliation details
-- Custom school identifiers
-- Regional or district-specific information
-- Accreditation data
+You can also enable **Manual Payment**. See [Integrations](../reference/integrations.md).
 
-**Managing Custom Field Data:**
-- Values are captured during school setup and can be edited anytime
-- Custom fields appear in relevant reports and exports
-- Use for compliance and reporting requirements
+---
 
-### Role & Permissions
+## Staff, Leave and Payroll
 
-Define what each user role can access:
+- [Staff Attendance & Leave](./staff-attendance-and-leave.md) and [QR Staff Attendance](./qr-staff-attendance.md)
+- [Payroll](./payroll.md)
+- [Tasks](./tasks.md)
 
-1. Go to **Settings → Roles & Permissions**
+---
 
-### Lessons & Topics Management
+## Communication & Announcements {#communication--announcements}
 
-**Permissions:**
-- `lesson-create` — Allow teachers to create lessons
-- `lesson-edit` — Allow teachers to edit lessons
-- `lesson-delete` — Allow teachers to delete lessons
-- `topic-create` — Allow teachers to create topics under lessons
-- `topic-edit` — Allow teachers to edit topics
-- `topic-delete` — Allow teachers to delete topics
+The **Communication & media** menu has the student diary, notifications, announcements, sliders and gallery. See [Student Diary, Announcements & Notifications](./diary-and-announcements.md), [Gallery Management](./gallery-management.md) and [Reminders & WhatsApp](./reminders-and-whatsapp.md).
 
-**System Setting:**
-- `file_upload_size_limit` — Maximum file size for study materials (MB)
+---
 
-:::tip
-Teachers can upload files, videos, YouTube links, and other links as study materials. Monitor the file upload size limit to balance quality vs storage/bandwidth.
+## Transportation Management {#transportation-management}
+
+Set up vehicles, pickup points, routes and drivers, then assign people to a bus. See [Transportation](./transportation.md).
+
+---
+
+## Certificates and ID Cards
+
+- [Certificates](./certificates.md) for students and staff
+- **ID Card Settings**: choose the layout, colours, fields and QR code. Then print from **Student ID Card** or **Staff ID Card**
+
+---
+
+## Reports & Analytics {#reports-analytics}
+
+| Report | What you see |
+|---|---|
+| **Student reports** | One student's profile, diary, attendance, leave, exams, assignments, fees and transport |
+| **Teacher reports** and **Staff Reports** | One person's details, attendance and leave |
+| **Exam reports** | Rank-wise, subject-wise and yearly results |
+| **Report Cards** | Printable report cards from [Result Assessment](./result-assessment.md) |
+| **Expense**, **Income** and **Financial Summary** | See [Income & Financial Summary](./income-and-financial-summary.md) |
+
+Most lists have a search box and an export button in the corner.
+
+---
+
+## Subscription & Account Management {#subscription--account-management}
+
+Under **Subscription & Plans** you see your plan, your next bill and your payment history. You can also change plan and add addons there. See [Subscription Billing](./subscription-billing.md).
+
+---
+
+## System Settings {#system-settings}
+
+| Page | What you set |
+|---|---|
+| **General Settings** | School details, country, time zone, logos, signature, domain, roll number order |
+| **Session Year** | School years. See [Session Year Setup](./session-year-calendar-setup.md) |
+| **Leave Settings** | Paid leave for staff, and weekly days off |
+| **Additional User Fields** | Extra questions on the student or staff form |
+| **Reminders**, **WhatsApp** and **AI Assistant** | See the pages for [reminders](./reminders-and-whatsapp.md) and the [AI Assistant](./ai-assistant.md) |
+| **Notification Settings** | Only for schools with their own mobile app |
+| **Online Exam Terms & Conditions** | The rules students accept before an online exam |
+| **Email Template** | The emails for new staff, new parents and rejected applicants |
+| **Payment Settings** | Currency and payment methods |
+| **Third party apis** | Google reCAPTCHA for the forms on your website |
+| **Contact Us**, **About Us** and the policies | Texts shown in the apps and on your website |
+
+**Web Settings** changes your school's public website. See [School Website & Homepage](./homepage-content-management.md).
+
+### Backups
+
+Go to **Database Backup** and click **Generate Backup**. The backup appears in the list when it is ready. Make one before big changes such as promoting students or deleting data.
+
+:::danger Uploading a backup replaces your data
+Restoring an old backup removes everything entered since. Contact support first if you are not sure.
 :::
 
 ---
 
-### Modules & Feature Access (Missing Menus) {#modules-feature-access}
+## Using the Staff App
 
-If a user cannot see a menu (or receives a "feature not available" style error), it is usually due to one of these:
-
-1. **Module is disabled for the school** (feature not enabled)
-2. **Permission is not granted** for the user role
-
-Common module names used by the system include:
-
-- **Exam Management**
-- **Assignment Management**
-- **Attendance Management**
-- **Fees Management**
-- **Timetable Management**
-- **Announcement Management**
-- **Lesson Management**
-- **Staff Leave Management**
-- **Expense Management**
-
-If a teacher/parent/student reports a missing feature:
-- Confirm the **role permissions** first
-- Then verify the **module/feature is enabled** for your school plan/settings
-- If you still can’t enable it, contact support to activate the module for your school
-
-:::tip Quick check
-If the feature is visible for admins but not for teachers, it is usually a **role permission** issue.
-:::
-2. Select a role (e.g., Teacher, Accountant)
-3. Enable/disable the permissions you want (for example: View students, Edit students, View fees, Collect fees, Generate reports)
-4. Click **Save**
-
-### Notification Settings
-
-Configure system notifications:
-
-1. Go to **Settings → Notifications**
-2. Set up:
-   - **Email Notifications**: Announcements, fee reminders
-   - **Push Notifications**: Attendance alerts, exam notices, fee reminders
-   - **Push Notifications**: Mobile app alerts
-3. Configure notification templates
-4. Set frequency and triggers
-
-### Backup & Data Management
-
-**Database Backups:**
-
-1. Go to **Settings → Database Backup**
-2. Options:
-   - **Manual Backup**: Create backup now
-   - **Scheduled Backups**: Daily, weekly, monthly
-3. Download backup files
-4. Store securely
-
-**Data Import/Export:**
-
-1. Go to **Settings → Data Management**
-2. Export data:
-   - Student records
-   - Fee data
-   - Attendance logs
-3. Import data from other systems
-4. Use CSV templates
+School Admins can also use the 4SCH staff app for approvals, attendance, messages, payroll and reports on the move. Setup work, such as classes, fees and settings, is done on the website.
 
 ---
 
-## Communication & Announcements
+## Troubleshooting
 
-### Posting Announcements
+### A Menu Item Is Missing
 
-**School-Wide Announcements:**
+Your plan may not include it. Check the list of modules under **Subscription & Plans → Subscription**.
 
-1. Go to **Communication → Announcements**
-2. Click **Create Announcement**
-3. Fill in:
-   - **Title**: e.g., "PTA Meeting Notice"
-   - **Message**: Full details
-   - **Target Audience**:
-     - All Users
-     - Parents Only
-     - Specific Classes
-   - **Attachments** (if any)
-   - **Send Notifications**: Email, Push, In-App
-4. Click **Publish**
+### I Can't Add More Students
 
-### Messaging System
+You may have reached the limit of a prepaid plan. Deactivate students who left, or choose a bigger plan.
 
-**Send Messages to Parents/Teachers:**
+### Teachers Don't See Their Class
 
-1. Go to **Communication → Messages**
-2. Compose new message
-3. Select recipients:
-   - Individual users
-   - Entire class
-   - All parents
-4. Type message
-5. Send immediately or schedule
+Check **Academics → Class Section & Teachers**, and check that the right session year is the default.
 
----
-
-## Transportation Management
-
-:::tip New in v1.9.2
-Enhanced with comprehensive student and teacher transportation attendance reporting for better route tracking and compliance monitoring.
-:::
-
-### Setting Up Routes
-
-1. Go to **Transportation → Routes**
-2. Click **Add Route**
-3. Enter:
-   - **Route Name**: e.g., "Route A - Downtown"
-   - **Pickup Points**: Add stops with timings
-   - **Vehicle Assignment**
-   - **Driver & Helper Details**
-4. Click **Save**
-
-### Managing Transport Fees
-
-1. Go to **Transportation → Fees**
-2. Set fees per route
-3. Link to student fee structure
-4. Generate transport invoices
-
-### Transportation Attendance Reports
-
-:::tip New in v1.9.2
-Comprehensive transportation attendance reporting for students and teachers with route tracking capabilities.
-:::
-
-**Viewing Student Transportation Reports:**
-
-1. Go to **Reports → Student Reports**
-2. Select the **Transportation** tab
-3. View attendance statistics:
-   - Daily pickup/drop-off attendance
-   - Route-wise attendance summary
-   - Late pickups and absences
-   - Monthly transportation usage patterns
-4. Filter by:
-   - Date range
-   - Route/Vehicle
-   - Individual student
-5. Export reports for compliance and billing
-
-**Viewing Teacher/Driver Transportation Reports:**
-
-1. Go to **Reports → Teacher Reports** or **Staff Reports**
-2. Select the **Transportation** tab
-3. Monitor:
-   - Route attendance tracking
-   - Driver/helper attendance logs
-   - Trip completion status
-   - Route monitoring data
-4. Use for:
-   - Staff attendance verification
-   - Route efficiency analysis
-   - Compliance documentation
-
-### Live Tracking
-
-Monitor school buses in real-time:
-1. Go to **Transportation → Live Tracking**
-2. View all active buses on map
-3. Check route progress
-4. Send alerts to drivers
-
----
-
-## Holidays & Events
-
-### Adding Holidays
-
-1. Go to **Academics → Holidays**
-2. Click **Add Holiday**
-3. Enter:
-   - **Holiday Name**: e.g., "Independence Day"
-   - **Date**
-   - **Description**
-4. Click **Save**
-
-Holidays appear on calendars for students and teachers.
-
-### School Calendar
-
-Manage all school events:
-1. Go to **Academics → Calendar**
-2. Add events:
-   - Exams
-   - Holidays
-   - Sports Day
-   - PTA Meetings
-3. Events sync to mobile apps
-
----
-
-## Gallery Management
-
-Share school photos and videos:
-
-1. Go to **Gallery → Manage Gallery**
-2. Create albums by:
-   - **Session Year**
-   - **Event Type** (Sports Day, Annual Function)
-3. Upload photos/videos
-4. Publish for viewing by parents and students
-
----
-
-## Leave Management
-
-### Managing Staff Leave {#staff-leave-management}
-
-:::tip New in v1.9.1
-School Administrators can now manually create and manage leave entries for staff members, in addition to approving staff-initiated requests.
-:::
-
-#### Creating Leave for Staff Members
-
-As an administrator, you can create leave entries on behalf of staff:
-
-1. Go to **Staff → Leave Management** or **Leave → Manage Leave**
-2. Click **Add Leave**
-3. Fill in the details:
-   - **Staff Member**: Select the staff member
-   - **Leave Type**: Choose from Sick, Casual, Earned, or other configured types
-   - **From Date**: Starting date of leave
-   - **To Date**: Ending date of leave
-   - **Reason**: Enter the reason for leave
-   - **Status**: Set as Approved, Pending, or Rejected
-4. Click **Submit**
-
-**Use Cases:**
-- Recording retroactive leave entries
-- Managing leave for staff who cannot access the system
-- Administrative leave assignments
-- Bulk leave management during holidays or events
-
-#### Approving Staff Leave Requests
-
-1. Go to **Staff → Leave Requests**
-2. View pending requests
-3. Check:
-   - Leave type (Sick, Casual, Earned)
-   - Duration
-   - Reason
-   - Leave balance
-4. **Approve** or **Reject** with comments
-
-#### Viewing Leave History
-
-- Navigate to **Staff → Leave Management** to view all leave records
-- Filter by staff member, date range, or leave type
-- Export leave reports for HR purposes
-- Monitor leave balances and patterns
-
----
-
-## Subscription & Account Management
-
-### Understanding Your Subscription Status
-
-Your school's subscription determines access to the 4SCH system. It's critical to monitor your subscription status to avoid service interruptions.
-
-#### Checking Subscription Status
-
-**Dashboard Warning**: A warning banner appears on your admin dashboard when you have **14 days or less** until subscription expiry.
-
-**Subscription Details**:
-1. Login to your admin account
-2. Check the dashboard for expiry warnings
-3. View subscription end date and days remaining
-
-:::warning Important
-The system does NOT send email or push notifications about subscription expiry. You must login regularly to check your dashboard for warnings.
-:::
-
-### Subscription Timeline & What to Expect
-
-#### Active Period
-- **Status**: ✅ Full access to all features
-- **Action**: None required (system operates normally)
-
-#### Warning Period (14 Days Before Expiry)
-- **Status**: ⚠️ Warning displayed on dashboard
-- **What You'll See**: Banner showing days remaining
-- **Access**: Full access continues
-- **Action**: Plan for renewal payment
-
-#### Expiry Day & Grace Period (3 Days)
-- **What Happens**: Subscription expires but you get a 3-day grace period
-- **Access**: ✅ System remains fully accessible during grace period
-- **Billing**: System automatically generates a bill
-- **Payment Deadline**: End date + 3 days
-- **Action**: Make payment immediately to avoid disruption
-
-:::tip Grace Period
-You have **3 days** after expiry to make payment while maintaining full access. This grace period is to accommodate payment processing time.
-:::
-
-#### After Grace Period (Day 4+)
-- **What Happens**: System access is automatically terminated
-- **Access**: ❌ All users (teachers, students, parents) are blocked from logging in
-- **Data**: Your data is **safe and preserved** - nothing is deleted
-- **Restoration**: Contact Super Admin or make payment to restore access immediately
-
-### Critical Information About Notifications
-
-**⚠️ Current System Limitation:**
-
-The system **DOES NOT** send:
-- ❌ Email notifications before expiry
-- ❌ Push notifications to your mobile device
-- ❌ Automatic alerts about upcoming subscription expiry (this is a known gap — check the expiry date shown in **Settings → Subscription**)
-- ❌ Automated reminders during grace period
-
-**✅ What You Get:**
-- Dashboard visual warning (14 days before expiry)
-- Manual communication from Super Admin (if they reach out)
-
-**Best Practice**: Login to your admin dashboard at least **twice per week** to check for subscription warnings.
-
-### Making Payments
-
-#### During Active or Grace Period
-1. Navigate to subscription/billing section
-2. View outstanding bills
-3. Select payment method (online gateway or manual)
-4. Complete payment
-5. Access continues uninterrupted
-
-#### After Access Termination
-1. Contact Super Admin via email/phone
-2. Make payment as directed
-3. Super Admin activates new subscription
-4. Access is restored immediately
-5. All your data remains intact
-
-### Data Safety & Retention
-
-**Good News**: Your school data is **NEVER automatically deleted**, even if:
-- Subscription expires
-- Grace period passes
-- You don't renew for months or years
-
-**Your Data Includes**:
-- All student and teacher records
-- Complete exam and grade history
-- Fee payment records
-- Attendance data
-- All uploaded files and documents
-
-**Data Preservation**: Your dedicated school database remains intact indefinitely until you request deletion or Super Admin performs manual cleanup.
-
-### Best Practices for School Admins
-
-#### Avoid Service Interruption
-
-1. **Monitor Regularly**:
-   - Login to dashboard at least twice weekly
-   - Check for expiry warnings
-   - Note your subscription end date
-
-2. **Plan Ahead**:
-   - Renew **before** the expiry date (don't rely on grace period)
-   - Prepare payment 1-2 weeks in advance
-   - Keep payment methods updated
-
-3. **Enable Auto-Renewal** (if available):
-   - Ensures continuous service
-   - Automatic payment processing
-   - No manual intervention needed
-
-4. **Communicate**:
-   - Save Super Admin contact information
-   - Inform finance team about upcoming renewals
-   - Coordinate payment processing in advance
-
-5. **Document**:
-   - Keep records of subscription periods
-   - Note payment history
-   - Document renewal dates
-
-#### Emergency Contacts
-
-If you lose access unexpectedly:
-- Super Admin Email: [Your Super Admin Email]
-- Support Phone: [Support Number]
-- Emergency Contact: [Emergency Contact]
-
-:::danger Critical Warning
-After expiry + 3 days grace period, **ALL USERS** will be locked out:
-- Teachers cannot enter grades
-- Students cannot access assignments
-- Parents cannot view reports
-- You cannot access any school data
-
-Plan your renewals carefully to avoid disruption to your school operations!
-:::
-
-### Understanding the 3-Day Grace Period
-
-**Why Only 3 Days?**
-The grace period is designed for payment processing time, not as an extension of your subscription.
-
-**What It's For**:
-- ✅ Processing online payments
-- ✅ Bank transfer confirmation
-- ✅ Payment gateway delays
-- ✅ Weekend/holiday consideration
-
-**What It's NOT For**:
-- ❌ Free extended trial
-- ❌ Delaying payment decisions
-- ❌ Budget approval time
-- ❌ Negotiating new terms
-
-**Recommended Action**: Always renew **before** your expiry date. Don't plan to use the grace period.
-
-### Frequently Asked Questions
-
-**Q: Will I lose my data if I don't renew immediately?**
-A: No. Your data is preserved indefinitely. Only access is blocked.
-
-**Q: Can I restore access after termination?**
-A: Yes. Contact Super Admin or make payment to restore access immediately.
-
-**Q: How will I know when my subscription is expiring?**
-A: A warning appears on your dashboard 14 days before expiry. No emails are sent automatically.
-
-**Q: What happens to students during access termination?**
-A: Students cannot login to the app. Teachers cannot enter grades. All users are blocked.
-
-**Q: Is there a way to get email reminders?**
-A: Currently, the system doesn't send automated email reminders. Check your dashboard regularly.
-
-**Q: Can I export my data before canceling?**
-A: Yes. Use the data export features before your subscription ends.
-
-:::info For Complete Details
-See the comprehensive <Link to="/guides/subscription-expiry-retention-policy">Subscription Expiry & Retention Policy Guide</Link> for technical details, timelines, and Super Admin procedures.
-:::
-
----
-
-## Tips for School Administrators
-
-### Daily Tasks Checklist
-
-**Every Morning:**
-- ✅ Check dashboard for key metrics
-- ✅ Review pending approvals (leave, admissions)
-- ✅ Monitor attendance reports
-- ✅ Check system notifications
-
-**Weekly Tasks:**
-- ✅ Review fee collection status
-- ✅ Generate weekly reports
-- ✅ Check staff attendance
-- ✅ Post announcements for upcoming events
-
-**Monthly Tasks:**
-- ✅ Generate monthly financial reports
-- ✅ Review academic performance
-- ✅ Back up database
-- ✅ Plan next month's activities
-
-### Best Practices
-
-**Security:**
-- Change default passwords immediately
-- Use strong passwords (min 12 characters)
-- Enable two-factor authentication
-- Regularly review user permissions
-- Log out when leaving your workstation
-
-**Data Management:**
-- Perform weekly database backups
-- Verify data before bulk imports
-- Keep records organized by session
-- Archive old session data
-
-**Communication:**
-- Send important notices via multiple channels
-- Use templates for routine communications
-- Schedule announcements in advance
-- Keep parents informed regularly
-
-**Financial Management:**
-- Reconcile fees daily
-- Follow up on pending payments promptly
-- Generate fee receipts immediately
-- Keep digital copies of all transactions
-
----
-
-Tool call argument 'replace' pruned from message history.
-
-### Can't Log In
-
-**Solution:**
-1. Verify you're using the correct admin URL
-2. Check email and password (case-sensitive)
-3. Clear browser cache and cookies
-4. Try password reset
-5. Contact technical support if issue persists
-
-### Students Not Seeing Assignments
-
-**Check:**
-- Assignment is published (not in draft)
-- Correct class/section is selected
-- Student is enrolled in the class
-- Assignment date range is valid
-
-### Payment Gateway Not Working
-
-**Verify:**
-- Access keys are entered correctly (no extra spaces)
-- Gateway is enabled in settings
-- Test mode is disabled (for live payments)
-- Firewall isn't blocking requests
-- Contact payment provider support
-
-### Reports Not Generating
-
-**Try:**
-- Reduce date range
-- Check if data exists for selected filters
-- Clear browser cache
-- Try different export format
-- Contact support with error message
-
----
-
-## Getting Help
-
-### Support Resources
-
-- **Documentation**: <Link to="/support/faq">FAQ</Link> and <Link to="/support/troubleshooting">Troubleshooting Guide</Link>
-- **Video Tutorials**: Access from Help menu in admin panel
-- **Email Support**: support@4sch.com
-- **Phone Support**: Available during business hours
-
-### Training for Your Team
-
-Consider scheduling training sessions for:
-- New administrators
-- Teachers using grading features
-- Accountants using fee management
-- Admission officers
-
----
-
-## Next Steps
-
-Now that you've set up your system:
-
-1. <Link to="/guides/teacher-guide">Train your teachers</Link> on using their features
-2. <Link to="/guides/parent-guide">Guide parents</Link> on accessing the parent portal
-3. <Link to="/guides/student-guide">Help students</Link> understand the student app
-4. <Link to="/reference/data-import-export">Import existing data</Link> if migrating from another system
-
-:::tip
-Bookmark this guide and refer back to it as you explore different features of the system!
-:::
-
+More help: [Troubleshooting](../support/troubleshooting.md) and [Contact Support](../support/contact-support.md).

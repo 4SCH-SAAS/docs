@@ -8,7 +8,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
-(none)
+### Added
+
+- Guides for the V1.14.0 features: result assessment, QR staff attendance, student entry and exit, student leave, automatic timetable, online classes, fee relief and manual payments, income and financial summary, reminders and WhatsApp, and the AI Assistant.
+- Guides for transportation, tasks, and the student diary, announcements and notifications.
+- What's New in v1.14.0 for end users.
+
+### Changed
+
+- Every end-user guide was checked against the real screens of the website, the student website and the mobile apps, and rewritten in short, plain steps.
+- The sidebar has new groups for student attendance and communication, and links to the quick reference cards.
+
+### Removed
+
+- Instructions for screens that do not exist in 4SCH, such as generating invoices, leave types, bank reconciliation, timetable rooms, error codes, and most keyboard shortcuts.
+
 
 ---
 
