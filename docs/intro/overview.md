@@ -9,7 +9,6 @@ keywords: [4SCH documentation, school management system Nigeria, teacher guide, 
 
 import Link from '@docusaurus/Link';
 import CardGrid from '@site/src/components/CardGrid';
-import ComplianceBadges from '@site/src/components/ComplianceBadges';
 
 import DashboardIcon from '@site/src/components/icons/Dashboard';
 import AcademicIcon from '@site/src/components/icons/Academic';
@@ -169,12 +168,6 @@ It supports:
 - **Staff leave and payroll**
 - **Transportation**
 - **School website**
-
----
-
-<ComplianceBadges />
-
----
 
 ## Get Started Today
 
