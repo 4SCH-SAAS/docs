@@ -2,10 +2,12 @@
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: '4SCH SAAS Documentation',
+  title: '4SCH Docs',
   tagline: '4SCH School Management System',
   url: 'https://docs.4sch.com',
   baseUrl: '/',
+  // GitHub Pages serves every page with a slash at the end, so links and canonical addresses use it too
+  trailingSlash: true,
   favicon: 'img/favicon.ico',
   organizationName: '4SCH-SAAS',
   projectName: 'docs',
@@ -258,13 +260,6 @@ const config = {
     {
       tagName: 'meta',
       attributes: {
-        name: 'description',
-        content: 'Complete documentation for 4SCH School Management System - Nigeria\'s leading school management platform for teachers, students, parents, and administrators.',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
         property: 'og:type',
         content: 'website',
       },
@@ -272,92 +267,8 @@ const config = {
     {
       tagName: 'meta',
       attributes: {
-        property: 'og:title',
-        content: '4SCH Documentation - School Management System',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:description',
-        content: 'Comprehensive guides for teachers, students, parents, and administrators using 4SCH School Management System in Nigeria.',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:image',
-        content: 'https://docs.4sch.com/img/og-image.png',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:image:secure_url',
-        content: 'https://docs.4sch.com/img/og-image.png',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:image:type',
-        content: 'image/png',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:image:alt',
-        content: '4SCH School Management System Documentation',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:url',
-        content: 'https://docs.4sch.com',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
         property: 'og:site_name',
         content: '4SCH Documentation',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:title',
-        content: '4SCH Documentation - School Management System',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:description',
-        content: 'Comprehensive guides for teachers, students, parents, and administrators using 4SCH in Nigeria.',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:image',
-        content: 'https://docs.4sch.com/img/og-image-twitter.png',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:image:alt',
-        content: '4SCH School Management System Documentation',
       },
     },
     {
@@ -384,41 +295,8 @@ const config = {
     {
       tagName: 'link',
       attributes: {
-        rel: 'canonical',
-        href: 'https://docs.4sch.com',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'alternate',
-        hreflang: 'en',
-        href: 'https://docs.4sch.com',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
         rel: 'manifest',
         href: '/manifest.json',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'alternate',
-        type: 'application/rss+xml',
-        title: '4SCH Documentation RSS',
-        href: 'https://docs.4sch.com/blog/rss.xml',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'alternate',
-        type: 'application/atom+xml',
-        title: '4SCH Documentation Atom',
-        href: 'https://docs.4sch.com/blog/atom.xml',
       },
     },
     {
@@ -445,46 +323,42 @@ const config = {
       },
     },
     {
+      // Facts only: search engines punish ratings or prices that are not shown on the page
       tagName: 'script',
       attributes: {
         type: 'application/ld+json',
       },
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
-        '@type': 'SoftwareApplication',
-        name: '4SCH School Management System',
-        applicationCategory: 'EducationalApplication',
-        operatingSystem: 'Web, Android, iOS',
-        offers: {
-          '@type': 'Offer',
-          price: '0',
-          priceCurrency: 'NGN',
-        },
-        aggregateRating: {
-          '@type': 'AggregateRating',
-          ratingValue: '4.5',
-          ratingCount: '100',
-        },
-        description: 'Comprehensive school management system for Nigerian schools including attendance tracking, fee management, gradebook, and parent communication.',
-      }),
-    },
-    {
-      tagName: 'script',
-      attributes: {
-        type: 'application/ld+json',
-      },
-      innerHTML: JSON.stringify({
-        '@context': 'https://schema.org',
-        '@type': 'Organization',
-        name: '4SCH',
-        url: 'https://ng.4sch.com',
-        logo: 'https://docs.4sch.com/img/logo.svg',
-        sameAs: [],
-        contactPoint: {
-          '@type': 'ContactPoint',
-          contactType: 'Customer Support',
-          url: 'https://docs.4sch.com/support/contact-support',
-        },
+        '@graph': [
+          {
+            '@type': 'Organization',
+            '@id': 'https://ng.4sch.com#organization',
+            name: '4SCH',
+            url: 'https://ng.4sch.com',
+            logo: 'https://docs.4sch.com/img/og-image-square.png',
+            sameAs: [
+              'https://facebook.com/ng4sch',
+              'https://twitter.com/ng4sch',
+              'https://instagram.com/ng4sch',
+              'https://youtube.com/@ng4sch',
+            ],
+            contactPoint: {
+              '@type': 'ContactPoint',
+              contactType: 'customer support',
+              telephone: '+2347041518843',
+              email: 'support@ng.4sch.com',
+              url: 'https://docs.4sch.com/support/contact-support/',
+            },
+          },
+          {
+            '@type': 'WebSite',
+            '@id': 'https://docs.4sch.com#website',
+            name: '4SCH Docs',
+            url: 'https://docs.4sch.com/',
+            publisher: {'@id': 'https://ng.4sch.com#organization'},
+          },
+        ],
       }),
     },
   ],
@@ -595,7 +469,8 @@ const config = {
           sitemap: {
             changefreq: 'weekly',
             priority: 0.5,
-            ignorePatterns: ['/tags/**'],
+            lastmod: 'date',
+            ignorePatterns: ['/search/**', '/tags/**', '/changelog/tags/**', '/changelog/archive/**', '/changelog/authors/**'],
             filename: 'sitemap.xml',
           },
         }
@@ -681,19 +556,8 @@ const config = {
       additionalLanguages: ['bash', 'json']
     },
     metadata: [
-      {name: 'keywords', content: 'school management system, Nigeria schools, student management, teacher portal, parent portal, school administration, educational software, 4SCH, school ERP, attendance system, gradebook, fee management, Nigerian education, SAAS school software'},
       {name: 'author', content: '4SCH'},
-      {name: 'robots', content: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'},
-      {name: 'googlebot', content: 'index, follow'},
-      {name: 'google', content: 'nositelinkssearchbox'},
-      {name: 'geo.region', content: 'NG'},
-      {name: 'geo.placename', content: 'Nigeria'},
-      {name: 'language', content: 'English'},
-      {name: 'coverage', content: 'Worldwide'},
-      {name: 'distribution', content: 'Global'},
-      {name: 'rating', content: 'General'},
-      {name: 'revisit-after', content: '7 days'},
-      {httpEquiv: 'x-ua-compatible', content: 'IE=edge'},
+      {name: 'robots', content: 'max-snippet:-1, max-image-preview:large, max-video-preview:-1'},
       {name: 'mobile-web-app-capable', content: 'yes'},
     ],
     image: 'img/og-image.png',
@@ -710,7 +574,6 @@ const config = {
 
 module.exports = config;
 
-// SEO: Generate additional meta tags per page
 module.exports.plugins = module.exports.plugins || [];
 module.exports.plugins.push(function(context, options) {
   return {
@@ -724,24 +587,6 @@ module.exports.plugins.push(function(context, options) {
               rel: 'dns-prefetch',
               href: '//fonts.googleapis.com',
             },
-          },
-          {
-            tagName: 'script',
-            attributes: {
-              type: 'text/javascript',
-            },
-            innerHTML: `
-              // Tawk.to Live Chat Configuration
-              var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-              (function(){
-                var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-                s1.async=true;
-                s1.src='https://embed.tawk.to/YOUR_TAWK_PROPERTY_ID/default';
-                s1.charset='UTF-8';
-                s1.setAttribute('crossorigin','*');
-                s0.parentNode.insertBefore(s1,s0);
-              })();
-            `,
           },
         ],
       };

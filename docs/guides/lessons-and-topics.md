@@ -1,7 +1,7 @@
 ---
 id: lessons-and-topics
 title: Lessons & Topics
-description: Create lessons in 4SCH and attach learning materials — PDFs, videos, YouTube links, and other resources. Organise lessons by class and subject so students always see what's relevant to them.
+description: Create lessons and topics in 4SCH and add PDFs, videos and links, so students can study at home.
 keywords: [lessons, topics, learning materials, lesson plans, video lessons, YouTube, PDF, teaching resources, 4SCH]
 sidebar_position: 7
 ---

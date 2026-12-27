@@ -1,7 +1,7 @@
 ---
 id: attendance-reports
 title: Attendance Reports & Analytics
-description: See, filter and export student attendance in 4SCH.
+description: See student and staff attendance in 4SCH by day, month or person, understand each status, and export the lists.
 keywords: [attendance reports, attendance analytics, student attendance tracking, attendance statistics, attendance monitoring, 4SCH reports, school attendance Nigeria]
 sidebar_position: 15
 ---

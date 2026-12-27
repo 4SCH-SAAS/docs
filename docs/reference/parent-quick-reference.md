@@ -1,7 +1,7 @@
 ---
 id: parent-quick-reference
 title: Parent Quick Reference Card
-description: One-page reference for parents using the 4SCH app.
+description: "One page for parents: sign in to the 4SCH app, check attendance and results, pay fees and ask for leave."
 sidebar_position: 1
 ---
 

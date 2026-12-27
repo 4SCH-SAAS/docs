@@ -306,7 +306,7 @@ A: The scripts are generic enough to adapt to any similar system. Just update th
 
 ---
 
-## 🎉 You're All Set!
+## 🎉 You're All Set
 
 You have everything needed to create 8 professional tutorial videos. The scripts are complete, detailed, and ready for production.
 

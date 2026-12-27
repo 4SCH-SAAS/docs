@@ -1,382 +1,5390 @@
 {
+  "library": "4SCH Video Tutorials",
+  "version": "1.14.0",
+  "last_updated": "2026-12-27",
+  "total_videos": 80,
+  "total_duration_seconds": 6895,
+  "series": [
+    {
+      "id": "01-introduction",
+      "title": "Introduction",
+      "videos": 5
+    },
+    {
+      "id": "02-role-based",
+      "title": "Guides by Role",
+      "videos": 8
+    },
+    {
+      "id": "03-feature-deep-dives",
+      "title": "Feature Overviews",
+      "videos": 17
+    },
+    {
+      "id": "04-support",
+      "title": "Help and Support",
+      "videos": 3
+    },
+    {
+      "id": "05-feature-focused",
+      "title": "Single Tasks",
+      "videos": 47
+    }
+  ],
   "videos": [
     {
-      "id": "01-system-overview",
+      "id": "01-introduction--01-system-overview",
       "series": "01-introduction",
       "order": 1,
-      "title": "4SCH System Overview",
-      "duration_seconds": 360,
-      "description": "Get an introduction to 4SCH and discover the core features that make it the leading school management system in Nigeria.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Understand what 4SCH is", "Learn about key features", "Identify your user role"],
-      "keywords": ["overview", "features", "introduction"],
-      "tags": ["#Introduction", "#Overview"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 15}, {"timestamp": 15, "title": "What is 4SCH?", "duration": 45}, {"timestamp": 60, "title": "Core Features", "duration": 90}],
+      "title": "What Is 4SCH?",
+      "duration_seconds": 115,
+      "description": "Say what 4SCH does, and which website or app you need.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "Say what 4SCH does, and which website or app you need"
+      ],
+      "keywords": [
+        "school management system guides",
+        "understanding user roles"
+      ],
+      "tags": [
+        "#4SCH",
+        "#4sch"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Welcome",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "One Place for School Work",
+          "duration": 20
+        },
+        {
+          "timestamp": 40,
+          "title": "In the Classroom",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "At Home",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "In the Office",
+          "duration": 15
+        },
+        {
+          "timestamp": 80,
+          "title": "Where to Sign In",
+          "duration": 20
+        },
+        {
+          "timestamp": 100,
+          "title": "What Next",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/01-introduction/01-system-overview.md",
       "video_file": "01-system-overview.mp4",
       "captions_file": "01-system-overview.vtt",
       "thumbnail": "01-system-overview.jpg",
-      "published_date": "2024-02-01",
-      "last_updated": "2024-02-01"
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "02-user-roles-explained",
+      "id": "01-introduction--02-user-roles-explained",
       "series": "01-introduction",
       "order": 2,
       "title": "User Roles Explained",
-      "duration_seconds": 480,
-      "description": "Learn about the 7 user roles in 4SCH and understand what each role can do.",
-      "target_audience": ["New Users"],
-      "learning_objectives": ["Understand the 7 user roles", "Learn role permissions", "Identify your role"],
-      "keywords": ["roles", "permissions", "access control"],
-      "tags": ["#Roles", "#Permissions"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 20}, {"timestamp": 20, "title": "Why Roles Matter", "duration": 40}],
+      "duration_seconds": 105,
+      "description": "Know your role, what it lets you see, and what you need to sign in.",
+      "target_audience": [
+        "Everyone who is new to 4SCH"
+      ],
+      "learning_objectives": [
+        "Know your role, what it lets you see, and what you need to sign in"
+      ],
+      "keywords": [
+        "understanding user roles",
+        "roles & permissions guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#User",
+        "#Roles",
+        "#Explained"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Why Your Menu Looks Different",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Roles in the School",
+          "duration": 25
+        },
+        {
+          "timestamp": 45,
+          "title": "Families",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "What You Need to Sign In",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "Teacher and Parent at Once",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "If Something Is Missing",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/01-introduction/02-user-roles-explained.md",
       "video_file": "02-user-roles-explained.mp4",
       "captions_file": "02-user-roles-explained.vtt",
       "thumbnail": "02-user-roles-explained.jpg",
-      "published_date": "2024-02-01",
-      "last_updated": "2024-02-01"
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "03-quick-start-guide",
+      "id": "01-introduction--03-quick-start-guide",
       "series": "01-introduction",
       "order": 3,
-      "title": "Quick Start Guide",
-      "duration_seconds": 420,
-      "description": "Get up and running with 4SCH in minutes. Learn how to log in, navigate the dashboard, and customize your profile.",
-      "target_audience": ["First-time Users"],
-      "learning_objectives": ["Log in to 4SCH", "Navigate dashboard", "Customize profile"],
-      "keywords": ["quick start", "first login", "dashboard"],
-      "tags": ["#QuickStart", "#Onboarding"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 15}, {"timestamp": 15, "title": "Login", "duration": 30}],
+      "title": "Set Up Your School in 11 Steps",
+      "duration_seconds": 110,
+      "description": "Know the right order for setting up a school.",
+      "target_audience": [
+        "School Admins of a new school"
+      ],
+      "learning_objectives": [
+        "Know the right order for setting up a school"
+      ],
+      "keywords": [
+        "quick start guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Set",
+        "#Up",
+        "#School"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Before You Begin",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Plan, Details and Year",
+          "duration": 20
+        },
+        {
+          "timestamp": 40,
+          "title": "Classes and Subjects",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "People",
+          "duration": 15
+        },
+        {
+          "timestamp": 70,
+          "title": "Timetable, Fees and Exams",
+          "duration": 15
+        },
+        {
+          "timestamp": 85,
+          "title": "Invite Everyone",
+          "duration": 10
+        },
+        {
+          "timestamp": 95,
+          "title": "Start Small",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/01-introduction/03-quick-start-guide.md",
       "video_file": "03-quick-start-guide.mp4",
       "captions_file": "03-quick-start-guide.vtt",
       "thumbnail": "03-quick-start-guide.jpg",
-      "published_date": "2024-02-01",
-      "last_updated": "2024-02-01"
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "04-school-admin-guide",
-      "series": "02-role-based",
+      "id": "01-introduction--04-first-time-visitor-onboarding",
+      "series": "01-introduction",
       "order": 4,
-      "title": "School Administrator Complete Guide",
-      "duration_seconds": 900,
-      "description": "Comprehensive guide for school administrators. Learn to configure 4SCH, manage users, and generate reports.",
-      "target_audience": ["School Administrators"],
-      "learning_objectives": ["Configure 4SCH", "Manage users", "Set up fees", "Generate reports"],
-      "keywords": ["administrator", "configuration", "user management"],
-      "tags": ["#Administrator", "#Advanced"],
-      "chapters": [{"timestamp": 0, "title": "Dashboard", "duration": 120}, {"timestamp": 120, "title": "Configuration", "duration": 180}],
-      "video_file": "04-school-admin-guide.mp4",
-      "captions_file": "04-school-admin-guide.vtt",
-      "thumbnail": "04-school-admin-guide.jpg",
-      "published_date": "2024-02-02",
-      "last_updated": "2024-02-02"
+      "title": "From First Visit to First Sign-In",
+      "duration_seconds": 110,
+      "description": "Try the demo, register a school and sign in for the first time.",
+      "target_audience": [
+        "School owners who are new to 4SCH"
+      ],
+      "learning_objectives": [
+        "Try the demo, register a school and sign in for the first time"
+      ],
+      "keywords": [
+        "getting started with 4sch"
+      ],
+      "tags": [
+        "#4SCH",
+        "#First",
+        "#Visit",
+        "#First"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Look Around First",
+          "duration": 25
+        },
+        {
+          "timestamp": 30,
+          "title": "A Word About the Demo",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Register Your School",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "What Happens Next",
+          "duration": 20
+        },
+        {
+          "timestamp": 75,
+          "title": "Sign In for the First Time",
+          "duration": 20
+        },
+        {
+          "timestamp": 95,
+          "title": "Next Step",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/01-introduction/04-first-time-visitor-onboarding.md",
+      "video_file": "04-first-time-visitor-onboarding.mp4",
+      "captions_file": "04-first-time-visitor-onboarding.vtt",
+      "thumbnail": "04-first-time-visitor-onboarding.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "05-teacher-guide",
-      "series": "02-role-based",
+      "id": "01-introduction--05-choosing-a-subscription-package",
+      "series": "01-introduction",
       "order": 5,
-      "title": "Teacher Complete Guide",
-      "duration_seconds": 840,
-      "description": "All you need to know as a teacher in 4SCH. Mark attendance, create assignments, and enter grades.",
-      "target_audience": ["Teachers"],
-      "learning_objectives": ["Mark attendance", "Create assignments", "Enter grades", "Manage classes"],
-      "keywords": ["teacher", "attendance", "grades", "assignments"],
-      "tags": ["#Teacher", "#Academics"],
-      "chapters": [{"timestamp": 0, "title": "Dashboard", "duration": 120}, {"timestamp": 120, "title": "Attendance", "duration": 120}],
-      "video_file": "05-teacher-guide.mp4",
-      "captions_file": "05-teacher-guide.vtt",
-      "thumbnail": "05-teacher-guide.jpg",
-      "published_date": "2024-02-02",
-      "last_updated": "2024-02-02"
+      "title": "Choosing Your Plan",
+      "duration_seconds": 100,
+      "description": "Understand prepaid and postpaid plans, and choose or change a plan.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Understand prepaid and postpaid plans, and choose or change a plan"
+      ],
+      "keywords": [
+        "subscription billing & payment guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Choosing",
+        "#Plan"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Two Kinds of Plan",
+          "duration": 20
+        },
+        {
+          "timestamp": 25,
+          "title": "Which One Fits",
+          "duration": 20
+        },
+        {
+          "timestamp": 45,
+          "title": "See Your Current Plan",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Choose or Change",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "Addons",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "Keep the Bill Correct",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/01-introduction/05-choosing-a-subscription-package.md",
+      "video_file": "05-choosing-a-subscription-package.mp4",
+      "captions_file": "05-choosing-a-subscription-package.vtt",
+      "thumbnail": "05-choosing-a-subscription-package.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "06-parent-guide",
+      "id": "02-role-based--01-school-admin-guide",
       "series": "02-role-based",
       "order": 6,
-      "title": "Parent Guide to 4SCH",
-      "duration_seconds": 600,
-      "description": "Everything parents need to know about 4SCH. Monitor your child's progress, view grades, and pay fees online.",
-      "target_audience": ["Parents"],
-      "learning_objectives": ["View child progress", "Understand grades", "Pay fees", "Communicate with teachers"],
-      "keywords": ["parent", "child progress", "fees", "attendance"],
-      "tags": ["#Parent", "#FeePayment"],
-      "chapters": [{"timestamp": 0, "title": "Dashboard", "duration": 90}, {"timestamp": 90, "title": "Child Progress", "duration": 120}],
-      "video_file": "06-parent-guide.mp4",
-      "captions_file": "06-parent-guide.vtt",
-      "thumbnail": "06-parent-guide.jpg",
-      "published_date": "2024-02-02",
-      "last_updated": "2024-02-02"
+      "title": "School Admin Guide",
+      "duration_seconds": 180,
+      "description": "Find your way around the admin panel and run the daily work of a school.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Find your way around the admin panel and run the daily work of a school"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "admin dashboard & analytics guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#School",
+        "#Admin",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Your Job in 4SCH",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "The Dashboard",
+          "duration": 20
+        },
+        {
+          "timestamp": 40,
+          "title": "Search Instead of Clicking",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "People",
+          "duration": 25
+        },
+        {
+          "timestamp": 75,
+          "title": "Roles",
+          "duration": 15
+        },
+        {
+          "timestamp": 90,
+          "title": "Academics and Timetable",
+          "duration": 10
+        },
+        {
+          "timestamp": 100,
+          "title": "Exams",
+          "duration": 20
+        },
+        {
+          "timestamp": 120,
+          "title": "Fees",
+          "duration": 15
+        },
+        {
+          "timestamp": 135,
+          "title": "Talk to Families",
+          "duration": 10
+        },
+        {
+          "timestamp": 145,
+          "title": "Look After the System",
+          "duration": 15
+        },
+        {
+          "timestamp": 160,
+          "title": "When You Need Help",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/02-role-based/01-school-admin-guide.md",
+      "video_file": "01-school-admin-guide.mp4",
+      "captions_file": "01-school-admin-guide.vtt",
+      "thumbnail": "01-school-admin-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "07-student-guide",
+      "id": "02-role-based--02-teacher-guide",
       "series": "02-role-based",
       "order": 7,
-      "title": "Student Guide to 4SCH",
-      "duration_seconds": 540,
-      "description": "A student's complete guide to using 4SCH. Access timetables, submit assignments, and check your grades.",
-      "target_audience": ["Students"],
-      "learning_objectives": ["View timetable", "Submit assignments", "Check grades", "View announcements"],
-      "keywords": ["student", "timetable", "assignments", "grades"],
-      "tags": ["#Student", "#Academic"],
-      "chapters": [{"timestamp": 0, "title": "Dashboard", "duration": 90}, {"timestamp": 90, "title": "Timetable", "duration": 120}],
-      "video_file": "07-student-guide.mp4",
-      "captions_file": "07-student-guide.vtt",
-      "thumbnail": "07-student-guide.jpg",
-      "published_date": "2024-02-02",
-      "last_updated": "2024-02-02"
+      "title": "Teacher Guide",
+      "duration_seconds": 140,
+      "description": "Do your daily work in 4SCH: attendance, lessons, homework, marks and messages.",
+      "target_audience": [
+        "Teachers"
+      ],
+      "learning_objectives": [
+        "Do your daily work in 4SCH: attendance, lessons, homework, marks and messages"
+      ],
+      "keywords": [
+        "teacher guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Teacher",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Welcome, Teachers",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Sign In",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Your Classes",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Attendance",
+          "duration": 20
+        },
+        {
+          "timestamp": 65,
+          "title": "Lessons and Homework",
+          "duration": 15
+        },
+        {
+          "timestamp": 80,
+          "title": "Marks",
+          "duration": 25
+        },
+        {
+          "timestamp": 105,
+          "title": "After Publication",
+          "duration": 10
+        },
+        {
+          "timestamp": 115,
+          "title": "Messages",
+          "duration": 10
+        },
+        {
+          "timestamp": 125,
+          "title": "Your Own Leave",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/02-role-based/02-teacher-guide.md",
+      "video_file": "02-teacher-guide.mp4",
+      "captions_file": "02-teacher-guide.vtt",
+      "thumbnail": "02-teacher-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "08-student-management",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--03-parent-guide",
+      "series": "02-role-based",
       "order": 8,
-      "title": "Student Management & Enrollment",
-      "duration_seconds": 720,
-      "description": "Complete guide to managing student records in 4SCH. Add students, update information, manage transfers, and handle bulk imports.",
-      "target_audience": ["Administrators", "Class Coordinators"],
-      "learning_objectives": ["Add students individually", "Bulk import students", "Update student info", "Handle transfers"],
-      "keywords": ["student management", "enrollment", "bulk import", "student records"],
-      "tags": ["#StudentManagement", "#Enrollment"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 60}, {"timestamp": 60, "title": "Add Students", "duration": 150}],
-      "video_file": "08-student-management.mp4",
-      "captions_file": "08-student-management.vtt",
-      "thumbnail": "08-student-management.jpg",
-      "published_date": "2024-02-03",
-      "last_updated": "2024-02-03"
+      "title": "Parent Guide",
+      "duration_seconds": 140,
+      "description": "Use the app to follow your child, pay fees and reach the school.",
+      "target_audience": [
+        "Parents",
+        "guardians"
+      ],
+      "learning_objectives": [
+        "Use the app to follow your child, pay fees and reach the school"
+      ],
+      "keywords": [
+        "parent guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Parent",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Everything in the App",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Sign In",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Choose Your Child",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Attendance and Leave",
+          "duration": 20
+        },
+        {
+          "timestamp": 65,
+          "title": "Results",
+          "duration": 15
+        },
+        {
+          "timestamp": 80,
+          "title": "Pay School Fees",
+          "duration": 20
+        },
+        {
+          "timestamp": 100,
+          "title": "Bank Transfer",
+          "duration": 15
+        },
+        {
+          "timestamp": 115,
+          "title": "Talk to Teachers",
+          "duration": 10
+        },
+        {
+          "timestamp": 125,
+          "title": "Closing",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/02-role-based/03-parent-guide.md",
+      "video_file": "03-parent-guide.mp4",
+      "captions_file": "03-parent-guide.vtt",
+      "thumbnail": "03-parent-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "09-attendance-system",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--04-student-guide",
+      "series": "02-role-based",
       "order": 9,
-      "title": "Attendance Tracking & Management",
-      "duration_seconds": 660,
-      "description": "Master the attendance system. Mark attendance on mobile or web, view attendance reports, and manage student absences.",
-      "target_audience": ["Teachers", "Administrators"],
-      "learning_objectives": ["Mark attendance daily", "Generate attendance reports", "Manage excused absences", "View attendance analytics"],
-      "keywords": ["attendance", "tracking", "reports", "absences"],
-      "tags": ["#Attendance", "#Tracking"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 60}, {"timestamp": 60, "title": "Marking Attendance", "duration": 200}],
-      "video_file": "09-attendance-system.mp4",
-      "captions_file": "09-attendance-system.vtt",
-      "thumbnail": "09-attendance-system.jpg",
-      "published_date": "2024-02-03",
-      "last_updated": "2024-02-03"
+      "title": "Student Guide",
+      "duration_seconds": 125,
+      "description": "Find lessons, homework, exams and results in 4SCH.",
+      "target_audience": [
+        "Students"
+      ],
+      "learning_objectives": [
+        "Find lessons, homework, exams and results in 4SCH"
+      ],
+      "keywords": [
+        "student guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Student",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Hello",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Sign In",
+          "duration": 20
+        },
+        {
+          "timestamp": 35,
+          "title": "Your Subjects",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Homework",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "Timetable and Online Classes",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "Online Exams",
+          "duration": 20
+        },
+        {
+          "timestamp": 95,
+          "title": "Your Results",
+          "duration": 15
+        },
+        {
+          "timestamp": 110,
+          "title": "Stay Safe",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/02-role-based/04-student-guide.md",
+      "video_file": "04-student-guide.mp4",
+      "captions_file": "04-student-guide.vtt",
+      "thumbnail": "04-student-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "10-fee-management",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--05-accountant-guide",
+      "series": "02-role-based",
       "order": 10,
-      "title": "Fee Management & Payment",
-      "duration_seconds": 780,
-      "description": "Complete fee management guide. Create fee structures, generate invoices, process payments, and track collections.",
-      "target_audience": ["Administrators", "Finance Officers"],
-      "learning_objectives": ["Create fee structures", "Generate invoices", "Process payments", "Track collections"],
-      "keywords": ["fees", "payment", "invoices", "finance"],
-      "tags": ["#FeeManagement", "#Payment"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 120}, {"timestamp": 120, "title": "Fee Structures", "duration": 180}],
-      "video_file": "10-fee-management.mp4",
-      "captions_file": "10-fee-management.vtt",
-      "thumbnail": "10-fee-management.jpg",
-      "published_date": "2024-02-03",
-      "last_updated": "2024-02-03"
+      "title": "Accountant Guide",
+      "duration_seconds": 150,
+      "description": "Create fees, collect and check payments, and follow the school's money.",
+      "target_audience": [
+        "Accountants",
+        "bursars"
+      ],
+      "learning_objectives": [
+        "Create fees, collect and check payments, and follow the school's money"
+      ],
+      "keywords": [
+        "accountant guide",
+        "fee relief, manual payments & cheques",
+        "income & financial summary"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Accountant",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Your Menu",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Fee Types",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Create a Fee",
+          "duration": 30
+        },
+        {
+          "timestamp": 60,
+          "title": "Cash and Cheques",
+          "duration": 20
+        },
+        {
+          "timestamp": 80,
+          "title": "Online Payments",
+          "duration": 15
+        },
+        {
+          "timestamp": 95,
+          "title": "Bank Transfers",
+          "duration": 15
+        },
+        {
+          "timestamp": 110,
+          "title": "Reductions",
+          "duration": 10
+        },
+        {
+          "timestamp": 120,
+          "title": "Unpaid Fees",
+          "duration": 10
+        },
+        {
+          "timestamp": 130,
+          "title": "Reports",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/02-role-based/05-accountant-guide.md",
+      "video_file": "05-accountant-guide.mp4",
+      "captions_file": "05-accountant-guide.vtt",
+      "thumbnail": "05-accountant-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "11-grading-system",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--06-driver-guide",
+      "series": "02-role-based",
       "order": 11,
-      "title": "Grading & Academic Assessment",
-      "duration_seconds": 720,
-      "description": "Learn the grading system. Create assessments, enter grades, generate report cards, and view academic analytics.",
-      "target_audience": ["Teachers", "Class Coordinators"],
-      "learning_objectives": ["Create assessments", "Enter grades", "Generate report cards", "View analytics"],
-      "keywords": ["grading", "assessment", "report cards", "academic"],
-      "tags": ["#Grading", "#Assessment"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 60}, {"timestamp": 60, "title": "Creating Assessments", "duration": 180}],
-      "video_file": "11-grading-system.mp4",
-      "captions_file": "11-grading-system.vtt",
-      "thumbnail": "11-grading-system.jpg",
-      "published_date": "2024-02-03",
-      "last_updated": "2024-02-03"
+      "title": "Driver Guide",
+      "duration_seconds": 120,
+      "description": "Run a bus trip in the staff app safely.",
+      "target_audience": [
+        "Bus drivers",
+        "helpers"
+      ],
+      "learning_objectives": [
+        "Run a bus trip in the staff app safely"
+      ],
+      "keywords": [
+        "school driver guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Driver",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Safety First",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Get Ready",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Start the Trip",
+          "duration": 20
+        },
+        {
+          "timestamp": 55,
+          "title": "At Each Stop",
+          "duration": 15
+        },
+        {
+          "timestamp": 70,
+          "title": "Finish",
+          "duration": 10
+        },
+        {
+          "timestamp": 80,
+          "title": "When Something Goes Wrong",
+          "duration": 10
+        },
+        {
+          "timestamp": 90,
+          "title": "Fuel and Repairs",
+          "duration": 10
+        },
+        {
+          "timestamp": 100,
+          "title": "If a Trip Does Not Start",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/02-role-based/06-driver-guide.md",
+      "video_file": "06-driver-guide.mp4",
+      "captions_file": "06-driver-guide.vtt",
+      "thumbnail": "06-driver-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "12-communication-hub",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--07-non-teaching-staff-guide",
+      "series": "02-role-based",
       "order": 12,
-      "title": "Communication & Messaging",
-      "duration_seconds": 540,
-      "description": "Use the communication hub effectively. Send announcements, message parents and students, and manage notifications.",
-      "target_audience": ["Teachers", "Administrators"],
-      "learning_objectives": ["Send announcements", "Message parents", "Manage notifications", "Create discussion groups"],
-      "keywords": ["communication", "messaging", "announcements", "notifications"],
-      "tags": ["#Communication", "#Messaging"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 90}, {"timestamp": 90, "title": "Announcements", "duration": 150}],
-      "video_file": "12-communication-hub.mp4",
-      "captions_file": "12-communication-hub.vtt",
-      "thumbnail": "12-communication-hub.jpg",
-      "published_date": "2024-02-03",
-      "last_updated": "2024-02-03"
+      "title": "Guide for Office and Support Staff",
+      "duration_seconds": 115,
+      "description": "Use the menus of your role, and find your own leave, payslips and tasks.",
+      "target_audience": [
+        "Secretaries",
+        "admission officers",
+        "librarians",
+        "other staff"
+      ],
+      "learning_objectives": [
+        "Use the menus of your role, and find your own leave, payslips and tasks"
+      ],
+      "keywords": [
+        "non-teaching staff guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Guide",
+        "#Office",
+        "#Support"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Your Role",
+          "duration": 20
+        },
+        {
+          "timestamp": 25,
+          "title": "What Everyone Has",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Admissions",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Adding a Student",
+          "duration": 15
+        },
+        {
+          "timestamp": 70,
+          "title": "Cards and Certificates",
+          "duration": 10
+        },
+        {
+          "timestamp": 80,
+          "title": "At the Gate",
+          "duration": 20
+        },
+        {
+          "timestamp": 100,
+          "title": "Protect Personal Data",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/02-role-based/07-non-teaching-staff-guide.md",
+      "video_file": "07-non-teaching-staff-guide.mp4",
+      "captions_file": "07-non-teaching-staff-guide.vtt",
+      "thumbnail": "07-non-teaching-staff-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "13-reporting-analytics",
-      "series": "03-feature-deep-dives",
+      "id": "02-role-based--08-super-admin-guide",
+      "series": "02-role-based",
       "order": 13,
-      "title": "Reporting & Analytics",
-      "duration_seconds": 660,
-      "description": "Master 4SCH reporting. Generate attendance, academic, and financial reports. Export data and create custom reports.",
-      "target_audience": ["Administrators", "Teachers"],
-      "learning_objectives": ["Generate standard reports", "Create custom reports", "Export data", "Interpret analytics"],
-      "keywords": ["reporting", "analytics", "data export", "reports"],
-      "tags": ["#Reporting", "#Analytics"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 120}, {"timestamp": 120, "title": "Standard Reports", "duration": 200}],
-      "video_file": "13-reporting-analytics.mp4",
-      "captions_file": "13-reporting-analytics.vtt",
-      "thumbnail": "13-reporting-analytics.jpg",
-      "published_date": "2024-02-04",
-      "last_updated": "2024-02-04"
+      "title": "Super Admin Guide",
+      "duration_seconds": 125,
+      "description": "Create schools, manage plans and payments, and keep the platform healthy.",
+      "target_audience": [
+        "The 4SCH team"
+      ],
+      "learning_objectives": [
+        "Create schools, manage plans and payments, and keep the platform healthy"
+      ],
+      "keywords": [
+        "super admin guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Super",
+        "#Admin",
+        "#Guide"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "The Platform View",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Create a School",
+          "duration": 20
+        },
+        {
+          "timestamp": 40,
+          "title": "If It Fails",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Inquiries",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "Demo Schools",
+          "duration": 20
+        },
+        {
+          "timestamp": 80,
+          "title": "Plans and Payments",
+          "duration": 15
+        },
+        {
+          "timestamp": 95,
+          "title": "Settings to Leave Alone",
+          "duration": 10
+        },
+        {
+          "timestamp": 105,
+          "title": "Regular Checks",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/02-role-based/08-super-admin-guide.md",
+      "video_file": "08-super-admin-guide.mp4",
+      "captions_file": "08-super-admin-guide.vtt",
+      "thumbnail": "08-super-admin-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "14-mobile-app-guide",
-      "series": "03-feature-deep-dives",
+      "id": "04-support--01-common-issues",
+      "series": "04-support",
       "order": 14,
-      "title": "Mobile App Guide & Features",
-      "duration_seconds": 600,
-      "description": "Complete guide to the 4SCH mobile app. Download, install, log in, and use key features on the go.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Download the app", "Install and set up", "Login and sync", "Use offline features"],
-      "keywords": ["mobile app", "smartphone", "iOS", "Android"],
-      "tags": ["#MobileApp", "#Download"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 90}, {"timestamp": 90, "title": "Installation", "duration": 150}],
-      "video_file": "14-mobile-app-guide.mp4",
-      "captions_file": "14-mobile-app-guide.vtt",
-      "thumbnail": "14-mobile-app-guide.jpg",
-      "published_date": "2024-02-04",
-      "last_updated": "2024-02-04"
+      "title": "Fix Common Problems Yourself",
+      "duration_seconds": 125,
+      "description": "Solve the most common problems in a few minutes.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "Solve the most common problems in a few minutes"
+      ],
+      "keywords": [
+        "troubleshooting guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Fix",
+        "#Common",
+        "#Problems"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Try This First",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "I Can't Sign In",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "My Lists Are Empty",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "A Menu Is Missing",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "I Can't Enter Marks",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "Results Can't Be Published",
+          "duration": 15
+        },
+        {
+          "timestamp": 90,
+          "title": "My Payment Is Pending",
+          "duration": 10
+        },
+        {
+          "timestamp": 100,
+          "title": "I Get No Notifications",
+          "duration": 10
+        },
+        {
+          "timestamp": 110,
+          "title": "Still Stuck",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/04-support/01-common-issues.md",
+      "video_file": "01-common-issues.mp4",
+      "captions_file": "01-common-issues.vtt",
+      "thumbnail": "01-common-issues.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "15-common-issues",
+      "id": "04-support--02-faq-walkthrough",
       "series": "04-support",
       "order": 15,
-      "title": "Common Issues & Troubleshooting",
-      "duration_seconds": 540,
-      "description": "Solutions to common 4SCH problems. Troubleshoot login issues, data problems, and technical glitches.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Troubleshoot login issues", "Fix data problems", "Resolve sync issues", "Know when to contact support"],
-      "keywords": ["troubleshooting", "common issues", "error messages", "technical support"],
-      "tags": ["#Troubleshooting", "#Support"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 20}, {"timestamp": 20, "title": "Login Issues", "duration": 40}],
-      "video_file": "15-common-issues.mp4",
-      "captions_file": "15-common-issues.vtt",
-      "thumbnail": "15-common-issues.jpg",
-      "published_date": "2024-02-04",
-      "last_updated": "2024-02-04"
+      "title": "Questions People Often Ask",
+      "duration_seconds": 110,
+      "description": "Get short answers to the most common questions.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "Get short answers to the most common questions"
+      ],
+      "keywords": [
+        "faq"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Questions",
+        "#People",
+        "#Often"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Introduction",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Is There a Website for Parents?",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Can Both Parents Have an Account?",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Will I Be Told if My Child Is Absent?",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "When Can I See Results?",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Can I Take an Online Exam Again?",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Can I Pay Fees in Parts?",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "Where Did My Old Chats Go?",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "Does 4SCH Send SMS?",
+          "duration": 10
+        },
+        {
+          "timestamp": 95,
+          "title": "Is Our Data Deleted if We Don't Pay?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/04-support/02-faq-walkthrough.md",
+      "video_file": "02-faq-walkthrough.mp4",
+      "captions_file": "02-faq-walkthrough.vtt",
+      "thumbnail": "02-faq-walkthrough.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "16-faq-walkthrough",
+      "id": "04-support--03-getting-help",
       "series": "04-support",
       "order": 16,
-      "title": "FAQ Walkthrough",
-      "duration_seconds": 600,
-      "description": "Answers to frequently asked questions about 4SCH. Learn about data security, features, billing, and more.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Find answers to common questions", "Understand 4SCH policies", "Know about data security", "Learn about billing"],
-      "keywords": ["FAQ", "questions", "answers", "support"],
-      "tags": ["#FAQ", "#Support"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 20}, {"timestamp": 20, "title": "Account Questions", "duration": 70}],
-      "video_file": "16-faq-walkthrough.mp4",
-      "captions_file": "16-faq-walkthrough.vtt",
-      "thumbnail": "16-faq-walkthrough.jpg",
-      "published_date": "2024-02-04",
-      "last_updated": "2024-02-04"
+      "title": "How to Get Help",
+      "duration_seconds": 95,
+      "description": "Know whom to ask, and what to send so that you get a quick answer.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "Know whom to ask, and what to send so that you get a quick answer"
+      ],
+      "keywords": [
+        "contact & support"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Get",
+        "#Help"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Look It Up",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Ask Your School First",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "School Admins",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "What to Send",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "What Not to Send",
+          "duration": 15
+        },
+        {
+          "timestamp": 80,
+          "title": "Ideas",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/04-support/03-getting-help.md",
+      "video_file": "03-getting-help.mp4",
+      "captions_file": "03-getting-help.vtt",
+      "thumbnail": "03-getting-help.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "17-getting-help",
-      "series": "04-support",
+      "id": "03-feature-deep-dives--01-fee-management-payment-processing",
+      "series": "03-feature-deep-dives",
       "order": 17,
-      "title": "Getting Help & Support Resources",
-      "duration_seconds": 360,
-      "description": "Know how to get help with 4SCH. Learn about support channels, documentation, and community resources.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Use in-app help", "Access Help Center", "Contact support", "Find community resources"],
-      "keywords": ["support", "help", "contact", "resources"],
-      "tags": ["#Support", "#Help"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 15}, {"timestamp": 15, "title": "In-App Help", "duration": 45}],
-      "video_file": "17-getting-help.mp4",
-      "captions_file": "17-getting-help.vtt",
-      "thumbnail": "17-getting-help.jpg",
-      "published_date": "2024-02-04",
-      "last_updated": "2024-02-04"
+      "title": "School Fees from Start to Finish",
+      "duration_seconds": 120,
+      "description": "Follow a fee from its creation to the receipt and the report.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Follow a fee from its creation to the receipt and the report"
+      ],
+      "keywords": [
+        "accountant guide",
+        "fee relief, manual payments & cheques"
+      ],
+      "tags": [
+        "#4SCH",
+        "#School",
+        "#Fees"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "The Life of a Fee",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Name It",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Build the Fee",
+          "duration": 20
+        },
+        {
+          "timestamp": 50,
+          "title": "What the Parent Sees",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "Three Ways to Pay",
+          "duration": 20
+        },
+        {
+          "timestamp": 80,
+          "title": "Check Before You Approve",
+          "duration": 15
+        },
+        {
+          "timestamp": 95,
+          "title": "Follow Up",
+          "duration": 10
+        },
+        {
+          "timestamp": 105,
+          "title": "See the Result",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/01-fee-management-payment-processing.md",
+      "video_file": "01-fee-management-payment-processing.mp4",
+      "captions_file": "01-fee-management-payment-processing.vtt",
+      "thumbnail": "01-fee-management-payment-processing.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "18-data-security",
+      "id": "03-feature-deep-dives--02-attendance-tracking",
       "series": "03-feature-deep-dives",
       "order": 18,
-      "title": "Data Security & Privacy",
-      "duration_seconds": 480,
-      "description": "Understand 4SCH security. Learn how data is protected, encrypted, and backed up. Understand privacy and compliance.",
-      "target_audience": ["Administrators"],
-      "learning_objectives": ["Understand data encryption", "Know about backups", "Understand privacy policies", "Know compliance standards"],
-      "keywords": ["security", "privacy", "encryption", "compliance"],
-      "tags": ["#Security", "#Privacy"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 20}, {"timestamp": 20, "title": "Encryption", "duration": 80}],
-      "video_file": "18-data-security.mp4",
-      "captions_file": "18-data-security.vtt",
-      "thumbnail": "18-data-security.jpg",
-      "published_date": "2024-02-05",
-      "last_updated": "2024-02-05"
+      "title": "Attendance: Class, Gate, Staff and Bus",
+      "duration_seconds": 100,
+      "description": "Tell the four kinds of attendance apart and use the right one.",
+      "target_audience": [
+        "School Admins",
+        "teachers",
+        "parents"
+      ],
+      "learning_objectives": [
+        "Tell the four kinds of attendance apart and use the right one"
+      ],
+      "keywords": [
+        "attendance reports & analytics",
+        "student entry & exit",
+        "staff attendance & leave"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Attendance",
+        "#Class",
+        "#Gate"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Four Kinds of Attendance",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "In Class",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "At the Gate",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Mismatches",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Leave",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Staff",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "On the Bus",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "Where Parents Look",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/02-attendance-tracking.md",
+      "video_file": "02-attendance-tracking.mp4",
+      "captions_file": "02-attendance-tracking.vtt",
+      "thumbnail": "02-attendance-tracking.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "19-advanced-features",
+      "id": "03-feature-deep-dives--03-assignment-workflow",
       "series": "03-feature-deep-dives",
       "order": 19,
-      "title": "Advanced Features & Customization",
-      "duration_seconds": 660,
-      "description": "Explore advanced 4SCH features. Custom fields, workflows, integrations, and advanced permissions.",
-      "target_audience": ["Administrators"],
-      "learning_objectives": ["Create custom fields", "Set up workflows", "Configure integrations", "Manage advanced permissions"],
-      "keywords": ["advanced features", "customization", "integrations", "workflows"],
-      "tags": ["#Advanced", "#Customization"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 90}, {"timestamp": 90, "title": "Custom Fields", "duration": 150}],
-      "video_file": "19-advanced-features.mp4",
-      "captions_file": "19-advanced-features.vtt",
-      "thumbnail": "19-advanced-features.jpg",
-      "published_date": "2024-02-05",
-      "last_updated": "2024-02-05"
+      "title": "Homework from Task to Feedback",
+      "duration_seconds": 90,
+      "description": "Follow an assignment through all its steps.",
+      "target_audience": [
+        "Teachers",
+        "students",
+        "parents"
+      ],
+      "learning_objectives": [
+        "Follow an assignment through all its steps"
+      ],
+      "keywords": [
+        "assignments"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Homework",
+        "#Task",
+        "#Feedback"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Two Sides",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "The Teacher Creates It",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "The Student Answers",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "The Teacher Reviews",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "A Second Chance",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "Into the Final Result",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/03-assignment-workflow.md",
+      "video_file": "03-assignment-workflow.mp4",
+      "captions_file": "03-assignment-workflow.vtt",
+      "thumbnail": "03-assignment-workflow.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "20-best-practices",
+      "id": "03-feature-deep-dives--04-communication-messaging",
       "series": "03-feature-deep-dives",
       "order": 20,
-      "title": "Best Practices & Tips",
-      "duration_seconds": 540,
-      "description": "Learn best practices for using 4SCH effectively. Tips for administrators, teachers, and parents.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Learn data management best practices", "Understand workflow optimization", "Know security best practices", "Learn efficiency tips"],
-      "keywords": ["best practices", "tips", "efficiency", "optimization"],
-      "tags": ["#BestPractices", "#Tips"],
-      "chapters": [{"timestamp": 0, "title": "Overview", "duration": 60}, {"timestamp": 60, "title": "Admin Tips", "duration": 120}],
-      "video_file": "20-best-practices.mp4",
-      "captions_file": "20-best-practices.vtt",
-      "thumbnail": "20-best-practices.jpg",
-      "published_date": "2024-02-05",
-      "last_updated": "2024-02-05"
+      "title": "Reach the Right People the Right Way",
+      "duration_seconds": 95,
+      "description": "Choose between diary, announcement, notification, slider, chat and WhatsApp.",
+      "target_audience": [
+        "School Admins",
+        "teachers"
+      ],
+      "learning_objectives": [
+        "Choose between diary, announcement, notification, slider, chat and WhatsApp"
+      ],
+      "keywords": [
+        "student diary, announcements & notifications",
+        "reminders & whatsapp"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Reach",
+        "#Right",
+        "#People"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Which One Should I Use?",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "One Student",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "One Class",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Many People",
+          "duration": 20
+        },
+        {
+          "timestamp": 55,
+          "title": "One Person",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "A Picture",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "WhatsApp and Reminders",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/04-communication-messaging.md",
+      "video_file": "04-communication-messaging.mp4",
+      "captions_file": "04-communication-messaging.vtt",
+      "thumbnail": "04-communication-messaging.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     },
     {
-      "id": "21-system-updates",
-      "series": "04-support",
+      "id": "03-feature-deep-dives--05-reports-analytics",
+      "series": "03-feature-deep-dives",
       "order": 21,
-      "title": "System Updates & What's New",
-      "duration_seconds": 420,
-      "description": "Stay informed about 4SCH updates. Learn about new features, improvements, and how to adapt to changes.",
-      "target_audience": ["All Users"],
-      "learning_objectives": ["Understand update process", "Learn about new features", "Know what's changed", "Get update notifications"],
-      "keywords": ["updates", "new features", "improvements", "releases"],
-      "tags": ["#Updates", "#NewFeatures"],
-      "chapters": [{"timestamp": 0, "title": "Intro", "duration": 30}, {"timestamp": 30, "title": "Recent Updates", "duration": 120}],
-      "video_file": "21-system-updates.mp4",
-      "captions_file": "21-system-updates.vtt",
-      "thumbnail": "21-system-updates.jpg",
-      "published_date": "2024-02-05",
-      "last_updated": "2024-02-05"
+      "title": "Find the Right Report",
+      "duration_seconds": 90,
+      "description": "Know which report answers which question, and export it.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Know which report answers which question, and export it"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "admin dashboard & analytics guide",
+        "income & financial summary"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Find",
+        "#Right",
+        "#Report"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Start With a Question",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "How Is One Student Doing?",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "How Did the Class Do?",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Who Was Absent?",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Where Is Our Money?",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Take It With You",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "Check the Year",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/05-reports-analytics.md",
+      "video_file": "05-reports-analytics.mp4",
+      "captions_file": "05-reports-analytics.vtt",
+      "thumbnail": "05-reports-analytics.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--06-transportation-management",
+      "series": "03-feature-deep-dives",
+      "order": 22,
+      "title": "Set Up School Transport",
+      "duration_seconds": 100,
+      "description": "Set up buses and routes, and give passengers a place.",
+      "target_audience": [
+        "School Admins",
+        "transport staff"
+      ],
+      "learning_objectives": [
+        "Set up buses and routes, and give passengers a place"
+      ],
+      "keywords": [
+        "transportation"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Set",
+        "#Up",
+        "#School"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "The Order Matters",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Vehicles and Stops",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Routes",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Drivers",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Requests From Families",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Someone Pays at the Office",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "During the Trip",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "Costs",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/06-transportation-management.md",
+      "video_file": "06-transportation-management.mp4",
+      "captions_file": "06-transportation-management.vtt",
+      "thumbnail": "06-transportation-management.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--07-data-import-export",
+      "series": "03-feature-deep-dives",
+      "order": 23,
+      "title": "Import and Export Lists",
+      "duration_seconds": 90,
+      "description": "Add long lists from a file, and export data safely.",
+      "target_audience": [
+        "School Admins",
+        "office staff"
+      ],
+      "learning_objectives": [
+        "Add long lists from a file, and export data safely"
+      ],
+      "keywords": [
+        "data import & export guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Import",
+        "#Export",
+        "#Lists"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Why Use a File?",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Always the Same Steps",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "What You Can Import",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Dates and Phone Numbers",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Test First",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Export a List",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "A Copy of Everything",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/07-data-import-export.md",
+      "video_file": "07-data-import-export.mp4",
+      "captions_file": "07-data-import-export.vtt",
+      "thumbnail": "07-data-import-export.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--08-system-configuration",
+      "series": "03-feature-deep-dives",
+      "order": 24,
+      "title": "School Settings Explained",
+      "duration_seconds": 105,
+      "description": "Know what each settings page does, and what to set first.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Know what each settings page does, and what to set first"
+      ],
+      "keywords": [
+        "school administrator guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#School",
+        "#Settings",
+        "#Explained"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Set These First",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "The School Year",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Payments",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Forms and Emails",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Reminders and WhatsApp",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "Texts for Families",
+          "duration": 10
+        },
+        {
+          "timestamp": 80,
+          "title": "Leave This One Empty",
+          "duration": 10
+        },
+        {
+          "timestamp": 90,
+          "title": "Your Website",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/08-system-configuration.md",
+      "video_file": "08-system-configuration.mp4",
+      "captions_file": "08-system-configuration.vtt",
+      "thumbnail": "08-system-configuration.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--09-online-exams-overview",
+      "series": "03-feature-deep-dives",
+      "order": 25,
+      "title": "Online Exams at a Glance",
+      "duration_seconds": 85,
+      "description": "Understand how an online exam works, and who does what.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "Understand how an online exam works, and who does what"
+      ],
+      "keywords": [
+        "online exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Online",
+        "#Exams",
+        "#Glance"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What It Is",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Who Does What",
+          "duration": 20
+        },
+        {
+          "timestamp": 35,
+          "title": "The Exam Key",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "One Attempt",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "The Result",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "Next Video",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/09-online-exams-overview.md",
+      "video_file": "09-online-exams-overview.mp4",
+      "captions_file": "09-online-exams-overview.vtt",
+      "thumbnail": "09-online-exams-overview.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--10-online-exams-teacher-guide",
+      "series": "03-feature-deep-dives",
+      "order": 26,
+      "title": "Online Exams for Teachers",
+      "duration_seconds": 100,
+      "description": "Create an online exam, add questions and read the results.",
+      "target_audience": [
+        "Teachers",
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Create an online exam, add questions and read the results"
+      ],
+      "keywords": [
+        "online exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Online",
+        "#Exams",
+        "#Teachers"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Create the Exam",
+          "duration": 20
+        },
+        {
+          "timestamp": 25,
+          "title": "Write Questions",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Or Upload Them",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Add Them to the Exam",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "Check Before the Start",
+          "duration": 10
+        },
+        {
+          "timestamp": 75,
+          "title": "On the Day",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "Read the Results",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/10-online-exams-teacher-guide.md",
+      "video_file": "10-online-exams-teacher-guide.mp4",
+      "captions_file": "10-online-exams-teacher-guide.vtt",
+      "thumbnail": "10-online-exams-teacher-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--11-online-exams-student-guide",
+      "series": "03-feature-deep-dives",
+      "order": 27,
+      "title": "Take an Online Exam",
+      "duration_seconds": 90,
+      "description": "Prepare for an online exam, and take it without losing your answers.",
+      "target_audience": [
+        "Students"
+      ],
+      "learning_objectives": [
+        "Prepare for an online exam, and take it without losing your answers"
+      ],
+      "keywords": [
+        "online exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Take",
+        "#Online",
+        "#Exam"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Before You Start",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Open the Exam",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Answer",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Stay in the App",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Submit",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "See Your Result",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/11-online-exams-student-guide.md",
+      "video_file": "11-online-exams-student-guide.mp4",
+      "captions_file": "11-online-exams-student-guide.vtt",
+      "thumbnail": "11-online-exams-student-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--12-offline-exams-overview",
+      "series": "03-feature-deep-dives",
+      "order": 28,
+      "title": "Written Exams at a Glance",
+      "duration_seconds": 90,
+      "description": "See the path of a written exam, from the grades to the published result.",
+      "target_audience": [
+        "Everyone"
+      ],
+      "learning_objectives": [
+        "See the path of a written exam, from the grades to the published result"
+      ],
+      "keywords": [
+        "offline exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Written",
+        "#Exams",
+        "#Glance"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What It Is",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Six Steps",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Marks During the Term",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Draft and Published",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "What Families See",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "If Something Is Wrong",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/12-offline-exams-overview.md",
+      "video_file": "12-offline-exams-overview.mp4",
+      "captions_file": "12-offline-exams-overview.vtt",
+      "thumbnail": "12-offline-exams-overview.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--13-offline-exams-admin-teacher-guide",
+      "series": "03-feature-deep-dives",
+      "order": 29,
+      "title": "Written Exams Step by Step",
+      "duration_seconds": 120,
+      "description": "Create an exam, enter the marks and publish the results.",
+      "target_audience": [
+        "School Admins",
+        "teachers"
+      ],
+      "learning_objectives": [
+        "Create an exam, enter the marks and publish the results"
+      ],
+      "keywords": [
+        "offline exams guide",
+        "continuous assessment (ca) system"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Written",
+        "#Exams",
+        "#Step"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Admin: Set the Grades",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Admin: Create the Exam",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Admin: Add the Timetable",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Teacher: Enter Marks",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Teacher: Use a File",
+          "duration": 20
+        },
+        {
+          "timestamp": 80,
+          "title": "Admin: Check",
+          "duration": 10
+        },
+        {
+          "timestamp": 90,
+          "title": "Admin: Publish",
+          "duration": 15
+        },
+        {
+          "timestamp": 105,
+          "title": "Correct a Mark",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/13-offline-exams-admin-teacher-guide.md",
+      "video_file": "13-offline-exams-admin-teacher-guide.mp4",
+      "captions_file": "13-offline-exams-admin-teacher-guide.vtt",
+      "thumbnail": "13-offline-exams-admin-teacher-guide.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--14-exam-system-comparison",
+      "series": "03-feature-deep-dives",
+      "order": 30,
+      "title": "Online or Written Exam?",
+      "duration_seconds": 75,
+      "description": "Choose the right kind of exam.",
+      "target_audience": [
+        "School Admins",
+        "teachers"
+      ],
+      "learning_objectives": [
+        "Choose the right kind of exam"
+      ],
+      "keywords": [
+        "exam management - complete guide",
+        "online exams guide",
+        "offline exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Online",
+        "#Written",
+        "#Exam"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Two Kinds of Exam",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Marking",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "What Students Need",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Grades and Terms",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Good Uses",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "Use Both",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/14-exam-system-comparison.md",
+      "video_file": "14-exam-system-comparison.mp4",
+      "captions_file": "14-exam-system-comparison.vtt",
+      "thumbnail": "14-exam-system-comparison.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--15-holidays-and-school-calendar",
+      "series": "03-feature-deep-dives",
+      "order": 31,
+      "title": "Holidays and Days Off",
+      "duration_seconds": 85,
+      "description": "Add holidays, and know what they change.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Add holidays, and know what they change"
+      ],
+      "keywords": [
+        "holidays & school calendar",
+        "session year & academic calendar setup"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Holidays",
+        "#Days",
+        "#Off"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Two Kinds of Days Off",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Weekly Days Off",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Add a Holiday",
+          "duration": 20
+        },
+        {
+          "timestamp": 45,
+          "title": "What Changes",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Only One Class",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "If It Is Refused",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/15-holidays-and-school-calendar.md",
+      "video_file": "15-holidays-and-school-calendar.mp4",
+      "captions_file": "15-holidays-and-school-calendar.vtt",
+      "thumbnail": "15-holidays-and-school-calendar.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--16-continuous-assessment-system",
+      "series": "03-feature-deep-dives",
+      "order": 32,
+      "title": "Continuous Assessment Explained",
+      "duration_seconds": 105,
+      "description": "Set up CA1, CA2 and the exam, and enter the marks during the term.",
+      "target_audience": [
+        "School Admins",
+        "teachers"
+      ],
+      "learning_objectives": [
+        "Set up CA1, CA2 and the exam, and enter the marks during the term"
+      ],
+      "keywords": [
+        "continuous assessment (ca) system"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Continuous",
+        "#Assessment",
+        "#Explained"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "How a Term Mark Is Made",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Create the Term Exam",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Create the Exam",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Configure the CAs",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Marks During the Term",
+          "duration": 20
+        },
+        {
+          "timestamp": 75,
+          "title": "Publish",
+          "duration": 10
+        },
+        {
+          "timestamp": 85,
+          "title": "What Families See",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/16-continuous-assessment-system.md",
+      "video_file": "16-continuous-assessment-system.mp4",
+      "captions_file": "16-continuous-assessment-system.vtt",
+      "thumbnail": "16-continuous-assessment-system.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "03-feature-deep-dives--17-lessons-and-topics",
+      "series": "03-feature-deep-dives",
+      "order": 33,
+      "title": "Share Lessons With Your Class",
+      "duration_seconds": 80,
+      "description": "Create lessons and topics with files, videos and links.",
+      "target_audience": [
+        "Teachers"
+      ],
+      "learning_objectives": [
+        "Create lessons and topics with files, videos and links"
+      ],
+      "keywords": [
+        "lessons & topics"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Share",
+        "#Lessons",
+        "#Class"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Lesson and Topic",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create a Lesson",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Add Topics",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Add Material",
+          "duration": 20
+        },
+        {
+          "timestamp": 55,
+          "title": "What Students See",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "If a Lesson Is Missing",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/03-feature-deep-dives/17-lessons-and-topics.md",
+      "video_file": "17-lessons-and-topics.mp4",
+      "captions_file": "17-lessons-and-topics.vtt",
+      "thumbnail": "17-lessons-and-topics.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--01-bulk-student-import",
+      "series": "05-feature-focused",
+      "order": 34,
+      "title": "Add a Whole Class From a File",
+      "duration_seconds": 70,
+      "description": "Import the students of one class section with their guardians.",
+      "target_audience": [
+        "School Admins",
+        "office staff"
+      ],
+      "learning_objectives": [
+        "Import the students of one class section with their guardians"
+      ],
+      "keywords": [
+        "data import & export guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Add",
+        "#Whole",
+        "#Class"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Choose the Class",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Get the Template",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Fill It In",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Upload",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Check",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/01-bulk-student-import.md",
+      "video_file": "01-bulk-student-import.mp4",
+      "captions_file": "01-bulk-student-import.vtt",
+      "thumbnail": "01-bulk-student-import.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--01-class-announcements",
+      "series": "05-feature-focused",
+      "order": 35,
+      "title": "Send an Announcement to a Class",
+      "duration_seconds": 55,
+      "description": "Send news and files to one or more class sections.",
+      "target_audience": [
+        "Teachers",
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Send news and files to one or more class sections"
+      ],
+      "keywords": [
+        "student diary, announcements & notifications"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Send",
+        "#Announcement",
+        "#Class"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "When to Use It",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Write It",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "What Teachers Can Do",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Where Students Read It",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/01-class-announcements.md",
+      "video_file": "01-class-announcements.mp4",
+      "captions_file": "01-class-announcements.vtt",
+      "thumbnail": "01-class-announcements.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--01-timetable-builder",
+      "series": "05-feature-focused",
+      "order": 36,
+      "title": "Build a Class Timetable by Hand",
+      "duration_seconds": 65,
+      "description": "Set up the school day, and place the subjects of a class.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Set up the school day, and place the subjects of a class"
+      ],
+      "keywords": [
+        "timetable setup & auto generate"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Build",
+        "#Class",
+        "#Timetable"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Set Up the Day",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Add Breaks",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Place the Subjects",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Done",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/01-timetable-builder.md",
+      "video_file": "01-timetable-builder.mp4",
+      "captions_file": "01-timetable-builder.vtt",
+      "thumbnail": "01-timetable-builder.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--02-exam-setup",
+      "series": "05-feature-focused",
+      "order": 37,
+      "title": "Create an Exam and Its Timetable",
+      "duration_seconds": 70,
+      "description": "Set up an exam, so that teachers can enter marks.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Set up an exam, so that teachers can enter marks"
+      ],
+      "keywords": [
+        "offline exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Exam",
+        "#Its"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Grades First",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create the Exam",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Add the Timetable",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Why the Dates Matter",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Careful When You Remove a Subject",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/02-exam-setup.md",
+      "video_file": "02-exam-setup.mp4",
+      "captions_file": "02-exam-setup.vtt",
+      "thumbnail": "02-exam-setup.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--02-parent-messaging",
+      "series": "05-feature-focused",
+      "order": 38,
+      "title": "Write to a Parent",
+      "duration_seconds": 70,
+      "description": "Use chat and the student diary to reach a parent.",
+      "target_audience": [
+        "Teachers",
+        "staff"
+      ],
+      "learning_objectives": [
+        "Use chat and the student diary to reach a parent"
+      ],
+      "keywords": [
+        "teacher guide",
+        "student diary, announcements & notifications"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Write",
+        "#Parent"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Chat or Diary?",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Start a Chat",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Write a Diary Note",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Write With Care",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Good to Know",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/02-parent-messaging.md",
+      "video_file": "02-parent-messaging.mp4",
+      "captions_file": "02-parent-messaging.vtt",
+      "thumbnail": "02-parent-messaging.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--02-student-promotion",
+      "series": "05-feature-focused",
+      "order": 39,
+      "title": "Promote Students to the Next Class",
+      "duration_seconds": 75,
+      "description": "Move students to the new session year safely.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Move students to the new session year safely"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "session year & academic calendar setup"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Promote",
+        "#Students",
+        "#Next"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Make a Backup",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create the New Year",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Promote",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Switch the Default",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Check",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/02-student-promotion.md",
+      "video_file": "02-student-promotion.mp4",
+      "captions_file": "02-student-promotion.vtt",
+      "thumbnail": "02-student-promotion.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--03-attendance-correction",
+      "series": "05-feature-focused",
+      "order": 40,
+      "title": "Correct Attendance",
+      "duration_seconds": 65,
+      "description": "Change attendance that was submitted with a mistake.",
+      "target_audience": [
+        "Class teachers",
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Change attendance that was submitted with a mistake"
+      ],
+      "keywords": [
+        "attendance reports & analytics",
+        "student leave"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Correct",
+        "#Attendance"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "It Happens",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Open the Same Day",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Change and Submit",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Students on Leave",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Who Can Do This",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/03-attendance-correction.md",
+      "video_file": "03-attendance-correction.mp4",
+      "captions_file": "03-attendance-correction.vtt",
+      "thumbnail": "03-attendance-correction.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--03-live-route-tracking",
+      "series": "05-feature-focused",
+      "order": 41,
+      "title": "Follow the School Bus",
+      "duration_seconds": 65,
+      "description": "See where the bus is, and know what to do if it does not move.",
+      "target_audience": [
+        "Parents"
+      ],
+      "learning_objectives": [
+        "See where the bus is, and know what to do if it does not move"
+      ],
+      "keywords": [
+        "transportation",
+        "parent guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Follow",
+        "#School",
+        "#Bus"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Open Transportation",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Live Tracking",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "If the Bus Does Not Move",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Report a Problem",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Renew in Time",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/03-live-route-tracking.md",
+      "video_file": "03-live-route-tracking.mp4",
+      "captions_file": "03-live-route-tracking.vtt",
+      "thumbnail": "03-live-route-tracking.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--03-report-card-generation",
+      "series": "05-feature-focused",
+      "order": 42,
+      "title": "Print Report Cards",
+      "duration_seconds": 60,
+      "description": "Go from published results to printed report cards.",
+      "target_audience": [
+        "School Admins",
+        "class teachers"
+      ],
+      "learning_objectives": [
+        "Go from published results to printed report cards"
+      ],
+      "keywords": [
+        "result assessment & report cards"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Print",
+        "#Report",
+        "#Cards"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Before You Print",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Incomplete?",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Remarks",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Publish",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Print",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/03-report-card-generation.md",
+      "video_file": "03-report-card-generation.mp4",
+      "captions_file": "03-report-card-generation.vtt",
+      "thumbnail": "03-report-card-generation.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--04-attendance-reports",
+      "series": "05-feature-focused",
+      "order": 43,
+      "title": "Read Attendance Reports",
+      "duration_seconds": 70,
+      "description": "See attendance for a day, a month or one student.",
+      "target_audience": [
+        "School Admins",
+        "class teachers"
+      ],
+      "learning_objectives": [
+        "See attendance for a day, a month or one student"
+      ],
+      "keywords": [
+        "attendance reports & analytics"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Read",
+        "#Attendance",
+        "#Reports"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "One Day",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "One Month",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "One Student",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "An Empty Day",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Export",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/04-attendance-reports.md",
+      "video_file": "04-attendance-reports.mp4",
+      "captions_file": "04-attendance-reports.vtt",
+      "thumbnail": "04-attendance-reports.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--04-fee-structure-setup",
+      "series": "05-feature-focused",
+      "order": 44,
+      "title": "Create a Fee for a Term",
+      "duration_seconds": 75,
+      "description": "Create a term fee with installments and optional fees.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Create a term fee with installments and optional fees"
+      ],
+      "keywords": [
+        "accountant guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Fee",
+        "#Term"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Create Fee Types",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Name and Classes",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Compulsory Fees",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Installments",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Optional Fees",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/04-fee-structure-setup.md",
+      "video_file": "04-fee-structure-setup.mp4",
+      "captions_file": "04-fee-structure-setup.vtt",
+      "thumbnail": "04-fee-structure-setup.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--04-user-permissions",
+      "series": "05-feature-focused",
+      "order": 45,
+      "title": "Create a Role for Your Staff",
+      "duration_seconds": 80,
+      "description": "Give each person only the access they need.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Give each person only the access they need"
+      ],
+      "keywords": [
+        "roles & permissions guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Role",
+        "#Staff"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Why Roles?",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create the Role",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Tick the Permissions",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Give It to Someone",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Be Careful With These",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "If a Menu Is Still Missing",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/04-user-permissions.md",
+      "video_file": "04-user-permissions.mp4",
+      "captions_file": "04-user-permissions.vtt",
+      "thumbnail": "04-user-permissions.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--05-assignment-creation",
+      "series": "05-feature-focused",
+      "order": 46,
+      "title": "Create an Assignment",
+      "duration_seconds": 65,
+      "description": "Give homework online with a clear due date.",
+      "target_audience": [
+        "Teachers"
+      ],
+      "learning_objectives": [
+        "Give homework online with a clear due date"
+      ],
+      "keywords": [
+        "assignments"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Assignment"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Open the Page",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Class and Subject",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Say What to Do",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Date and Points",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "A Second Chance",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/05-assignment-creation.md",
+      "video_file": "05-assignment-creation.mp4",
+      "captions_file": "05-assignment-creation.vtt",
+      "thumbnail": "05-assignment-creation.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--05-fee-receipts",
+      "series": "05-feature-focused",
+      "order": 47,
+      "title": "Fee Receipts",
+      "duration_seconds": 55,
+      "description": "Find and download the receipt of a payment.",
+      "target_audience": [
+        "Accountants",
+        "parents"
+      ],
+      "learning_objectives": [
+        "Find and download the receipt of a payment"
+      ],
+      "keywords": [
+        "accountant guide",
+        "parent guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Fee",
+        "#Receipts"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "No Separate Invoice",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "At the School",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "In the Parent App",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "No Receipt Yet?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/05-fee-receipts.md",
+      "video_file": "05-fee-receipts.mp4",
+      "captions_file": "05-fee-receipts.vtt",
+      "thumbnail": "05-fee-receipts.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--05-payment-gateway-config",
+      "series": "05-feature-focused",
+      "order": 48,
+      "title": "Connect a Payment Provider",
+      "duration_seconds": 70,
+      "description": "Connect Paystack or another provider, so that parents can pay online.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Connect Paystack or another provider, so that parents can pay online"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "integrations"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Connect",
+        "#Payment",
+        "#Provider"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What You Need",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Enter the Keys",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "The Webhook",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Test It",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Keep Keys Secret",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/05-payment-gateway-config.md",
+      "video_file": "05-payment-gateway-config.mp4",
+      "captions_file": "05-payment-gateway-config.vtt",
+      "thumbnail": "05-payment-gateway-config.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--06-backup-export",
+      "series": "05-feature-focused",
+      "order": 49,
+      "title": "Back Up Your School",
+      "duration_seconds": 60,
+      "description": "Make a backup, and know when to use it.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Make a backup, and know when to use it"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "data import & export guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Back",
+        "#Up",
+        "#School"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "When to Do It",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Make a Backup",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Restoring Is Serious",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Only One List?",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Store It Safely",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/06-backup-export.md",
+      "video_file": "06-backup-export.mp4",
+      "captions_file": "06-backup-export.vtt",
+      "thumbnail": "06-backup-export.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--06-grading-assignments",
+      "series": "05-feature-focused",
+      "order": 50,
+      "title": "Review and Grade Homework",
+      "duration_seconds": 65,
+      "description": "Accept or reject submissions, and give points and feedback.",
+      "target_audience": [
+        "Teachers"
+      ],
+      "learning_objectives": [
+        "Accept or reject submissions, and give points and feedback"
+      ],
+      "keywords": [
+        "assignments"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Review",
+        "#Grade",
+        "#Homework"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Open the Submissions",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Look at the Work",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Accept",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Reject",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Don't Leave Any Open",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/06-grading-assignments.md",
+      "video_file": "06-grading-assignments.mp4",
+      "captions_file": "06-grading-assignments.vtt",
+      "thumbnail": "06-grading-assignments.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--06-online-payment-setup",
+      "series": "05-feature-focused",
+      "order": 51,
+      "title": "Pay School Fees Online",
+      "duration_seconds": 75,
+      "description": "Pay a fee in the app and get the receipt.",
+      "target_audience": [
+        "Parents"
+      ],
+      "learning_objectives": [
+        "Pay a fee in the app and get the receipt"
+      ],
+      "keywords": [
+        "parent guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Pay",
+        "#School",
+        "#Fees"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Choose the Fee",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Full or in Parts",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Pay",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "If It Says Pending",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Receipt",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "No Pay Button?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/06-online-payment-setup.md",
+      "video_file": "06-online-payment-setup.mp4",
+      "captions_file": "06-online-payment-setup.vtt",
+      "thumbnail": "06-online-payment-setup.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--07-fee-discounts",
+      "series": "05-feature-focused",
+      "order": 52,
+      "title": "Give a Fee Relief",
+      "duration_seconds": 80,
+      "description": "Reduce what a student owes, and undo it if necessary.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Reduce what a student owes, and undo it if necessary"
+      ],
+      "keywords": [
+        "fee relief, manual payments & cheques"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Give",
+        "#Fee",
+        "#Relief"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What It Is For",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Choose the Student",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Choose the Fee",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Amount or Percentage",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "What the Parent Sees",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "In Your Reports",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/07-fee-discounts.md",
+      "video_file": "07-fee-discounts.mp4",
+      "captions_file": "07-fee-discounts.vtt",
+      "thumbnail": "07-fee-discounts.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--07-teacher-subject-assignment",
+      "series": "05-feature-focused",
+      "order": 53,
+      "title": "Give Teachers Their Classes",
+      "duration_seconds": 70,
+      "description": "Choose class teachers and subject teachers.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Choose class teachers and subject teachers"
+      ],
+      "keywords": [
+        "teacher-subject assignment guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Give",
+        "#Teachers",
+        "#Their"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Why This Page Matters",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Subjects of the Class",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Choose the Teachers",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Two Different Jobs",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "When a Teacher Leaves",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/07-teacher-subject-assignment.md",
+      "video_file": "07-teacher-subject-assignment.mp4",
+      "captions_file": "07-teacher-subject-assignment.vtt",
+      "thumbnail": "07-teacher-subject-assignment.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--08-online-exam-creation",
+      "series": "05-feature-focused",
+      "order": 54,
+      "title": "Create a Short Online Quiz",
+      "duration_seconds": 65,
+      "description": "Create a ten-minute quiz with five questions.",
+      "target_audience": [
+        "Teachers"
+      ],
+      "learning_objectives": [
+        "Create a ten-minute quiz with five questions"
+      ],
+      "keywords": [
+        "online exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Short",
+        "#Online"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Our Plan",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create It",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Add Five Questions",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Check",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "Run It",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/08-online-exam-creation.md",
+      "video_file": "08-online-exam-creation.mp4",
+      "captions_file": "08-online-exam-creation.vtt",
+      "thumbnail": "08-online-exam-creation.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--08-report-card-customization",
+      "series": "05-feature-focused",
+      "order": 55,
+      "title": "Choose What Is on the Report Card",
+      "duration_seconds": 70,
+      "description": "Set the options, remarks and activities of the report card.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Set the options, remarks and activities of the report card"
+      ],
+      "keywords": [
+        "result assessment & report cards"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Choose",
+        "#Report",
+        "#Card"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Logo and Signature",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Card Options",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Activities",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Ready-Made Remarks",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Look Before You Print",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/08-report-card-customization.md",
+      "video_file": "08-report-card-customization.mp4",
+      "captions_file": "08-report-card-customization.vtt",
+      "thumbnail": "08-report-card-customization.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--08-route-creation",
+      "series": "05-feature-focused",
+      "order": 56,
+      "title": "Create a Bus Route",
+      "duration_seconds": 65,
+      "description": "Create a route with stops, times, a bus and a driver.",
+      "target_audience": [
+        "School Admins",
+        "transport staff"
+      ],
+      "learning_objectives": [
+        "Create a route with stops, times, a bus and a driver"
+      ],
+      "keywords": [
+        "transportation"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Create",
+        "#Bus",
+        "#Route"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Before You Start",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create the Route",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Add the Stops",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Bus and Driver",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Test It",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/08-route-creation.md",
+      "video_file": "08-route-creation.mp4",
+      "captions_file": "08-route-creation.vtt",
+      "thumbnail": "08-route-creation.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--09-finding-and-exporting-reports",
+      "series": "05-feature-focused",
+      "order": 57,
+      "title": "Filter and Export a List",
+      "duration_seconds": 60,
+      "description": "Get exactly the rows you need into a spreadsheet.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Get exactly the rows you need into a spreadsheet"
+      ],
+      "keywords": [
+        "school administrator guide",
+        "data import & export guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Filter",
+        "#Export",
+        "#List"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "No Report Builder Needed",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Filter First",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Export",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Work With It",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Clean Up",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/09-finding-and-exporting-reports.md",
+      "video_file": "09-finding-and-exporting-reports.mp4",
+      "captions_file": "09-finding-and-exporting-reports.vtt",
+      "thumbnail": "09-finding-and-exporting-reports.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--10-admin-dashboard-analytics",
+      "series": "05-feature-focused",
+      "order": 58,
+      "title": "Read the Admin Dashboard",
+      "duration_seconds": 80,
+      "description": "Use the dashboard for a two-minute check every morning.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Use the dashboard for a two-minute check every morning"
+      ],
+      "keywords": [
+        "admin dashboard & analytics guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Read",
+        "#Admin",
+        "#Dashboard"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Your Morning Check",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Who Is Here Today?",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Money",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Overdue Fees",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Change the View",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "Go Deeper",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/10-admin-dashboard-analytics.md",
+      "video_file": "10-admin-dashboard-analytics.mp4",
+      "captions_file": "10-admin-dashboard-analytics.vtt",
+      "thumbnail": "10-admin-dashboard-analytics.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--11-expense-management",
+      "series": "05-feature-focused",
+      "order": 59,
+      "title": "Record School Expenses",
+      "duration_seconds": 55,
+      "description": "Record what the school spends, without counting anything twice.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Record what the school spends, without counting anything twice"
+      ],
+      "keywords": [
+        "expense management guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Record",
+        "#School",
+        "#Expenses"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Categories",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Record an Expense",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Don't Enter These",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "See Where the Money Goes",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/11-expense-management.md",
+      "video_file": "11-expense-management.mp4",
+      "captions_file": "11-expense-management.vtt",
+      "thumbnail": "11-expense-management.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--12-gallery-management",
+      "series": "05-feature-focused",
+      "order": 60,
+      "title": "Share Photos of a School Event",
+      "duration_seconds": 65,
+      "description": "Create an album that families can see in the app.",
+      "target_audience": [
+        "School Admins",
+        "staff who manage the gallery"
+      ],
+      "learning_objectives": [
+        "Create an album that families can see in the app"
+      ],
+      "keywords": [
+        "school gallery management"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Share",
+        "#Photos",
+        "#School"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Ask First",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create the Album",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Add Pictures and Videos",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Where It Appears",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Change It Later",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/12-gallery-management.md",
+      "video_file": "12-gallery-management.mp4",
+      "captions_file": "12-gallery-management.vtt",
+      "thumbnail": "12-gallery-management.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--13-homepage-content-management",
+      "series": "05-feature-focused",
+      "order": 61,
+      "title": "Set Up Your School Website",
+      "duration_seconds": 80,
+      "description": "Choose a template and fill in the public website of your school.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Choose a template and fill in the public website of your school"
+      ],
+      "keywords": [
+        "school website & homepage"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Set",
+        "#Up",
+        "#School"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Your Own Website",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Choose a Template",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Colours and Texts",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Help People Find You",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Pictures and Questions",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Online Admission",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/13-homepage-content-management.md",
+      "video_file": "13-homepage-content-management.mp4",
+      "captions_file": "13-homepage-content-management.vtt",
+      "thumbnail": "13-homepage-content-management.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--14-notification-settings",
+      "series": "05-feature-focused",
+      "order": 62,
+      "title": "Send a Notification",
+      "duration_seconds": 65,
+      "description": "Send a short message to the right people.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Send a short message to the right people"
+      ],
+      "keywords": [
+        "notifications for admins",
+        "push notifications"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Send",
+        "#Notification"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What 4SCH Sends by Itself",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Send Your Own",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Keep It Short",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Someone Did Not Get It",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "About the Settings Page",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/14-notification-settings.md",
+      "video_file": "14-notification-settings.mp4",
+      "captions_file": "14-notification-settings.vtt",
+      "thumbnail": "14-notification-settings.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--15-session-year-calendar",
+      "series": "05-feature-focused",
+      "order": 63,
+      "title": "Start a New School Year",
+      "duration_seconds": 80,
+      "description": "Create a session year, copy your setup and use semesters.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Create a session year, copy your setup and use semesters"
+      ],
+      "keywords": [
+        "session year & academic calendar setup"
+      ],
+      "tags": [
+        "#4SCH",
+        "#New",
+        "#School",
+        "#Year"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What a Session Year Is",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create It",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Copy Your Setup",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Semesters",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Make It the Default",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "Look Back",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/15-session-year-calendar.md",
+      "video_file": "15-session-year-calendar.mp4",
+      "captions_file": "15-session-year-calendar.vtt",
+      "thumbnail": "15-session-year-calendar.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--16-ca-mobile-apps",
+      "series": "05-feature-focused",
+      "order": 64,
+      "title": "Continuous Assessment in the Apps",
+      "duration_seconds": 80,
+      "description": "Enter CA marks in the staff app, and read them in the student and parent app.",
+      "target_audience": [
+        "Teachers",
+        "students",
+        "parents"
+      ],
+      "learning_objectives": [
+        "Enter CA marks in the staff app, and read them in the student and parent app"
+      ],
+      "keywords": [
+        "continuous assessment on mobile apps"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Continuous",
+        "#Assessment",
+        "#Apps"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "For Teachers",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Choose the Type",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Enter and Save",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "For Students and Parents",
+          "duration": 15
+        },
+        {
+          "timestamp": 65,
+          "title": "Nothing to See?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/16-ca-mobile-apps.md",
+      "video_file": "16-ca-mobile-apps.mp4",
+      "captions_file": "16-ca-mobile-apps.vtt",
+      "thumbnail": "16-ca-mobile-apps.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--17-paying-subscription-invoices",
+      "series": "05-feature-focused",
+      "order": 65,
+      "title": "Pay Your 4SCH Bill",
+      "duration_seconds": 65,
+      "description": "Find a bill, pay it, and know what happens if it is late.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Find a bill, pay it, and know what happens if it is late"
+      ],
+      "keywords": [
+        "subscription billing & payment guide",
+        "when a subscription ends"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Pay",
+        "#4sch",
+        "#Bill"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Find the Bill",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Check It",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Pay Online",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Pay by Bank Transfer",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "If You Pay Late",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/17-paying-subscription-invoices.md",
+      "video_file": "17-paying-subscription-invoices.mp4",
+      "captions_file": "17-paying-subscription-invoices.vtt",
+      "thumbnail": "17-paying-subscription-invoices.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--18-payroll-processing",
+      "series": "05-feature-focused",
+      "order": 66,
+      "title": "Run Monthly Payroll",
+      "duration_seconds": 85,
+      "description": "Generate the salaries of a month and give staff their payslips.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Generate the salaries of a month and give staff their payslips"
+      ],
+      "keywords": [
+        "payroll processing"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Run",
+        "#Monthly",
+        "#Payroll"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "One-Time Setup",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Before You Start",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Check the Table",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Submit",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Payslips",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "A Mistake?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/18-payroll-processing.md",
+      "video_file": "18-payroll-processing.mp4",
+      "captions_file": "18-payroll-processing.vtt",
+      "thumbnail": "18-payroll-processing.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--19-staff-attendance-and-leave",
+      "series": "05-feature-focused",
+      "order": 67,
+      "title": "Staff Attendance and Leave",
+      "duration_seconds": 85,
+      "description": "Mark staff attendance, set paid leave, and decide requests.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Mark staff attendance, set paid leave, and decide requests"
+      ],
+      "keywords": [
+        "staff attendance & leave"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Staff",
+        "#Attendance",
+        "#Leave"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Mark Attendance",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Paid and Unpaid Leave",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Set the Rules",
+          "duration": 15
+        },
+        {
+          "timestamp": 50,
+          "title": "Ask for Leave",
+          "duration": 10
+        },
+        {
+          "timestamp": 60,
+          "title": "Decide",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "Not After Payday",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/19-staff-attendance-and-leave.md",
+      "video_file": "19-staff-attendance-and-leave.mp4",
+      "captions_file": "19-staff-attendance-and-leave.vtt",
+      "thumbnail": "19-staff-attendance-and-leave.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--20-issuing-certificates",
+      "series": "05-feature-focused",
+      "order": 68,
+      "title": "Design and Print Certificates",
+      "duration_seconds": 70,
+      "description": "Create a certificate template and issue it to a class.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Create a certificate template and issue it to a class"
+      ],
+      "keywords": [
+        "issuing certificates"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Design",
+        "#Print",
+        "#Certificates"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Prepare",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Create a Template",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Design It",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "Issue It",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Print",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/20-issuing-certificates.md",
+      "video_file": "20-issuing-certificates.mp4",
+      "captions_file": "20-issuing-certificates.vtt",
+      "thumbnail": "20-issuing-certificates.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--21-result-assessment-setup",
+      "series": "05-feature-focused",
+      "order": 69,
+      "title": "Combine Everything Into One Result",
+      "duration_seconds": 90,
+      "description": "Set up one final result per student from exams, assignments and attendance.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Set up one final result per student from exams, assignments and attendance"
+      ],
+      "keywords": [
+        "result assessment & report cards"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Combine",
+        "#Everything",
+        "#One"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What It Does",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Start With a Class",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Add Components",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "Give Each One a Weight",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Absent Students",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Activate and Check",
+          "duration": 15
+        },
+        {
+          "timestamp": 75,
+          "title": "Publish",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/21-result-assessment-setup.md",
+      "video_file": "21-result-assessment-setup.mp4",
+      "captions_file": "21-result-assessment-setup.vtt",
+      "thumbnail": "21-result-assessment-setup.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--22-automatic-timetable",
+      "series": "05-feature-focused",
+      "order": 70,
+      "title": "Let 4SCH Build the Timetable",
+      "duration_seconds": 85,
+      "description": "Generate a timetable from your rules, review it and apply it.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Generate a timetable from your rules, review it and apply it"
+      ],
+      "keywords": [
+        "timetable setup & auto generate"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Let",
+        "#4sch",
+        "#Build"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What You Need",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Subject Rules",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Teacher Availability",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "Generate",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Review the Draft",
+          "duration": 15
+        },
+        {
+          "timestamp": 70,
+          "title": "Apply",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/22-automatic-timetable.md",
+      "video_file": "22-automatic-timetable.mp4",
+      "captions_file": "22-automatic-timetable.vtt",
+      "thumbnail": "22-automatic-timetable.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--23-qr-staff-attendance",
+      "series": "05-feature-focused",
+      "order": 71,
+      "title": "Staff Attendance With a QR Code",
+      "duration_seconds": 90,
+      "description": "Set up the QR code, and punch in and out with the staff app.",
+      "target_audience": [
+        "School Admins",
+        "staff"
+      ],
+      "learning_objectives": [
+        "Set up the QR code, and punch in and out with the staff app"
+      ],
+      "keywords": [
+        "qr staff attendance"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Staff",
+        "#Attendance",
+        "#Qr"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "How It Works",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Shifts First",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Settings",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Print the Code",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Punch In",
+          "duration": 15
+        },
+        {
+          "timestamp": 70,
+          "title": "End of the Day",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/23-qr-staff-attendance.md",
+      "video_file": "23-qr-staff-attendance.mp4",
+      "captions_file": "23-qr-staff-attendance.vtt",
+      "thumbnail": "23-qr-staff-attendance.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--24-gate-scanning",
+      "series": "05-feature-focused",
+      "order": 72,
+      "title": "Scan Students at the Gate",
+      "duration_seconds": 70,
+      "description": "Print QR codes on ID cards, and scan students in and out.",
+      "target_audience": [
+        "School Admins",
+        "gate staff"
+      ],
+      "learning_objectives": [
+        "Print QR codes on ID cards, and scan students in and out"
+      ],
+      "keywords": [
+        "student entry & exit"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Scan",
+        "#Students",
+        "#Gate"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Print the Code on the Cards",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Switch It On",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "Scan",
+          "duration": 15
+        },
+        {
+          "timestamp": 40,
+          "title": "The Teacher Decides",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Look at Mismatches",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/24-gate-scanning.md",
+      "video_file": "24-gate-scanning.mp4",
+      "captions_file": "24-gate-scanning.vtt",
+      "thumbnail": "24-gate-scanning.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--25-student-leave",
+      "series": "05-feature-focused",
+      "order": 73,
+      "title": "Leave for a Student",
+      "duration_seconds": 70,
+      "description": "Ask for leave in the app, and answer the request.",
+      "target_audience": [
+        "Parents",
+        "class teachers"
+      ],
+      "learning_objectives": [
+        "Ask for leave in the app, and answer the request"
+      ],
+      "keywords": [
+        "student leave"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Leave",
+        "#Student"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "The Parent Asks",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Good to Know",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "The Teacher Answers",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Attendance",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "If a Parent Calls",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/25-student-leave.md",
+      "video_file": "25-student-leave.mp4",
+      "captions_file": "25-student-leave.vtt",
+      "thumbnail": "25-student-leave.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--26-bank-transfers-and-cheques",
+      "series": "05-feature-focused",
+      "order": 74,
+      "title": "Check Bank Transfers and Cheques",
+      "duration_seconds": 85,
+      "description": "Accept manual payments safely.",
+      "target_audience": [
+        "Accountants"
+      ],
+      "learning_objectives": [
+        "Accept manual payments safely"
+      ],
+      "keywords": [
+        "fee relief, manual payments & cheques"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Check",
+        "#Bank",
+        "#Transfers"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Switch It On",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "What the Parent Sends",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "Review It",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "Bank First",
+          "duration": 15
+        },
+        {
+          "timestamp": 60,
+          "title": "Cheques",
+          "duration": 10
+        },
+        {
+          "timestamp": 70,
+          "title": "While It Waits",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/26-bank-transfers-and-cheques.md",
+      "video_file": "26-bank-transfers-and-cheques.mp4",
+      "captions_file": "26-bank-transfers-and-cheques.vtt",
+      "thumbnail": "26-bank-transfers-and-cheques.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--27-reminders-and-whatsapp",
+      "series": "05-feature-focused",
+      "order": 75,
+      "title": "Automatic Reminders",
+      "duration_seconds": 70,
+      "description": "Remind families about fees, exams and assignments.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Remind families about fees, exams and assignments"
+      ],
+      "keywords": [
+        "reminders & whatsapp"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Automatic",
+        "#Reminders"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Switch Them On",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Choose the Days",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "When They Go Out",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Overdue",
+          "duration": 10
+        },
+        {
+          "timestamp": 50,
+          "title": "WhatsApp",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/27-reminders-and-whatsapp.md",
+      "video_file": "27-reminders-and-whatsapp.mp4",
+      "captions_file": "27-reminders-and-whatsapp.vtt",
+      "thumbnail": "27-reminders-and-whatsapp.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--28-online-classes",
+      "series": "05-feature-focused",
+      "order": 76,
+      "title": "Hold an Online Class",
+      "duration_seconds": 60,
+      "description": "Add a meeting link to a lesson, and join it.",
+      "target_audience": [
+        "Teachers",
+        "students"
+      ],
+      "learning_objectives": [
+        "Add a meeting link to a lesson, and join it"
+      ],
+      "keywords": [
+        "online classes"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Hold",
+        "#Online",
+        "#Class"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Before You Start",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Add It to the Timetable",
+          "duration": 15
+        },
+        {
+          "timestamp": 35,
+          "title": "Students Join",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "No Periods Found?",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/28-online-classes.md",
+      "video_file": "28-online-classes.mp4",
+      "captions_file": "28-online-classes.vtt",
+      "thumbnail": "28-online-classes.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--29-ai-assistant",
+      "series": "05-feature-focused",
+      "order": 77,
+      "title": "Ask the AI Assistant",
+      "duration_seconds": 70,
+      "description": "Set up the assistant, and use it carefully.",
+      "target_audience": [
+        "School Admins"
+      ],
+      "learning_objectives": [
+        "Set up the assistant, and use it carefully"
+      ],
+      "keywords": [
+        "ai assistant"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Ask",
+        "#Ai",
+        "#Assistant"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "What It Can Do",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Set It Up",
+          "duration": 15
+        },
+        {
+          "timestamp": 30,
+          "title": "It Only Reads",
+          "duration": 10
+        },
+        {
+          "timestamp": 40,
+          "title": "Privacy",
+          "duration": 15
+        },
+        {
+          "timestamp": 55,
+          "title": "Check the Answer",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/29-ai-assistant.md",
+      "video_file": "29-ai-assistant.mp4",
+      "captions_file": "29-ai-assistant.vtt",
+      "thumbnail": "29-ai-assistant.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--30-income-and-financial-summary",
+      "series": "05-feature-focused",
+      "order": 78,
+      "title": "Record Income and See the Result",
+      "duration_seconds": 65,
+      "description": "Record donations and other income, and compare it with expenses.",
+      "target_audience": [
+        "School Admins",
+        "accountants"
+      ],
+      "learning_objectives": [
+        "Record donations and other income, and compare it with expenses"
+      ],
+      "keywords": [
+        "income & financial summary"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Record",
+        "#Income",
+        "#See"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "More Than Fees",
+          "duration": 10
+        },
+        {
+          "timestamp": 15,
+          "title": "Add It",
+          "duration": 10
+        },
+        {
+          "timestamp": 25,
+          "title": "What You Don't Enter",
+          "duration": 10
+        },
+        {
+          "timestamp": 35,
+          "title": "The Dashboard",
+          "duration": 10
+        },
+        {
+          "timestamp": 45,
+          "title": "The Net Result",
+          "duration": 15
+        }
+      ],
+      "script": "scripts/05-feature-focused/30-income-and-financial-summary.md",
+      "video_file": "30-income-and-financial-summary.mp4",
+      "captions_file": "30-income-and-financial-summary.vtt",
+      "thumbnail": "30-income-and-financial-summary.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--31-publishing-results",
+      "series": "05-feature-focused",
+      "order": 79,
+      "title": "Publish Exam Results Without Mistakes",
+      "duration_seconds": 80,
+      "description": "Understand drafts, publishing and locked marks.",
+      "target_audience": [
+        "School Admins",
+        "teachers"
+      ],
+      "learning_objectives": [
+        "Understand drafts, publishing and locked marks"
+      ],
+      "keywords": [
+        "offline exams guide"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Publish",
+        "#Exam",
+        "#Results"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Two Meanings of Published",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "See Who Is Missing",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "A Draft Is Left",
+          "duration": 15
+        },
+        {
+          "timestamp": 45,
+          "title": "The Teacher Finishes",
+          "duration": 10
+        },
+        {
+          "timestamp": 55,
+          "title": "Publish Again",
+          "duration": 10
+        },
+        {
+          "timestamp": 65,
+          "title": "A Mark Is Wrong",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/31-publishing-results.md",
+      "video_file": "31-publishing-results.mp4",
+      "captions_file": "31-publishing-results.vtt",
+      "thumbnail": "31-publishing-results.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
+    },
+    {
+      "id": "05-feature-focused--32-staff-tasks",
+      "series": "05-feature-focused",
+      "order": 80,
+      "title": "Give and Finish Tasks",
+      "duration_seconds": 45,
+      "description": "Assign a task, and follow it until it is done.",
+      "target_audience": [
+        "School Admins",
+        "staff"
+      ],
+      "learning_objectives": [
+        "Assign a task, and follow it until it is done"
+      ],
+      "keywords": [
+        "tasks"
+      ],
+      "tags": [
+        "#4SCH",
+        "#Give",
+        "#Tasks"
+      ],
+      "chapters": [
+        {
+          "timestamp": 0,
+          "title": "Title",
+          "duration": 5
+        },
+        {
+          "timestamp": 5,
+          "title": "Create a Task",
+          "duration": 15
+        },
+        {
+          "timestamp": 20,
+          "title": "Work on It",
+          "duration": 10
+        },
+        {
+          "timestamp": 30,
+          "title": "Follow Up",
+          "duration": 10
+        }
+      ],
+      "script": "scripts/05-feature-focused/32-staff-tasks.md",
+      "video_file": "32-staff-tasks.mp4",
+      "captions_file": "32-staff-tasks.vtt",
+      "thumbnail": "32-staff-tasks.jpg",
+      "published_date": null,
+      "last_updated": "2026-12-27"
     }
   ]
 }

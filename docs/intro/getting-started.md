@@ -14,16 +14,15 @@ This page is for a school that is new to 4SCH. If your school already uses 4SCH,
 
 ## Try It First
 
-You can look around in a demo school with example data, without any setup.
+4SCH has a demo school with example data: **4SCH Demo College**, a Nigerian school from Nursery to SS 3 with three terms, fees in naira and WAEC grades.
 
-1. Go to [ng.4sch.com](https://ng.4sch.com) and open the **Login** page
-2. If a demo is offered there, choose the role you want to try
+1. Go to [ng.4sch.com](https://ng.4sch.com) and click **Demo School**, or open [demo.ng.4sch.com](https://demo.ng.4sch.com)
+2. Look around the school's public website
+3. To see the admin panel or the apps, [ask us](../support/contact-support.md) for a demo sign-in
 
-:::caution The demo is public
-Other visitors see what you enter, and the data is deleted regularly. Never enter real student data.
+:::caution The demo is shared
+Other visitors can see what you enter. Never enter the details of real students, parents or staff.
 :::
-
----
 
 ## Register Your School
 

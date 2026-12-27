@@ -1,257 +1,68 @@
-# Video Script: User Roles Explained
+# User Roles Explained
 
-**Duration:** 8 minutes  
-**Target Audience:** New users trying to understand their role  
-**Learning Objectives:**
-- Understand the 7 primary user roles in 4SCH
-- Learn what each role can and cannot do
-- Identify which role applies to you
-- Know how to request role changes
+| | |
+|---|---|
+| **Series** | Introduction |
+| **For** | Everyone who is new to 4SCH |
+| **Length** | About 1:45 (minutes:seconds) |
+| **Goal** | Know your role, what it lets you see, and what you need to sign in |
+| **Guides** | [Understanding User Roles](https://docs.4sch.com/intro/user-roles/), [Roles & Permissions Guide](https://docs.4sch.com/reference/roles-permissions/) |
 
----
+## Before Recording
 
-## [00:00-00:20] INTRO (20 sec)
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
-**[VISUAL]** 4SCH logo with "User Roles Explained" title card  
-**[MUSIC]** Professional, informative background music
+## Script
 
-**[VOICEOVER]:**  
-"Every user in 4SCH has a specific role that determines what they can see and do. This video explains all seven user roles and helps you understand your responsibilities within the system."
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
----
+### Scene 1: Why Your Menu Looks Different
 
-## [00:20-01:00] Why Roles Matter (40 sec)
+**Time:** 0:05 to 0:20
 
-**[VISUAL]** Animated icons showing different users, lock/unlock symbols for permissions
+**Visual:** Two screens side by side: a School Admin's menu and a teacher's menu
 
-**[VOICEOVER]:**  
-"4SCH uses roles to protect data security and ensure everyone only accesses what they need. Your role determines:
-- What information you can view
-- What actions you can perform
-- Who you can communicate with
-- What reports you can generate
+**Voice:** Two people in the same school can open 4SCH and see different menus. That is because of their role. Your role decides what you see and what you can do.
 
-This protects student privacy and prevents accidental changes to important school data."
+### Scene 2: Roles in the School
 
-**[ON-SCREEN TEXT]**
-- "Security & Privacy Protection"
-- "Clear Responsibilities"
-- "Data Access Control"
+**Time:** 0:20 to 0:45
 
----
+**Visual:** Role cards appear one by one: School Admin, Teacher, Accountant, Driver and Helper
 
-## [01:00-02:15] School Administrator (75 sec)
+**Voice:** The School Admin sets up and runs the school. Teachers work with attendance, lessons, homework and exams. An accountant looks after fees, expenses and payroll. Drivers and helpers run the bus trips in the staff app. The school can create more roles, for example for a librarian or an admission officer.
 
-**[VISUAL]** Admin dashboard with full menu options, settings panel
+### Scene 3: Families
 
-**[VOICEOVER]:**  
-"School Administrators are the system managers. They control the overall configuration and security of 4SCH for their entire school."
+**Time:** 0:45 to 1:00
 
-### Responsibilities
-**[VOICEOVER]:**  
-"Administrators can:
-- Create and manage user accounts for all roles
-- Configure school settings and academic calendar
-- Set up fee structures and payment methods
-- Manage student enrollment and transfers
-- Create backup courses and edit school information
-- Generate comprehensive reports
-- Control system-wide permissions and security settings
-- Manage admin approvals for workflows"
+**Visual:** Parent app and student website next to each other
 
-### What They Can't Do
-**[VOICEOVER]:**  
-"For data integrity, administrators cannot:
-- Mark attendance (that's teachers' responsibility)
-- Enter grades (teachers and class coordinators do this)
-- View private parent-teacher messages
-- Delete historical records without proper audit"
+**Voice:** Parents follow their child, pay fees and ask for leave in the app. Students see lessons, homework, exams and results in the app or on the student website. There is no website for parents.
 
-**[ON-SCREEN TEXT]**
-- "System Configuration"
-- "User Management"
-- "Financial Oversight"
-- "Reporting & Analytics"
+### Scene 4: What You Need to Sign In
 
----
+**Time:** 1:00 to 1:15
 
-## [02:15-03:30] Teachers (75 sec)
+**Visual:** Table: School Code, email address or GR number, password
 
-**[VISUAL]** Teacher mobile app interface, marking attendance, entering grades
+**Voice:** Everyone needs the School Code and a password. Staff and parents add their email address. Students add their GR number. That is the registration number, not the roll number in class.
 
-**[VOICEOVER]:**  
-"Teachers are the primary daily users. They manage academic activities and communicate with students and parents."
+### Scene 5: Teacher and Parent at Once
 
-### Responsibilities
-**[VOICEOVER]:**  
-"Teachers can:
-- Mark student attendance daily
-- Create and assign homework
-- Enter grades and exam results
-- Conduct assessments and quizzes
-- Create timetables and class schedules
-- Message parents about student progress
-- View student academic records
-- Submit attendance reports"
+**Time:** 1:15 to 1:25
 
-### What They Can't Do
-**[VOICEOVER]:**  
-"Teachers cannot:
-- Access financial/fee information
-- Create new user accounts
-- Change school-wide settings
-- View other teachers' classes (unless assigned)
-- Delete or modify historical grades"
+**Visual:** Two account cards with different email addresses
 
-**[ON-SCREEN TEXT]**
-- "Daily Attendance"
-- "Academic Management"
-- "Parent Communication"
-- "Class Administration"
+**Voice:** Are you a teacher and a parent in the same school? These are two accounts, and each needs its own email address.
 
----
+### Scene 6: If Something Is Missing
 
-## [03:30-04:45] Class Coordinators (75 sec)
+**Time:** 1:25 to 1:40
 
-**[VISUAL]** Class coordinator dashboard, class management tools
+**Visual:** Admin page **Role & Permission**
 
-**[VOICEOVER]:**  
-"Class Coordinators manage administrative duties for their assigned classes. They work between teachers and administrators."
+**Voice:** If a menu you need is missing, ask your School Admin. Either your role does not allow it, or the school's plan does not include it.
 
-### Responsibilities
-**[VOICEOVER]:**  
-"Class Coordinators can:
-- Manage their class roster and student assignments
-- Review and approve attendance reports
-- Enter grades and generate report cards
-- Manage class-specific communications
-- Generate class performance reports
-- Approve student transfers within class
-- Coordinate with teachers in their class
-- Create and manage class announcements"
-
-### What They Can't Do
-**[VOICEOVER]:**  
-"Class Coordinators cannot:
-- Create new users or assign roles
-- Access financial systems
-- Modify school-wide settings
-- Override teacher-entered grades without approval"
-
-**[ON-SCREEN TEXT]**
-- "Class Management"
-- "Grade Administration"
-- "Class Reporting"
-- "Student Coordination"
-
----
-
-## [04:45-05:45] Parents (60 sec)
-
-**[VISUAL]** Parent mobile app showing child's dashboard, fees, messages
-
-**[VOICEOVER]:**  
-"Parents use 4SCH to monitor their child's progress and manage school-related payments."
-
-### Responsibilities
-**[VOICEOVER]:**  
-"Parents can:
-- View their child's attendance records
-- Check grades and report cards
-- Pay school fees online
-- Receive notifications about absences and grades
-- Message teachers about their child
-- View announcements from school
-- Update emergency contact information
-- Download receipts for fee payments"
-
-### What They Can't Do
-**[VOICEOVER]:**  
-"Parents cannot:
-- View other students' information
-- Mark attendance
-- Change grades
-- Access school financial data
-- View teacher-only information"
-
-**[ON-SCREEN TEXT]**
-- "Child Monitoring"
-- "Fee Payment"
-- "Teacher Communication"
-- "Progress Tracking"
-
----
-
-## [05:45-06:45] Students (60 sec)
-
-**[VISUAL]** Student mobile app showing timetable, assignments, results
-
-**[VOICEOVER]:**  
-"Students access their academic information and stay connected with school announcements."
-
-### Responsibilities
-**[VOICEOVER]:**  
-"Students can:
-- View their timetable and class schedule
-- Submit assignments and homework
-- Check exam results and grades
-- View school announcements
-- Message teachers with academic questions
-- Download their certificates
-- View academic reports and performance"
-
-### What They Can't Do
-**[VOICEOVER]:**  
-"Students cannot:
-- View other students' grades or information
-- Change their own grades or attendance
-- Access financial information
-- Message other students through the system
-- Download other students' records"
-
-**[ON-SCREEN TEXT]**
-- "Academic Access"
-- "Assignment Submission"
-- "Result Checking"
-- "School Notifications"
-
----
-
-## [06:45-07:30] Other Support Roles (45 sec)
-
-**[VISUAL]** Grid showing Finance Officer and Librarian roles
-
-**[VOICEOVER]:**  
-"4SCH includes two additional specialized roles:
-
-Finance Officers manage all financial transactions, fee collections, and generate financial reports. They can view payment histories, create invoices, and reconcile accounts - but cannot modify student or teacher data.
-
-Admission Officers manage enrolment of new students ensuring that all necessary records and image of new students are captures in the system.
-
-**[ON-SCREEN TEXT]**
-- "Finance Officer - Financial Management"
-- "Admission Officer - Admission Management"
-
----
-
-## [07:30-08:00] Summary & Next Steps (30 sec)
-
-**[VISUAL]** All role icons appearing with checkmarks
-
-**[VOICEOVER]:**  
-"Now you understand the seven user roles in 4SCH. Each role is designed with specific permissions to keep your school data secure and organized.
-
-If you need a different role or believe your permissions are incorrect, contact your school administrator. Next, learn how to get started with your specific role."
-
-**[ON-SCREEN TEXT]**
-- "Choose your next video based on your role"
-- "Video: Quick Start Guide"
-- "Video: Your Role's First Steps"
-
----
-
-### SEO Metadata
-
-**Keywords:** user roles, permissions, school administrator, teacher, parent, student, access control, 4SCH roles
-
-**Tags:** #Roles #Permissions #AccountManagement #Introduction
+**1:40 to 1:45:** 4SCH logo with **docs.4sch.com**. No voice.

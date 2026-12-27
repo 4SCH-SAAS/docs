@@ -18,4 +18,4 @@ After Adding Logos:
 2. Update the HTML mockup (see ../README.md for instructions)
 3. Test the mockup by opening thumbnail-mockup-html.html in browser
 
-Questions? support@4sch.com
+Questions? support@ng.4sch.com

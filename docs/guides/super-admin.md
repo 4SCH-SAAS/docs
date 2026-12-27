@@ -52,9 +52,30 @@ Schools that apply through the website appear under **Schools → School Inquiri
 
 ## Demo Schools
 
-Under **Schools → Demo schools** you can create a school that is filled with example data. Use it to show 4SCH to customers. Only one demo school can be the public one at a time.
+Use a demo school to show 4SCH to customers. 4SCH fills it with invented data for a Nigerian school: Nursery 1 to SS 3, three terms from September to July, exams with CA1, CA2 and grades A1 to F9, fees in naira, payroll and bus routes.
 
----
+### Creating a Demo School
+
+1. Go to **Schools → Demo schools** and click **Create Demo School**
+2. Enter the name, the plan, the size and the admin's email address and password
+3. Submit, and wait until the school is ready. This takes a few minutes
+
+| Size | Students |
+|---|---|
+| **Small** | About 100 |
+| **Medium** | About 300 |
+| **Large** | About 600 |
+| **No demo data** | None. You get an empty school |
+
+Every teacher, parent and student in the demo school gets the password you enter here, so choose one you don't use anywhere else. A demo school gets no welcome email.
+
+### Choosing the Public Demo
+
+Only one demo school is offered to visitors of the 4SCH website. The others are on **Standby**. On the **Demo schools** page you can switch the public one, and use **Change domain** to give a school another address.
+
+:::caution Before you make a demo school public
+The sign-in page of a demo school shows the admin's email address to every visitor. Give the admin a strong password of its own, and give visitors a sign-in only when you want them to have one.
+:::
 
 ## Packages, Addons and Subscriptions {#managing-subscription-packages}
 

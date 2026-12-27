@@ -1,7 +1,7 @@
 ---
 id: assignments
 title: Assignments
-description: Create assignments for students in 4SCH, attach reference materials, set a due date and points, allow resubmission, review submissions, and award marks. Covers the full assignment lifecycle from creation to grading.
+description: Create assignments in 4SCH, set due dates and points, review what students send in, and return marks and feedback.
 keywords: [assignments, homework, submissions, grading, due date, resubmission, points, student work, 4SCH]
 sidebar_position: 8
 ---

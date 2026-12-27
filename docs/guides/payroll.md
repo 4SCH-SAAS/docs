@@ -1,7 +1,7 @@
 ---
 id: payroll
 title: Payroll Processing
-description: Run monthly staff payroll in 4SCH — set up salary components (allowances and deductions), configure per-staff salaries, generate and finalise monthly payroll, and distribute payslips.
+description: "Run monthly staff payroll in 4SCH: allowances, deductions, unpaid leave, net salary and payslips."
 keywords: [payroll, staff salary, payslip, allowances, deductions, monthly payroll, school accounting, payroll components, payroll Nigeria, 4SCH]
 sidebar_position: 12
 ---

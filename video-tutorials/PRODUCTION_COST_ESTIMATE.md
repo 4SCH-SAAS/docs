@@ -1,5 +1,7 @@
 # 4SCH Video Tutorial Production Cost Estimate
 
+> **Out of date.** This estimate was made in February 2026 for 21 longer videos. The library now has 80 short scripts, together about 2 hours. Ask for new prices before you plan a budget.
+
 **Project:** 21 Professional Video Tutorials  
 **Total Duration:** ~231 minutes (3.9 hours)  
 **Date:** February 27, 2026  

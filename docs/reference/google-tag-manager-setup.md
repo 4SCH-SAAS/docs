@@ -2,6 +2,7 @@
 sidebar_position: 12
 title: Google Tag Manager Integration
 description: Advanced tag management setup for flexible analytics and marketing tracking
+unlisted: true
 ---
 
 # Google Tag Manager Integration

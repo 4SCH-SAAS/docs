@@ -2,6 +2,7 @@
 sidebar_position: 11
 title: GA4 Conversions & Funnels
 description: Set up conversion tracking and funnel analysis for documentation success metrics
+unlisted: true
 ---
 
 # GA4 Conversions & Funnels

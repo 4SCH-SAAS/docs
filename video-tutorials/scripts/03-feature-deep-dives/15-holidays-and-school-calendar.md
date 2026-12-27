@@ -1,183 +1,68 @@
-# Video Script: Holidays & School Calendar
+# Holidays and Days Off
 
-**Duration:** 5 minutes
-**Target Audience:** School Admins responsible for the academic calendar
-**Learning Objectives:**
-- Add, edit, and remove holidays for the current session year
-- Understand the three guard-rails 4SCH applies to prevent calendar mistakes
-- Know how holidays ripple through Staff Attendance, Student Attendance, Timetable, Reports, and Notifications
-- Adopt a sensible workflow that adds the whole year's holidays in one sitting
+| | |
+|---|---|
+| **Series** | Feature Overviews |
+| **For** | School Admins |
+| **Length** | About 1:25 (minutes:seconds) |
+| **Goal** | Add holidays, and know what they change |
+| **Guides** | [Holidays & School Calendar](https://docs.4sch.com/guides/holidays/), [Session Year & Academic Calendar Setup](https://docs.4sch.com/guides/session-year-calendar-setup/) |
 
----
+## Before Recording
 
-## [00:00-00:15] INTRO (15 sec)
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
-**[VISUAL]** 4SCH logo with the subtitle "Holidays & School Calendar". Animated calendar with green checkmarks appearing on Christmas Day, Independence Day, and a school sports day.
+## Script
 
-**[VOICEOVER]:**
-"Schools live and breathe by their calendar. 4SCH's Holiday module lets you add, edit, and remove every holiday for the current session year in a few clicks — with sensible guard-rails that prevent the most common mistakes."
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
----
+### Scene 1: Two Kinds of Days Off
 
-## [00:15-00:50] Viewing the Holiday List (35 sec)
+**Time:** 0:05 to 0:15
 
-**[VISUAL]**
-- Admin signs in → sidebar → **Academic → Holidays**
-- Page loads showing a clean list with three columns: **Date**, **Day of the Week**, **Title**
-- Examples: 25 Dec / Wed / Christmas Day; 1 Oct / Sun / Independence Day; 14 Feb / Tue / Inter-House Sports
-- Search box at the top → type "sports" → list filters to one row
+**Visual:** **Holiday** page next to **Leave Settings**
 
-**[VOICEOVER]:**
-"Open **Academic → Holidays** in the sidebar and you'll see every holiday for the current session year — date, day of the week, and title.
+**Voice:** There are weekly days off, such as Saturday and Sunday, and there are holidays. You set them in different places.
 
-The session-year scope means holidays naturally start fresh each new academic year — last year's calendar doesn't carry over.
+### Scene 2: Weekly Days Off
 
-Use the search box at the top to jump to a specific holiday."
+**Time:** 0:15 to 0:25
 
-**[ON-SCREEN TEXT]**
-- "Academic → Holidays"
-- "Scoped to the current session year"
+**Visual:** **System Settings → Leave Settings**
 
----
+**Voice:** Set the weekly days off once, under Leave Settings.
 
-## [00:50-02:00] Adding a Holiday (70 sec)
+### Scene 3: Add a Holiday
 
-**[VISUAL]**
-- Click **Add Holiday** → form slides open with two fields:
-  - **Date** (date picker)
-  - **Title** (text)
-- Pick 14 Apr (a date in current session year) → type "Good Friday" → click **Save**
-- Success toast: "Holiday added"
-- The row appears in the list
+**Time:** 0:25 to 0:45
 
-**[VOICEOVER]:**
-"To add a holiday, click **Add Holiday** at the top of the page. The form has just two fields:
+**Visual:** **Schedule & attendance → Holiday**: date, title, **Submit**
 
-- **Date** — the day of the holiday. It must fall within the current session year.
-- **Title** — a short, clear name like 'Good Friday' or 'Founder's Day'. This appears on the calendar and on student and parent dashboards.
+**Voice:** Open Holiday, enter the date and a title, and submit. Add one entry for each day. For a mid-term break of three days, add three holidays. For dates that depend on the moon, wait for the official announcement.
 
-Click **Save**, and the holiday is created instantly — visible immediately on every calendar view across the platform."
+### Scene 4: What Changes
 
-**[ON-SCREEN TEXT]**
-- "Two fields: Date, Title"
-- "Saved → visible everywhere immediately"
+**Time:** 0:45 to 0:55
 
----
+**Visual:** Staff leave with a holiday inside it
 
-## [02:00-03:00] Guard-Rails (60 sec)
+**Voice:** A holiday inside a leave is not counted, for staff and for students. Everyone sees the holiday in the app.
 
-**[VISUAL]** Three split-screen scenarios:
+### Scene 5: Only One Class
 
-**Scenario 1: Date outside session year**
-- Pick a date in the next academic year → click Save
-- Red error appears: "The selected date must fall within the current session year"
+**Time:** 0:55 to 1:05
 
-**Scenario 2: Date with existing staff attendance**
-- Pick today (which already has attendance saved)
-- Red error: "Cannot add holiday on a date with existing staff attendance records"
+**Visual:** **Add Attendance**, tick **Holiday**
 
-**Scenario 3: Date with approved leave**
-- Pick a date where 3 staff are already on approved leave
-- Yellow warning: "3 staff have approved leave for this date. Continue?"
-- **Continue** button (blue) and **Cancel** (grey)
+**Voice:** Is only one class section off? Open Add Attendance for that section and tick Holiday.
 
-**[VOICEOVER]:**
-"4SCH protects you from common mistakes with three guard-rails:
+### Scene 6: If It Is Refused
 
-If you try to add a holiday on a date outside the current session year, you'll see a clear error message — either change the date, or extend the session year in Settings.
+**Time:** 1:05 to 1:20
 
-If staff attendance has already been recorded for the date you're trying to declare a holiday, 4SCH blocks the add. You can't retroactively turn a normal working day into a holiday. The fix is to first delete the attendance entries for that date, then add the holiday.
+**Visual:** Message about existing staff attendance
 
-If approved leave already exists for that date, 4SCH warns you with the staff count but lets you proceed. This is useful for shared holidays that overlap with planned leave — the warning gives you a chance to coordinate with the affected staff first."
+**Voice:** You can't add a holiday on a day that already has staff attendance. Clear that attendance first. The date must also be inside the current session year.
 
-**[ON-SCREEN TEXT]**
-- "Outside session year → blocked"
-- "Existing attendance → blocked"
-- "Approved leave → warning, you can proceed"
-
----
-
-## [03:00-03:45] Editing and Deleting (45 sec)
-
-**[VISUAL]**
-- Holiday list → hover a row → edit and delete icons appear on the right
-- Click **edit** → form opens pre-filled → change date from 14 Apr to 15 Apr → Save → row updates
-- Hover a different row → click **delete** → confirmation modal → Confirm → row disappears
-
-**[VOICEOVER]:**
-"To edit a holiday, hover the row and click the small edit icon. Change the date or title, and click Save. The same guard-rails apply.
-
-To delete a holiday, hover the row and click the delete icon. Confirm, and the date returns to being a normal working day.
-
-A practical tip: if a public holiday moves to a different day, **edit the existing holiday's date** rather than deleting and re-creating it. Editing preserves any calendar references already in flight, like upcoming notifications."
-
-**[ON-SCREEN TEXT]**
-- "Edit · Delete · Both respect the guard-rails"
-- "Tip: edit → don't delete + recreate"
-
----
-
-## [03:45-04:30] How Holidays Affect Other Modules (45 sec)
-
-**[VISUAL]** A short montage:
-- Staff Attendance page → 25 Dec shows a grey "Holiday" pill instead of buttons
-- Student Attendance page → 25 Dec shows "Holiday" instead of the attendance form
-- Timetable → 25 Dec periods are visually marked
-- Reports → "School Days" total excludes holiday count
-- Notification preview: "Upcoming Holiday — Christmas Day (Wed 25 Dec)" arriving 2 days before on a parent's phone
-
-**[VOICEOVER]:**
-"Holidays don't sit alone — they ripple across the platform.
-
-On the **Staff Attendance** page, the holiday date is marked Holiday and skipped from the expected-headcount calculation.
-
-On the **Student Attendance** page, the date is not eligible for attendance entry. Teachers see Holiday instead of the attendance form.
-
-On the **Timetable**, periods on a holiday date are visually marked so teachers and students know not to expect class.
-
-In **Reports & Analytics**, holiday days are excluded from School Days totals, so attendance percentages remain fair.
-
-And if you turn on the **Upcoming Holiday reminder template** in Settings, parents and staff get an in-app and email reminder one or two days before each holiday."
-
-**[ON-SCREEN TEXT]**
-- "Holidays ripple through 5 modules automatically"
-- "Reminders configurable in Settings → Notification Templates"
-
----
-
-## [04:30-05:00] Wrap-up & Practical Tips (30 sec)
-
-**[VISUAL]**
-- Three tip cards:
-  - 🗓️ **Add the full year in one sitting** at the start of each session
-  - 🕐 **Half-day breaks ≠ holidays** — adjust the timetable instead
-  - 📨 **Coordinate with the accountant** if a holiday falls in unpaid leave
-- 4SCH logo + outro music
-
-**[VOICEOVER]:**
-"Three quick tips to wrap up.
-
-One — add every known holiday at the start of each session year. Doing it in one sitting is much faster than reacting to dates as they approach.
-
-Two — if a 'half day' is genuinely a working day with classes ending early, don't add it as a holiday — adjust the timetable for that day instead. Holidays in 4SCH are full-day events.
-
-Three — if a holiday falls in the middle of a staff member's unpaid leave, the day is still counted as a holiday and doesn't reduce payroll. The Holidays plus Staff Attendance plus Payroll integration takes care of this automatically — see the **Staff Attendance & Leave** video for the full picture."
-
-**[ON-SCREEN TEXT]**
-- "Next: Staff Attendance & Leave"
-
----
-
-### SEO Metadata
-
-**Title:** Holidays & School Calendar in 4SCH — Add, Edit, and Manage Your Academic Year
-
-**Description:** A five-minute walkthrough of the 4SCH Holidays module. Add, edit, and remove holidays for the current session year, understand the three guard-rails (session-year boundary, staff-attendance conflict, approved-leave warning), and see how holidays automatically ripple through Staff Attendance, Student Attendance, Timetable, Reports, and Notifications.
-
-**Tags:** holidays, school calendar, public holidays, session year, staff attendance, leave conflict, school administration, 4SCH tutorial
-
----
-
-## Script Version History
-
-- **v1.0** — June 2026 — Initial script creation. Covers the Holidays flow verified against the `ng.4sch.com` codebase (`HolidayController` full CRUD plus `show` and `checkApprovedLeaves`). Uses the exact error messages users see in the UI. Standard end-user voice; no SMS; no DB/code references.
+**1:20 to 1:25:** 4SCH logo with **docs.4sch.com**. No voice.
