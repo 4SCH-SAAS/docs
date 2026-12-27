@@ -1,173 +1,61 @@
-# CA on Mobile Apps — Quick Guide
+# Continuous Assessment in the Apps
 
-**Video Duration:** 5-6 minutes  
-**Target Audience:** Teachers, Students, and Parents using mobile apps  
-**Difficulty Level:** Beginner  
-**Prerequisites:** Mobile app installed, school admin has configured CA on an exam
+| | |
+|---|---|
+| **Series** | Single Tasks |
+| **For** | Teachers, students and parents |
+| **Length** | About 1:20 (minutes:seconds) |
+| **Goal** | Enter CA marks in the staff app, and read them in the student and parent app |
+| **Guides** | [Continuous Assessment on Mobile Apps](https://docs.4sch.com/guides/continuous-assessment-mobile/) |
 
----
+## Before Recording
 
-## Video Objectives
-
-By the end of this short video, viewers will know:
-
-1. How teachers enter CA marks from the Staff Teacher app
-2. How students/parents view CA breakdowns in the Parent-Student app
-3. How marks are validated against CA totals
-4. Where to find help if the CA dropdown doesn't appear
-
----
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Record the staff app and the student and parent app
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
 ## Script
 
-### INTRO (0:00 - 0:30)
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
-**[Screen: Split screen — teacher app + parent app]**
+### Scene 1: For Teachers
 
-**Narrator:**
-"Welcome to a quick guide on using Continuous Assessment — or CA — features on the 4SCH mobile apps. Whether you're a teacher entering marks or a parent viewing your child's results, this video shows you everything in under six minutes."
+**Time:** 0:05 to 0:20
 
----
+**Visual:** Staff app: **Academics → Offline Exam → Exam Result**
 
-### PART 1: TEACHERS — Entering CA Marks (0:30 - 2:30)
+**Voice:** Teachers can enter CA marks on the phone. Open Academics, then Offline Exam, then Exam Result, and choose the class section, exam and subject.
 
-**[Screen: Tap Staff Teacher app icon]**
+### Scene 2: Choose the Type
 
-**Narrator:**
-"Teachers, open the **Staff Teacher app** and tap **Academics**."
+**Time:** 0:20 to 0:35
 
-**[Screen: Academics menu → Offline Exam Result]**
+**Visual:** **Assessment Type**: CA1
 
-"Select **Offline Exam Result**."
+**Voice:** Choose the assessment type, for example CA1. You can do this at any time during the term. Exam appears in the list after the last exam date.
 
-**[Screen: Filter selection — class, exam, subject]**
+### Scene 3: Enter and Save
 
-"Choose your class section, the exam, and a subject. If the exam has CA configured, a new dropdown appears: **Assessment Type**."
+**Time:** 0:35 to 0:50
 
-**[Screen: Assessment Type dropdown showing CA1 (20%) - 20 marks, CA2 (20%) - 20 marks, Exam (60%) - 60 marks]**
+**Visual:** Marks, **Save as Draft**, then **Submit & Publish**
 
-"Tap the dropdown to see your options — typically CA1, CA2, and Exam. Each shows its weightage and total marks."
+**Voice:** Enter the marks. The highest mark is shown at the top. Save as Draft if you are not finished. When you are done, tap Submit and Publish.
 
-**[Screen: Select CA1 → header updates to "Total Marks: 20"]**
+### Scene 4: For Students and Parents
 
-"Select **CA1**. The header updates to show **Total Marks: 20** — the maximum for CA1."
+**Time:** 0:50 to 1:05
 
-**[Screen: Student list with input fields]**
+**Visual:** **Exam Results**, a subject, **View CA Breakdown**
 
-"The student list appears. Tap each student's input and enter their score. The app prevents you from entering more than 20."
+**Voice:** Students and parents open Exam Results after the school has published the exam. Under a subject, tap View CA Breakdown to see each part and the term total.
 
-**[Screen: Try entering 25 → error message]**
+### Scene 5: Nothing to See?
 
-"Try to type 25 and you'll see an error — protecting you from data entry mistakes."
+**Time:** 1:05 to 1:15
 
-**[Screen: Save Draft / Submit buttons]**
+**Visual:** Exam without a breakdown
 
-"When finished, tap **Save as Draft** to keep editing later, or **Submit & Publish** to finalize."
+**Voice:** If there is no breakdown, the exam has no continuous assessment, or it is not published yet.
 
-**[Screen: Switch dropdown to CA2 → students cleared, fresh entry]**
-
-"To enter CA2 marks, just switch the dropdown. Your CA1 marks are safely stored. Enter CA2 marks, submit, and you're done."
-
-:::tip
-CA marks for different types are completely independent. You can submit CA1 today and CA2 next week.
-:::
-
----
-
-### PART 2: STUDENTS & PARENTS — Viewing CA Breakdown (2:30 - 4:30)
-
-**[Screen: Parent app icon → Tap to open]**
-
-**Narrator:**
-"Students and parents, open the **Parent Student app**."
-
-**[Screen: Main menu → Exams → Results]**
-
-"Tap **Exams**, then **Results**. You'll see a list of published exams."
-
-**[Screen: Tap an exam → result screen opens]**
-
-"Tap any exam to view the result."
-
-**[Screen: Subject rows with grades and totals]**
-
-"For each subject, you see the overall marks and grade. But there's a hidden gem."
-
-**[Screen: Tap "View CA Breakdown" under a subject → card expands]**
-
-"Tap **View CA Breakdown** under any subject. The card expands to show how the grade was calculated."
-
-**[Screen: Expanded card showing CA1 18/20, CA2 16/20, Exam 44/60 with colored progress bars]**
-
-"You see each component — CA1, CA2, Exam — with marks, weightage, and a colour-coded progress bar."
-
-**[Screen: Highlight green/blue/orange/red colours]**
-
-"Colours tell the story at a glance:
-- **Green:** Excellent, 75% or above
-- **Blue:** Good, 60–74%
-- **Orange:** Average, 40–59%
-- **Red:** Needs improvement, below 40%"
-
-**[Screen: Term Total row at bottom of breakdown]**
-
-"The bottom row shows the **Term Total** — your aggregate score for the subject."
-
-**[Screen: Tap "Hide CA Breakdown" → card collapses]**
-
-"Tap again to collapse. Simple and powerful."
-
----
-
-### PART 3: PUSH NOTIFICATIONS (4:30 - 5:00)
-
-**[Screen: Phone showing notification "Results Available: Mid-Term"]**
-
-**Narrator:**
-"When the school publishes results, both students AND parents receive a push notification. Tap the notification to jump straight to the result."
-
-**[Screen: Notification opens result screen]**
-
-"No need to manually check — the app tells you when there's something new."
-
----
-
-### PART 4: TROUBLESHOOTING (5:00 - 5:30)
-
-**[Screen: Common issues with checkmark fixes]**
-
-**Narrator:**
-"A few quick tips if something doesn't work:"
-
-| Issue | Solution |
-|---|---|
-| **CA dropdown doesn't appear** | The exam may not have CA configured. Ask the school admin to set it up from the web. |
-| **No notification arrived** | Check device notification permissions in app settings. |
-| **Marks won't save** | Check your internet connection. The app shows an error if save fails. |
-| **CA Breakdown not visible** | The exam may not have CA. Result still shows correctly without it. |
-
----
-
-### OUTRO (5:30 - 5:50)
-
-**[Screen: Recap graphic]**
-
-**Narrator:**
-"That's CA on mobile! Teachers get fast, focused mark entry. Students and parents get full transparency on every grade. For more details, check the [CA on Mobile Apps guide](/guides/continuous-assessment-mobile) in our documentation."
-
-**[Screen: 4SCH logo + "Thank you!"]**
-
----
-
-## Production Notes
-
-- **Recording:** Use Android screen recording or QuickTime mirroring for iOS
-- **Demo accounts:** Use the demo school's "Demo Teacher" and "Demo Parent" accounts
-- **Pace:** Slightly faster than 03-feature-deep-dives videos (this is a quick reference)
-- **Sound:** Background music low; clear narration is priority
-
-## Related Resources
-
-- [CA on Mobile Apps Guide](/guides/continuous-assessment-mobile)
-- [Continuous Assessment Guide](/guides/continuous-assessment) (covers web platform)
-- [Video 16 (Deep Dive): Continuous Assessment System](../03-feature-deep-dives/16-continuous-assessment-system.md)
+**1:15 to 1:20:** 4SCH logo with **docs.4sch.com**. No voice.

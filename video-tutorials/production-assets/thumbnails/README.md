@@ -48,4 +48,4 @@ For each of 21 videos:
 
 ## 📞 Support
 
-Questions? Contact: support@4sch.com
+Questions? Contact: support@ng.4sch.com

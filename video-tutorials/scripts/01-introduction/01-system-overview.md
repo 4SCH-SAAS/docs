@@ -1,221 +1,76 @@
-# Video Script: 4SCH System Overview
+# What Is 4SCH?
 
-**Duration:** 6 minutes  
-**Target Audience:** All users (first-time viewers)  
-**Learning Objectives:**
-- Understand what 4SCH is and its purpose
-- Learn about key features and benefits
-- Identify which user role applies to you
+| | |
+|---|---|
+| **Series** | Introduction |
+| **For** | Everyone |
+| **Length** | About 1:55 (minutes:seconds) |
+| **Goal** | Say what 4SCH does, and which website or app you need |
+| **Guides** | [School Management System Guides](https://docs.4sch.com/), [Understanding User Roles](https://docs.4sch.com/intro/user-roles/) |
 
----
+## Before Recording
 
-## [00:00-00:15] INTRO (15 sec)
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
-**[VISUAL]** 4SCH animated logo with tagline "School Management Made Simple"  
-**[MUSIC]** Upbeat, modern background music (fade under voiceover)
+## Script
 
-**[VOICEOVER]:**  
-"Welcome to 4SCH - Nigeria's comprehensive school management system. In the next six minutes, you'll discover how 4SCH transforms the way schools operate."
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
----
+### Scene 1: Welcome
 
-## [00:15-01:00] What is 4SCH? (45 sec)
+**Time:** 0:05 to 0:20
 
-**[VISUAL]** 
-- School building animation transitioning to digital interface
-- Split screen showing traditional vs digital management
-- Icons appearing: attendance, fees, assignments, communication
+**Visual:** 4SCH logo, then the home page of **ng.4sch.com**
 
-**[VOICEOVER]:**  
-"4SCH is an all-in-one platform designed specifically for Nigerian schools. Whether you're managing a primary school or a secondary institution, 4SCH handles everything from student enrollment and attendance tracking to fee management and academic reporting.
+**Voice:** Welcome to 4SCH, a school management system for the website and the phone. In the next few minutes you will see what it does for a school, and which part of it is for you.
 
-Gone are the days of paper registers, manual fee collection, and endless phone calls to parents. 4SCH brings your entire school into the digital age - accessible from web browsers and mobile apps."
+### Scene 2: One Place for School Work
 
-**[ON-SCREEN TEXT]**
-- "All-in-One School Management"
-- "Web + Mobile Apps"
-- "Made for Nigerian Schools"
+**Time:** 0:20 to 0:40
 
----
+**Visual:** Admin menu, opened slowly: **Students**, **Attendance**, **Exams**, **Fees**, **Reports**
 
-## [01:00-02:30] Core Features Tour (90 sec)
+**Voice:** A school keeps many records: who the students are, who came today, what they scored and what has been paid. 4SCH keeps all of this in one place. The office enters it once, and teachers, parents and students each see the part that concerns them.
 
-**[VISUAL]** Dashboard walkthrough with animated highlights
+### Scene 3: In the Classroom
 
-**[VOICEOVER]:**  
-"Let's explore what makes 4SCH powerful."
+**Time:** 0:40 to 0:50
 
-### Feature 1: Student Management (20 sec)
-**[VISUAL]** Student profile screen, enrollment forms, bulk import
-**[VOICEOVER]:**  
-"Manage complete student records - from admission to graduation. Track academic progress, attendance, health records, and parent information all in one place. Bulk import existing student data with our Excel template."
+**Visual:** Staff app: **Attendance**, then **Student Assignment**, then **Offline Exam**
 
-### Feature 2: Attendance Tracking (20 sec)
-**[VISUAL]** Teacher marking attendance on mobile, real-time dashboard updates
-**[VOICEOVER]:**  
-"Teachers mark attendance in seconds from their mobile devices. Parents receive instant notifications, and administrators get real-time insights into school attendance patterns."
+**Voice:** Teachers take attendance, share lessons, set homework and enter marks. They can do this on the website or in the staff app.
 
-### Feature 3: Fee Management (20 sec)
-**[VISUAL]** Fee structure setup, invoice generation, payment gateway
-**[VOICEOVER]:**  
-"Create flexible fee structures, generate invoices automatically, and accept online payments. Parents pay conveniently while you track collections in real-time with automated reminders for pending fees."
+### Scene 4: At Home
 
-### Feature 4: Academic Management (20 sec)
-**[VISUAL]** Timetable, assignments, grading, report cards
-**[VOICEOVER]:**  
-"Build timetables, assign homework, conduct online exams, and generate report cards - all within the platform. Teachers, students, and parents stay connected to academic progress every step of the way."
+**Time:** 0:50 to 1:05
 
-### Feature 5: Communication Hub (10 sec)
-**[VISUAL]** Messaging interface, announcements, notifications
-**[VOICEOVER]:**  
-"Send announcements, chat with parents, and keep everyone informed through in-app messaging and push notifications."
+**Visual:** Parent app: child's page with **Attendance**, **Exam Results** and **Fees**
 
----
+**Voice:** Parents use the app to follow attendance and results, pay school fees, ask for leave and write to teachers. Students find their lessons, homework, exams and results in the app or on the student website.
 
-## [02:30-04:00] Who Uses 4SCH? (90 sec)
+### Scene 5: In the Office
 
-**[VISUAL]** Split screen showing different user interfaces
+**Time:** 1:05 to 1:20
 
-**[VOICEOVER]:**  
-"4SCH is designed for seven key user roles. Let's see how each one benefits."
+**Visual:** **Fees**, **Payroll**, **Timetable** and **Transportation Module** on the website
 
-### School Administrators (15 sec)
-**[VISUAL]** Admin dashboard with metrics
-**[VOICEOVER]:**  
-"Administrators manage the entire system - enrolling students, configuring fees, generating reports, and overseeing school operations from a powerful web-based dashboard."
+**Voice:** The office manages admissions, fees, payroll, the timetable and the school bus. Which modules a school has depends on its plan, so your menu may look different from the one in this video.
 
-### Teachers (15 sec)
-**[VISUAL]** Teacher mobile app - attendance, assignments
-**[VOICEOVER]:**  
-"Teachers mark attendance, create assignments, enter grades, and communicate with parents - all from their mobile devices or web browsers."
+### Scene 6: Where to Sign In
 
-### Parents (15 sec)
-**[VISUAL]** Parent mobile app - child dashboard, fee payment
-**[VOICEOVER]:**  
-"Parents track their children's attendance, view grades, pay fees online, and message teachers directly through the parent mobile app."
+**Time:** 1:20 to 1:40
 
-### Students (15 sec)
-**[VISUAL]** Student mobile app - timetable, assignments, results
-**[VOICEOVER]:**  
-"Students access their timetables, submit assignments, check exam results, and stay connected with school announcements."
+**Visual:** Three cards: **ng.4sch.com** for staff, **ngs.4sch.com** for students, phone for the apps
 
-### Accountants (10 sec)
-**[VISUAL]** Finance dashboard with reports
-**[VOICEOVER]:**  
-"Finance officers manage fee structures, record payments, reconcile accounts, and generate financial reports."
+**Voice:** School Admins, teachers and staff sign in at ng dot 4sch dot com, or in the staff app. Students use ngs dot 4sch dot com, or the student and parent app. Parents use the app. Everyone needs the School Code from their school.
 
-### Drivers (10 sec)
-**[VISUAL]** Driver app - route, student list, attendance
-**[VOICEOVER]:**  
-"School drivers manage daily trips, mark student transportation attendance, and communicate pickup times to parents."
+### Scene 7: What Next
 
-### Non-Teaching Staff (10 sec)
-**[VISUAL]** Staff portal
-**[VOICEOVER]:**  
-"Support staff access role-specific features for admissions, library management, and administrative tasks."
+**Time:** 1:40 to 1:50
 
----
+**Visual:** **docs.4sch.com** with the role cards
 
-## [04:00-05:00] Key Benefits (60 sec)
+**Voice:** Next, watch the video for your role. You can also read the guides at docs dot 4sch dot com.
 
-**[VISUAL]** Icons with statistics and testimonials
-
-**[VOICEOVER]:**  
-"Why choose 4SCH?"
-
-**[ON-SCREEN TEXT + VOICEOVER]:**
-
-✅ **"Save Time"**  
-"Automate repetitive tasks and reduce administrative work by up to 70%."
-
-✅ **"Increase Transparency"**  
-"Parents and students access real-time information, reducing queries and building trust."
-
-✅ **"Go Paperless"**  
-"Eliminate paper registers, manual records, and physical fee receipts."
-
-✅ **"Boost Communication"**  
-"Instant notifications keep everyone informed about attendance, fees, and announcements."
-
-✅ **"Make Data-Driven Decisions"**  
-"Generate comprehensive reports on academics, finances, and operations at the click of a button."
-
-✅ **"Secure & Reliable"**  
-"Cloud-based with automatic backups, role-based access control, and data encryption."
-
----
-
-## [05:00-05:45] Getting Started (45 sec)
-
-**[VISUAL]** Step-by-step process animation
-
-**[VOICEOVER]:**  
-"Ready to get started with 4SCH? Here's what happens next.
-
-**Step 1:** Sign up for a free trial or contact our sales team for a customized demo.
-
-**Step 2:** We'll help you configure your school - setting up classes, subjects, fee structures, and importing existing data.
-
-**Step 3:** Train your team using our comprehensive video tutorials and documentation.
-
-**Step 4:** Launch! Start with core features like attendance and fee management, then gradually explore advanced capabilities.
-
-Our support team is available via email, phone, and live chat to assist you every step of the way."
-
-**[ON-SCREEN TEXT]**
-- "Free Trial Available"
-- "Full Setup Support"
-- "Comprehensive Training"
-- "24/7 Support"
-
----
-
-## [05:45-06:00] OUTRO (15 sec)
-
-**[VISUAL]** 4SCH logo with website and contact information
-
-**[VOICEOVER]:**  
-"Thank you for watching! Continue to the next video to learn about user roles in detail, or visit our documentation for specific guides tailored to your role."
-
-**[ON-SCREEN TEXT]**
-- "Next: User Roles Explained"
-- "Visit: docs.4sch.com"
-- "Contact: support@4sch.com"
-- "Follow us: @ng4sch"
-
-**[MUSIC]** Outro music with fade out
-
----
-
-## Production Notes
-
-### Visual Style
-- Clean, modern interface recordings
-- Smooth transitions between sections
-- Consistent color scheme (primary green #2e8555)
-- Animated icons for feature highlights
-- Real UI screenshots (anonymized data)
-
-### Audio
-- Professional voiceover (clear, friendly tone)
-- Background music: subtle, non-distracting
-- Sound effects for transitions and highlights
-
-### Accessibility
-- Full captions (synchronized)
-- Audio descriptions for visual-only sections
-- Transcript provided
-
-### Chapter Markers (for YouTube)
-- 0:00 Introduction
-- 0:15 What is 4SCH?
-- 1:00 Core Features
-- 2:30 Who Uses 4SCH?
-- 4:00 Key Benefits
-- 5:00 Getting Started
-- 5:45 Next Steps
-
-### SEO Metadata
-**Title:** "4SCH School Management System Overview - Complete Introduction"  
-**Description:** "Discover 4SCH, Nigeria's comprehensive school management platform. Learn how administrators, teachers, parents, and students benefit from automated attendance, fee management, academic tracking, and seamless communication. Perfect for primary and secondary schools."  
-**Tags:** 4SCH, school management system, Nigerian schools, student management, attendance tracking, fee management, school software, education technology, school administration
+**1:50 to 1:55:** 4SCH logo with **docs.4sch.com**. No voice.

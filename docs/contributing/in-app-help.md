@@ -3,6 +3,7 @@ sidebar_position: 5
 title: Adding In-App Help (Tooltips)
 description: Guide for contributors and developers to add helpful tooltips throughout the 4SCH application.
 keywords: [contributing, tooltips, in-app help, documentation, developer guide]
+unlisted: true
 ---
 
 # Adding In-App Help Tooltips

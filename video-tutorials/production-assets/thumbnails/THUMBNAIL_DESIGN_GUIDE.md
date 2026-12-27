@@ -492,7 +492,7 @@ Before finalizing each thumbnail:
 
 **Project Manager:** Video Production Team  
 **Brand Guidelines:** docs.4sch.com/brand  
-**Feedback:** support@4sch.com
+**Feedback:** support@ng.4sch.com
 
 ---
 

@@ -1,159 +1,93 @@
-# Video Script: Parent's Complete Guide
+# Parent Guide
 
-**Duration:** 13 minutes (3 chapters)  
-**Target Audience:** Parents/Guardians  
-**Learning Objectives:**
-- Monitor child's attendance and academic progress
-- Pay school fees online
-- Communicate with teachers
-- Manage multiple children accounts
+| | |
+|---|---|
+| **Series** | Guides by Role |
+| **For** | Parents and guardians |
+| **Length** | About 2:20 (minutes:seconds) |
+| **Goal** | Use the app to follow your child, pay fees and reach the school |
+| **Guides** | [Parent Guide](https://docs.4sch.com/guides/parents/) |
 
----
+## Before Recording
 
-## CHAPTER 1: Getting Started (4 min)
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Record on a phone with the parent of two example children
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
-### [00:00-00:20] INTRO
-**[VISUAL]** Parent app interface
-**[VOICEOVER]:**  
-"Welcome, parents! Stay connected to your child's education with the 4SCH parent app. Monitor attendance, view grades, pay fees online, and message teachers - all from your smartphone. Let's explore!"
+## Script
 
-### [00:20-01:30] Installing & First Login
-**[VISUAL]** App store download → Login process
-**[VOICEOVER]:**  
-"Download the 4SCH Parent App from Google Play Store or Apple App Store. Search '4SCH Parent'.
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
-Your school provides login credentials when your child enrolls - typically your email address and a password. Launch the app, select your school from the list, and enter credentials.
+### Scene 1: Everything in the App
 
-On first login, you're prompted to change your password. Choose a strong password combining letters, numbers, and symbols. Enable biometric login - fingerprint or face unlock - for convenient access."
+**Time:** 0:05 to 0:15
 
-### [01:30-03:00] Dashboard Overview
-**[VISUAL]** Dashboard tour with feature highlights
-**[VOICEOVER]:**  
-"Your dashboard shows everything at a glance. At the top, your child's profile with photo, name, class, and section.
+**Visual:** 4SCH student and parent app opens
 
-The Attendance Card shows current month's attendance - total days, present, absent, and percentage. Tap for detailed history.
+**Voice:** As a parent, you use the 4SCH app on your phone. There is no website for parents.
 
-Fee Status Card displays total fees, amount paid, and pending balance with a quick 'Pay Now' button.
+### Scene 2: Sign In
 
-Recent Assignments shows upcoming and submitted homework. Latest Announcements from school and teachers appear in the feed.
+**Time:** 0:15 to 0:30
 
-Quick action buttons give one-tap access to timetable, exam results, messages, and profile."
+**Visual:** Choose **Parent**, enter School Code, email and password (blurred)
 
-### [03:00-04:00] Managing Multiple Children
-**[VISUAL]** Child switcher interface
-**[VOICEOVER]:**  
-"If you have multiple children in the school, all appear in one account. Tap the profile icon at top-left to see your children list. Select any child to view their information.
+**Voice:** Choose to sign in as a parent. Enter the School Code, the email address you gave to the school, and your password. All three come from the school. Then change the password under Settings.
 
-Each child has their own dashboard, attendance, fees, and messages. Switch between children anytime. Notifications show which child they're about - 'Chukwudi was absent today', 'Amina submitted assignment'.
+### Scene 3: Choose Your Child
 
-The app remembers your last viewed child for convenience."
+**Time:** 0:30 to 0:45
 
----
+**Visual:** Home screen with two children
 
-## CHAPTER 2: Monitoring Academic Progress (5 min)
+**Voice:** All your children in the same school are in one account. Tap a child to open their page. If one is missing, ask the school to connect them to your email address.
 
-### [04:00-05:30] Checking Attendance
-**[VISUAL]** Attendance screens and calendar view
-**[VOICEOVER]:**  
-"Monitor attendance from the Attendance menu. Calendar view shows color-coded days - green for present, red for absent, orange for late.
+### Scene 4: Attendance and Leave
 
-Tap any date to see detailed information: time marked, subject-wise attendance if applicable, and teacher remarks like 'Sick Leave' or 'School Event'.
+**Time:** 0:45 to 1:05
 
-Monthly and weekly summaries show trends. If attendance drops below 75%, the app alerts you to take action - contact the school or address issues with your child.
+**Visual:** **Attendance** by month, then **Leaves → Apply Leave**
 
-Enable push notifications to receive instant alerts when your child is marked absent. You'll also get an email summary if your school admin has set that up."
+**Voice:** Under Attendance you see each day of the month. If your child has to stay at home, tap Leaves, then Apply Leave. Choose the days, write the reason and submit. The class teacher or the school answers.
 
-### [05:30-07:00] Viewing Grades & Results
-**[VISUAL]** Grades and report cards
-**[VOICEOVER]:**  
-"View assignments and exam results from the Academics menu. The Assignments section shows all homework - upcoming, submitted, and graded.
+### Scene 5: Results
 
-Tap any assignment to see: the task description, attachments from teacher, due date, your child's submission with upload time, and grade received with teacher feedback.
+**Time:** 1:05 to 1:20
 
-For formal exams, go to Exam Results. Select the exam to view the complete mark sheet - all subjects, marks obtained, maximum marks, and percentage. See class average and your child's rank if the school shares rankings.
+**Visual:** **Exam Results**, **View CA Breakdown**, then **Consolidated Result**
 
-Download or share report cards as PDFs - useful for scholarship applications or record keeping."
+**Voice:** You see results after the school publishes them. Tap View CA Breakdown to see how a mark is made up. If your school uses a consolidated result, you can download the report card there.
 
-### [07:00-09:00] Timetable & Study Materials
-**[VISUAL]** Timetable and resources section
-**[VOICEOVER]:**  
-"Access your child's timetable from the Timetable menu. Weekly view shows daily classes with subject, teacher, and timing. Some schools include room numbers.
+### Scene 6: Pay School Fees
 
-Set reminders for specific classes or use the app's auto-reminder feature for subjects your child struggles with.
+**Time:** 1:20 to 1:40
 
-Study Materials section contains resources shared by teachers - notes, presentations, video links, and reference documents. Filter by subject or topic. Download materials for offline study or revision before exams."
+**Visual:** **Fees**, choose a fee, **Pay Now**, choose a method
 
----
+**Voice:** Tap Fees and choose what to pay, in full or as an installment if the school allows it. Tap Pay Now and choose a method. Wait until the app shows the result. If it still says pending, don't pay twice. Wait thirty minutes and check again.
 
-## CHAPTER 3: Fees & Communication (4 min)
+### Scene 7: Bank Transfer
 
-### [09:00-10:30] Paying School Fees Online
-**[VISUAL]** Fee payment workflow
-**[VOICEOVER]:**  
-"Pay fees conveniently from the Fees menu. You'll see complete fee breakdown - tuition, exam fees, library fees, sports fees, etc.
+**Time:** 1:40 to 1:55
 
-View installment schedule with due dates. Overdue amounts appear in red with late fee penalties if applicable.
+**Visual:** **Manual Payment**, bank details, attach receipt, **Under Review**
 
-Tap 'Pay Now'. Select payment method: debit card, bank transfer, USSD, or mobile money. The app uses secure payment gateways - Paystack, Flutterwave, or Remita.
+**Voice:** Some schools also accept a bank transfer. Choose Manual Payment, pay at your bank, and send the transaction ID and receipt in the app. The school checks it.
 
-Enter payment details and confirm. You receive instant confirmation with a digital receipt. Download or email receipts for your records. The school's finance office sees the payment immediately - no manual verification delays."
+### Scene 8: Talk to Teachers
 
-### [10:30-12:00] Messaging Teachers & School
-**[VISUAL]** Messaging interface
-**[VOICEOVER]:**  
-"Communicate with teachers directly from the Messages menu. View conversations by teacher or class.
+**Time:** 1:55 to 2:05
 
-To send a new message, tap New Message, select the recipient - your child's class teacher, subject teacher, or school admin. Compose your message about academic concerns, absence notifications, or general inquiries.
+**Visual:** Chat, **Connect With Teachers**, then **Student Diary**
 
-Attach files if needed - medical certificates, consent forms, or documents. Send and track when teachers read your message.
+**Voice:** Write to a teacher in the chat. In the student diary you find notes about your child, good ones too.
 
-Teachers reply through the system, creating threaded conversations. Enable notifications to receive alerts for new replies. The app time-stamps all messages for reference."
+### Scene 9: Closing
 
-### [12:00-13:00] Best Practices & Tips
-**[VISUAL]** Tips overlay with examples
-**[VOICEOVER]:**  
-"Get the most from 4SCH with these tips. Check the app daily, even briefly - stay updated on attendance, new assignments, and school announcements.
+**Time:** 2:05 to 2:15
 
-Set up notifications for important events: absent alerts, fee due reminders, exam results published, and teacher messages.
+**Visual:** Bell icon, then the parent guide on **docs.4sch.com**
 
-Use the app to have informed conversations with your child - discuss assignments, review test performance together, and celebrate improvements.
+**Voice:** Allow notifications on your phone, so that you hear from the school in time. In an emergency, always call the school.
 
-For urgent matters, call the school directly. Use app messaging for non-urgent communication, allowing teachers to respond during their available time.
-
-Regularly review the fee status to avoid surprises. Plan payments around installment due dates."
-
-### [13:00-13:00] OUTRO
-**[VISUAL]** Support resources
-**[VOICEOVER]:**  
-"Thank you for using 4SCH to stay involved in your child's education! Access FAQs in the app's Help section or contact your school's admin for assistance. Your engagement makes a difference!"
-
-**[ON-SCREEN TEXT]**
-- Help: In-app Help & FAQ
-- School Contact: Via app or phone
-- Follow: @ng4sch
-
----
-
-## Production Notes
-
-### Chapter Markers
-- 0:00 Getting Started
-- 4:00 Monitoring Academic Progress  
-- 9:00 Fees & Communication
-
-### Mobile App Focus
-- Entirely mobile screen recordings
-- Show both Android and iOS interfaces
-- Demonstrate notifications
-- Portrait orientation primary
-
-### Parent-Friendly Language
-- Avoid technical jargon
-- Use clear, simple explanations
-- Emphasize benefits to child's education
-- Show real-world scenarios
-
-### SEO Metadata
-**Title:** "Parent's Complete Guide - 4SCH School Management App"  
-**Description:** "Learn how parents use 4SCH mobile app to monitor child's attendance, view grades, pay school fees online, and communicate with teachers. Complete guide for Nigerian school parents."  
-**Tags:** parent app, 4SCH parents, child attendance, pay school fees, parent teacher communication, school fees online, student progress tracking, mobile app guide
+**2:15 to 2:20:** 4SCH logo with **docs.4sch.com**. No voice.

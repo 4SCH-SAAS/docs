@@ -1,3 +1,9 @@
+---
+title: Troubleshooting Enhancement Summary
+description: Internal project notes.
+unlisted: true
+---
+
 # Troubleshooting Guide Enhancement Summary
 
 ## Project Completion: Massive Documentation Enhancement

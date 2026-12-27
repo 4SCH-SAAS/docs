@@ -101,4 +101,4 @@ Replace line with class "logo":
 
 ## 📞 Questions?
 
-Contact: support@4sch.com
+Contact: support@ng.4sch.com

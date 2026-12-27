@@ -2,6 +2,7 @@
 sidebar_position: 10
 title: GA4 Dashboard & Reporting Guide
 description: Complete guide to creating custom dashboards and reports in Google Analytics 4 for documentation analytics
+unlisted: true
 ---
 
 # GA4 Dashboard & Reporting Guide

@@ -2,6 +2,7 @@
 sidebar_position: 9
 title: Analytics & Tracking
 description: Guide to Google Analytics 4 implementation and custom event tracking in 4SCH documentation
+unlisted: true
 ---
 
 # Analytics & Tracking

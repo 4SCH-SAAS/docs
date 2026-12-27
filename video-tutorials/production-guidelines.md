@@ -115,7 +115,7 @@ This document specifies technical and creative standards for all 4SCH video tuto
 **All videos MUST include captions:**
 - Captions for all dialogue (voiceover, interviews, on-screen speakers)
 - Labels for important sound effects `[upbeat music playing]`
-- Speaker identification: `[VOICEOVER]:` or `[Teacher]:` 
+- Speaker identification: `[VOICEOVER]:` or `[Teacher]:`
 - Format: SRT, WebVTT, or burned-in captions (must use one)
 
 **Caption Timing:**
@@ -230,19 +230,17 @@ This document specifies technical and creative standards for all 4SCH video tuto
 ## Video Structure & Format
 
 ### Standard Video Length
-- **Intro Series:** 5-8 minutes
-- **Role-Based Guides:** 8-12 minutes
-- **Feature Deep Dives:** 10-15 minutes
-- **Support/FAQ:** 8-10 minutes
-- **Absolute Maximum:** 20 minutes (longer videos lose engagement)
+
+- **Single Tasks:** 1-2 minutes
+- **Introduction, Feature Overviews and Support:** 1-3 minutes
+- **Guides by Role:** 2-4 minutes
+- **Absolute Maximum:** 5 minutes. Split a longer topic into two videos
 
 ### Video Structure Template
 
 ```
-[00:00-00:10] Intro
-- 4SCH logo animation
-- Video title on screen
-- Engaging hook statement
+[00:00-00:05] Intro
+- 4SCH logo and video title, no voice
 
 [Opening minutes] Context & Overview
 - Set expectations
@@ -253,7 +251,7 @@ This document specifies technical and creative standards for all 4SCH video tuto
 - Core instruction (break into logical segments)
 - Screen recordings with overlays
 - On-screen text for key points
-- Pace: Average 2-4 minutes per major topic
+- Pace: 10-25 seconds per scene
 
 [Closing] Summary & Next Steps
 - Recap key learning points
@@ -307,31 +305,19 @@ This document specifies technical and creative standards for all 4SCH video tuto
 
 ### Script Format
 
-**Required Elements in Script:**
+Every script has a table with the audience, length, goal and guides, a list **Before Recording**, and one section for each scene:
+
+```markdown
+### Scene 1: Title of the Scene
+
+**Time:** 0:05 to 0:20
+
+**Visual:** What the screen shows, with the page and button names in bold
+
+**Voice:** The spoken text
 ```
-# Video Title
-**Duration:** X minutes
-**Target Audience:** [specific roles]
-**Learning Objectives:**
-- Objective 1
-- Objective 2
-- Objective 3
 
-## [MM:SS-MM:SS] Section Title (duration)
-
-**[VISUAL]** What appears on screen
-**[MUSIC]** Background audio (if relevant)
-**[VOICEOVER]:** 
-"Spoken text here..."
-
-**[ON-SCREEN TEXT]**
-- "Text element 1"
-- "Text element 2"
-
-### SEO Metadata
-**Keywords:** [relevant terms]
-**Tags:** #tag1 #tag2
-```
+Use the names that are on the screen. Check them against the guides on docs.4sch.com.
 
 ### Language & Clarity
 
@@ -436,13 +422,11 @@ Before exporting final version, verify:
 ```json
 {
   "title": "User Roles Explained",
-  "duration_seconds": 480,
-  "description": "Learn about the 7 user roles in 4SCH and understand what each role can do.",
-  "target_audience": ["New Users", "System Administrators"],
+  "duration_seconds": 95,
+  "description": "Know your role, what it lets you see, and what you need to sign in.",
+  "target_audience": ["Everyone who is new to 4SCH"],
   "learning_objectives": [
-    "Understand the 7 primary user roles",
-    "Learn permissions for each role",
-    "Identify your role"
+    "Know your role, what it lets you see, and what you need to sign in"
   ],
   "keywords": ["roles", "permissions", "access control"],
   "tags": ["#Roles", "#Permissions", "#Introduction"]
@@ -536,6 +520,6 @@ When updating videos:
 
 ---
 
-**Last Updated:** February 2024  
-**Version:** 1.0  
+**Last Updated:** December 2026  
+**Version:** 1.1  
 **Owner:** 4SCH Video Production Team

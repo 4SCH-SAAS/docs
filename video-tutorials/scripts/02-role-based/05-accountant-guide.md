@@ -1,233 +1,94 @@
-# Video Script: School Accountant's Complete Guide
+# Accountant Guide
 
-**Duration:** 15-18 minutes (4 chapters)  
-**Target Audience:** School Accountants/Finance Staff  
-**Learning Objectives:**
-- Manage school financial dashboard
-- Configure and manage fee structures
-- Process and track payments
-- Generate financial reports and analytics
+| | |
+|---|---|
+| **Series** | Guides by Role |
+| **For** | Accountants and bursars |
+| **Length** | About 2:30 (minutes:seconds) |
+| **Goal** | Create fees, collect and check payments, and follow the school's money |
+| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant/), [Fee Relief, Manual Payments & Cheques](https://docs.4sch.com/guides/fee-relief-and-manual-payments/), [Income & Financial Summary](https://docs.4sch.com/guides/income-and-financial-summary/) |
 
----
+## Before Recording
 
-## CHAPTER 1: Dashboard & Financial Overview (3-4 min)
+- Use the demo school with invented names. Never show real students, parents, passwords or keys
+- Use the demo school's naira fees
+- Blur transaction IDs
+- Compare every screen with the guides above. If a label has changed, follow the screen
 
-### [00:00-00:20] INTRO
-**[VISUAL]** Accountant dashboard with financial charts
-**[VOICEOVER]:**  
-"Welcome, school financial managers! 4SCH provides comprehensive financial management tools to streamline school fees, track payments, and generate detailed reports. This guide covers everything you need to manage your school's finances efficiently and transparently."
+## Script
 
-### [00:20-01:45] First Login & Accountant Dashboard
-**[VISUAL]** Login process → Dashboard walkthrough
-**[VOICEOVER]:**  
-"Access 4SCH from the web portal - accountants primarily use desktop for detailed financial work. Login with credentials provided by your school administrator.
+**0:00 to 0:05:** 4SCH logo and the title of the video. No voice.
 
-Your dashboard displays key financial metrics at a glance: Total Expected Revenue - all fees due from all students, Total Collected - payments received, Outstanding Balance - what's still owed, and Collection Rate Percentage.
+### Scene 1: Your Menu
 
-Color-coded cards show status: green for excellent collection, yellow for good progress, red for areas needing attention. These figures update in real-time as payments are received.
+**Time:** 0:05 to 0:20
 
-Below the summary are quick widgets: Recent Payments received today, Students with Overdue Fees, Payment Methods Summary, and Fee Collection Trends. This gives you a complete financial snapshot instantly."
+**Visual:** Menu **Institutional finance**
 
-### [01:45-03:30] Understanding Your Accounts Module
-**[VISUAL]** Accounts menu structure and navigation
-**[VOICEOVER]:**  
-"The Accounts module is organized into key sections. Fees Management covers fee structures, categories, and student fee assignments. Payments tracks all transactions - online payments, cash received, and bank transfers.
+**Voice:** Your work is under Institutional finance. Accountant is a role that your School Admin creates, so if a page in this video is missing, ask them for the permission.
 
-Reports provides analytics on collection, outstanding amounts, fee breakdowns, and payment method statistics. Settings lets you configure payment gateways, manage user roles, and set up bank account details.
+### Scene 2: Fee Types
 
-The left sidebar menu is your navigation hub. Each section has subsections for different operations. Hover over menu items to see descriptions. Most screens have 'Help' icons explaining features in detail."
+**Time:** 0:20 to 0:30
 
-### [03:30-04:30] Multi-Year & Multi-Session Management
-**[VISUAL]** Year/session selector interface
-**[VOICEOVER]:**  
-"Schools operate across academic years and sessions. Select your active year and session from the top dropdown. You can view historical data from previous years by switching sessions.
+**Visual:** **Fees → Fees Type**, add "Tuition"
 
-Each year has separate fee structures, collections, and reports. This keeps finances organized and makes year-on-year comparisons easy. When new academic year begins, the system carries forward necessary data and resets collections.
+**Voice:** Start with fee types. These are the names of what you charge, such as tuition or exam fee.
 
-You can run reports for specific years or compare multiple years to identify trends - is collection improving? Are certain grades defaulting more? This historical analysis guides financial strategy."
+### Scene 3: Create a Fee
 
----
+**Time:** 0:30 to 1:00
 
-## CHAPTER 2: Fee Management (4-5 min)
+**Visual:** **Fees → Manage Fee**: prefix name, classes, compulsory fees, due date, installments, optional fees
 
-### [04:30-06:00] Creating & Managing Fee Structures
-**[VISUAL]** Fee structure configuration interface
-**[VOICEOVER]:**  
-"Set up fee structures from Fees → Manage Fees → Fee Categories. Create distinct categories for different fee types your school charges: Tuition, Exam Fees, Library Fees, Sports Fees, Transport Fees, Activity Fees - whatever applies to your school.
+**Voice:** Next, open Manage Fee. Give the fee a name, for example First Term, and choose the classes. Add the compulsory fees with their amounts, a due date and a late charge. Enter zero if you don't charge for late payment. Switch on installments if parents may pay in parts. Add optional fees, such as an excursion. Check everything before parents pay, because it is difficult to change afterwards.
 
-For each category, enter the amount in local currency. Decide if the fee applies to all grades or specific grades - for example, transport might differ by location.
+### Scene 4: Cash and Cheques
 
-Specify payment terms: Is this a single yearly fee or divided into installments? Set installment schedule with due dates. January payment, March payment, July payment - whatever your school's calendar dictates.
+**Time:** 1:00 to 1:20
 
-Make fees optional or mandatory. Optional fees appear separately so parents know they can skip them. Mandatory fees are standard expectations.
+**Visual:** **Fees → Student Fees**, record a cash payment, download the receipt
 
-Save the fee structure. Once saved, you can view or edit at any time. Changes apply to new enrollments; existing students keep their original fee structure unless you specifically reassign."
+**Voice:** When a parent pays at the office, open Student Fees, find the student, choose cash or cheque, and enter the amount. You can then download the receipt. A cheque stays under review until you mark it as paid or bounced.
 
-### [06:00-07:30] Assigning Fees to Students
-**[VISUAL]** Bulk fee assignment workflow
-**[VOICEOVER]:**  
-"Assign fees to students from Fees → Student Fee Assignment. Select a grade and class - all students in that class appear.
+### Scene 5: Online Payments
 
-Choose which fee categories apply - typically all fees for that grade apply to all students, but you can customize. Select the fee structure just created. Click 'Assign Fees to Selected Students'.
+**Time:** 1:20 to 1:35
 
-The system creates individual fee accounts for each student based on assigned categories and installment schedule. Each student now has a personalized fee schedule showing what they owe and when.
+**Visual:** **Fees Transaction Logs** with **Pending**, **Succeed** and **Failed**
 
-You can assign different fees to different grades. Maybe Grade 11 students pay higher exam fees due to WAEC/JAMB exams. Assign higher exam fees to Grade 11, standard fees to other grades.
+**Voice:** Online payments are recorded by themselves. Follow them in the transaction log. If one stays pending, compare its ID with your account at the payment provider.
 
-For scholarship students or financial aid recipients, you can override fees - reduce or waive specific categories. This flexibility accommodates various school policies."
+### Scene 6: Bank Transfers
 
-### [07:30-09:15] Managing Fee Installments & Adjustments
-**[VISUAL]** Fee adjustment and installment management
-**[VOICEOVER]:**  
-"From Fees → Fee Adjustments, you can modify student fees. Select a student and view their complete fee breakdown.
+**Time:** 1:35 to 1:50
 
-Add extra charges if needed - additional exam fees, late penalties, or special program costs. The system recalculates totals immediately.
+**Visual:** Filter **Manual** and **Under Review**, open a receipt, **Approved**
 
-Grant discounts or waivers - reduce fees by percentage (15% scholarship) or amount (₦50,000 full scholarship). Reason codes help track why discounts were given - scholarships, financial hardship, employee benefits, etc.
+**Voice:** Parents can also send a bank receipt in the app. Compare it with your bank statement, not only with the picture. Approve it when the money has arrived, or reject it with a reason.
 
-For students leaving school mid-year, prorate their fees. A student joining in May pays prorated amounts for remaining months instead of full annual fees.
+### Scene 7: Reductions
 
-All adjustments create audit trails - what was changed, by whom, when, and why. This transparency is essential for financial accountability and parent disputes resolution."
+**Time:** 1:50 to 2:00
 
-### [09:15-10:30] Fee Payment Plans & Reminders
-**[VISUAL]** Payment plan configuration and reminder settings
-**[VOICEOVER]:**  
-"Configure payment reminders from Settings → Payment Reminders. Set automatic reminders to send to parents at specific intervals: 7 days before due date, on due date, 3 days after due date - whatever frequency your school prefers.
+**Visual:** **Fees → Relief** with the live summary
 
-Customize reminder messages: 'Tuition fees are due on March 15. Pay now to avoid penalties.' Include school contact information and payment instructions.
+**Voice:** For a scholarship or a discount, use Relief. 4SCH also records it as an expense, so you don't enter it again.
 
-You can send reminders through in-app notifications, push notifications, or email. Parents receive a clear, prompt nudge that helps reduce overdue balances.
+### Scene 8: Unpaid Fees
 
-Set up escalation reminders for severely overdue accounts - 30 days overdue triggers a stricter message. This automated system reduces manual follow-up work."
+**Time:** 2:00 to 2:10
 
----
+**Visual:** **Student Fees**, status **Unpaid**, then **Notification → Over Due Fees**
 
-## CHAPTER 3: Payment Processing & Tracking (4-5 min)
+**Voice:** Set the status to unpaid to see who still owes. You can send all of them a notification at once.
 
-### [10:30-12:00] Online Payment Processing
-**[VISUAL]** Payment gateway integration and processing
-**[VOICEOVER]:**  
-"Parents pay fees through multiple channels configured in your system. Online payment through the parent app links to payment gateways - Paystack, Flutterwave, or Remita depending on your school's setup.
+### Scene 9: Reports
 
-Parents select 'Pay Now' in the app, choose which fee to pay, and select payment method: debit card, bank transfer, USSD, or mobile money. Payment gateways handle security with PCI-DSS compliance.
+**Time:** 2:10 to 2:25
 
-The payment processes instantly. Parents receive confirmation with transaction ID and receipt. Your 4SCH system simultaneously receives payment notification, records the transaction, and updates student fee balance automatically.
+**Visual:** **Income Report**, **Expense Report**, **Financial Summary Report**
 
-This real-time reconciliation eliminates manual data entry, reduces errors, and ensures transparency. Parents see their updated balance immediately - no delays or discrepancies."
+**Voice:** The income and expense reports show each month. The financial summary shows the net result of the session year. 4SCH does not import bank statements, so compare the export with your bank every month.
 
-### [12:00-13:30] Processing Manual/Bank Payments
-**[VISUAL]** Manual payment entry and bank reconciliation
-**[VOICEOVER]:**  
-"Some parents prefer paying via bank transfer or cash. Record these payments manually from Payments → Add Payment.
-
-Enter student name or ID, amount paid, date, and payment method. You can add payment reference or transaction number for tracking.
-
-For bank transfers, match incoming deposits to payments. Download bank statements, then match deposits to student accounts. The system shows matched vs unmatched transactions.
-
-For cash payments, verify the source. Did a parent bring cash? Record the receipt immediately - date, amount, who received it, and from whom. Never delay cash receipts - record immediately for transparency and security.
-
-All manual entries appear in reports as clearly as online payments. Maintain proper documentation for audits."
-
-### [13:30-15:00] Payment Tracking & Exception Handling
-**[VISUAL]** Payment status views and exception handling
-**[VOICEOVER]:**  
-"From Payments → View Payments, see all transactions - date, student, amount, method, and status. Filter by student, date range, payment method, or status.
-
-Some payments may be Pending - awaiting bank confirmation. These auto-resolve when banks process transfers. Completed payments show a green checkmark.
-
-Failed payments appear in red - these need investigation. Common causes: insufficient funds, card declined, or technical issues. Contact parents to reprocess with correct information.
-
-You can generate payment receipts anytime. Parents requesting receipts for their records - generate from the Payments section. These official receipts show student name, amount, date, and purpose.
-
-For disputes - parent claims they paid but the system shows outstanding - investigate transaction history. Look at bank records, payment gateway confirmations, and payment logs. Document findings for resolution."
-
-### [15:00-15:45] Handling Defaulters & Collection Strategies
-**[VISUAL]** Defaulter list and collection management
-**[VOICEOVER]:**  
-"From Reports → Outstanding Fees, see students with overdue balances. The system flags accounts 30+ days overdue as critical.
-
-For serious defaulters, some schools require proof of payment arrangement before allowing student continuation. You can tag such accounts for follow-up.
-
-Generate dunning notices - formal demand letters requesting payment. Include student name, fee details, amount owed, and due date. Print or email these to parents.
-
-Create collection action plans: Contact defaulters on specific dates, escalate to school leadership if unresponsive, explore installment arrangements, or consider account suspension.
-
-Document all collection attempts - calls made, emails sent, promises given, payments received. This protects the school in disputes and tracks collection effectiveness over time."
-
----
-
-## CHAPTER 4: Reports & Financial Analysis (3-4 min)
-
-### [15:45-17:00] Generating Financial Reports
-**[VISUAL]** Reports generation interface and output samples
-**[VOICEOVER]:**  
-"4SCH's Reports module provides comprehensive financial analytics. From Reports → Collection Report, see overall collection status: Target vs Actual collected, percentage achievement, and trends over time.
-
-Fee-wise breakdown shows which categories have highest collection - is tuition collected well but sports fees lagging? This identifies problem areas.
-
-Grade-wise breakdown shows which classes have poorest collection. Use this to target communication - maybe Grade 12 has only 60% collection while Grade 9 has 95%.
-
-Student-wise report lists every student with fee breakdown, amount paid, outstanding, and payment status. Export as Excel for further analysis or to share with school leadership.
-
-Schedule reports to generate automatically - weekly, monthly, or termly. Receive reports via email so you always have current information without manual generation."
-
-### [17:00-17:45] Payment Method Analytics
-**[VISUAL]** Payment method breakdown and trend analysis
-**[VOICEOVER]:**  
-"Understand how parents prefer paying from the Payment Method Analytics. What percentage use online payment vs bank transfer vs cash? This guides communication strategy.
-
-If most parents use online payment, ensure the payment gateway is always available. If many prefer bank transfer, ensure bank details are visible and correct.
-
-Track payment method trends over time. If cash collections are declining but online increasing, plan accordingly. Some schools phase out cash collection due to operational burden.
-
-Identify seasonal patterns. Do more parents pay just before deadline? Does collection spike on specific dates? Use this intelligence to optimize reminder timing."
-
-### [17:45-18:00] Dashboard Alerts & Notifications
-**[VISUAL]** Alert system and notification settings
-**[VOICEOVER]:**  
-"Configure alerts for critical financial events. Alert when a large payment is received, when an overdue account reaches 60 days past due, or when daily collection exceeds target.
-
-These alerts keep you informed of important developments without constantly monitoring the dashboard. Respond quickly to issues - investigate failed payments, follow up on defaulters.
-
-Dashboard shows top defaulters prominently - the few accounts with largest outstanding balances. Focus on these high-value accounts for maximum collection impact.
-
-You can customize which alerts you receive based on role - head accountant gets all alerts, junior staff gets subset. Proper role configuration ensures right people get right alerts."
-
-### [18:00-18:00] OUTRO
-**[VISUAL]** Support resources and best practices
-**[VOICEOVER]:**  
-"You now have all tools needed to manage school finances effectively with 4SCH. Maintain transparency, respond quickly to discrepancies, and use data to drive collection improvements. For detailed help, access the in-app Help section or contact support@4sch.com with technical questions. Happy accounting!"
-
-**[ON-SCREEN TEXT]**
-- Help: In-app Help & Documentation
-- Support: support@4sch.com
-- Training: Available on request
-- Next: School Admin Guide
-
----
-
-## Production Notes
-
-### Chapter Markers
-- 0:00 Dashboard & Financial Overview
-- 4:30 Fee Management
-- 10:30 Payment Processing & Tracking
-- 15:45 Reports & Financial Analysis
-
-### Desktop-Focused
-- Primary screen recordings from web portal
-- Show detailed financial screens and reports
-- Demonstrate complex workflows and data entry
-- Multiple tabs and windows if relevant
-- Include sample data and realistic numbers
-
-### Detail-Oriented Approach
-- Emphasize accuracy and record-keeping
-- Show audit trails and documentation
-- Explain compliance and transparency
-- Include troubleshooting scenarios
-
-### SEO Metadata
-**Title:** "School Accountant's Complete Guide - 4SCH Financial Management"  
-**Description:** "Learn how school accountants use 4SCH to manage fee structures, process payments, track collections, and generate financial reports. Complete guide for Nigerian school finance teams."  
-**Tags:** school accounting, fee management, payment processing, financial reports, school fees, online payments, revenue tracking, financial management, education accounting
+**2:25 to 2:30:** 4SCH logo with **docs.4sch.com**. No voice.

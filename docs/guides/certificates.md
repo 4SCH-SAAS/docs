@@ -1,7 +1,7 @@
 ---
 id: certificates
 title: Issuing Certificates
-description: Build reusable certificate templates with the drag-and-drop design canvas, issue student certificates individually or in bulk for a whole class, issue staff certificates, and distribute as PDFs.
+description: Design certificate templates in 4SCH and issue them as PDFs to students and staff, one at a time or for a whole class.
 keywords: [certificates, certificate template, student certificate, staff certificate, employment letter, school awards, graduation, end of term, QR verification, 4SCH]
 sidebar_position: 14
 ---
