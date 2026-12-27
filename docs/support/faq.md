@@ -69,7 +69,7 @@ See [Continuous Assessment](/guides/continuous-assessment#common-questions).
 
 ### Why Can't I Enter Marks
 
-The last exam date in the timetable has not passed, or you are not the teacher of that subject. See [Offline Exams](../guides/offline-exams.md#troubleshooting).
+Exam marks open after the last exam date in the timetable. CA marks can be entered earlier. Also check that you are the teacher of that subject. See [Offline Exams](../guides/offline-exams.md#troubleshooting).
 
 ### Where Is the Report Card
 

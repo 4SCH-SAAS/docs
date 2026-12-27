@@ -79,7 +79,7 @@ Create assignments, check the work and give points and feedback. See [Assignment
 
 ### Entering Marks for an Offline Exam
 
-You can enter marks after the exam date of the timetable has passed.
+You can enter CA marks, such as CA1, at any time during the term. Exam marks open after the last exam date in the timetable.
 
 1. On the website, open **Offline Exam → Upload Exam Marks**. In the app, open **Offline Exam → Exam Result**
 2. Choose the class section, exam and subject
@@ -144,7 +144,7 @@ You are not assigned to it, or the session year at the top of the page is wrong.
 
 ### "Exam Not Completed Yet"
 
-The last exam date in the timetable is still in the future. Wait until it has passed.
+The last exam date in the timetable is still in the future. You can enter CA marks already, but the exam mark has to wait.
 
 ### I Can't Edit Marks
 

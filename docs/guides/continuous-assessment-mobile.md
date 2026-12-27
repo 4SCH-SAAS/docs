@@ -21,7 +21,7 @@ This page shows how teachers enter Continuous Assessment (CA) marks in the staff
 5. Tap **Save as Draft** if you are not finished, or **Submit & Publish**
 6. Choose the next assessment type and repeat
 
-You can enter marks after the last exam date has passed. Marks of the other assessment types stay as they are when you switch.
+You can enter CA marks at any time during the term. **Exam** appears in the list after the last exam date has passed. Marks of the other assessment types stay as they are when you switch.
 
 ---
 

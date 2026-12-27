@@ -30,7 +30,8 @@ The full guides are [Continuous Assessment](./continuous-assessment.md) and [CA 
 
 - All weightages together must be **exactly 100%**
 - A part with a weightage of 20% has 20 marks
-- Marks can be entered after the last exam date has passed
+- CA marks can be entered at any time during the term
+- Exam marks can be entered after the last exam date has passed
 - **Draft** can be changed and does not count yet. **Published** counts
 
 ---

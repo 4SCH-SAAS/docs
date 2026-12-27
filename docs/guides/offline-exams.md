@@ -57,7 +57,7 @@ Choose **Publish** in the exam's action menu when all marks are in. Students and
 
 ## For Teachers {#for-teachers}
 
-You can enter marks **after the last exam date** in the timetable.
+You can enter exam marks **after the last exam date** in the timetable. Marks for [CA1 to CA5](./continuous-assessment.md#entering-ca-marks) can be entered earlier, during the term.
 
 1. Go to **Upload Exam Marks**, or **Offline Exam → Exam Result** in the staff app
 2. Choose the class section, exam and subject, and the **Assessment Type** if there is one
@@ -94,7 +94,11 @@ A draft is only for you. Marks count only when they are published, and students 
 
 ### "Exam Not Completed Yet"
 
-The last date in the exam timetable has not passed. If a date is wrong, correct the timetable.
+The last date in the exam timetable has not passed. If a date is wrong, correct the timetable. To enter CA marks before the exam, choose CA1 or another CA as the **Assessment Type**.
+
+### A Subject Can't Be Removed From the Timetable
+
+Marks are already entered for it, for example CA1. Removing the subject would delete them.
 
 ### "Exam Timetable Does Not Exists"
 

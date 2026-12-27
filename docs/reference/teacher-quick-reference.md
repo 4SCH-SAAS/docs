@@ -32,7 +32,7 @@ Print this page or save it on your phone. The full guide is the [Teacher Guide](
 ## Remember
 
 - Only class teachers take attendance
-- Marks can be entered after the last exam date has passed
+- CA marks can be entered during the term, exam marks after the last exam date
 - **Draft** marks don't count until you publish them
 - Obtained marks can't be higher than total marks
 - Check the gate list before you submit attendance
@@ -44,5 +44,5 @@ Print this page or save it on your phone. The full guide is the [Teacher Guide](
 | Problem | What to do |
 |---|---|
 | A class or subject is missing | Ask your School Admin to assign it |
-| "Exam not completed yet" | Wait until the last exam date has passed |
+| "Exam not completed yet" | Wait until the last exam date has passed. CA marks can be entered already |
 | I forgot my password | Use **Forgot password** and check your email |

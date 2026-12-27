@@ -80,16 +80,25 @@ Changing the weightage later changes the totals of all students. Agree on it at 
 
 ## Entering CA Marks {#entering-ca-marks}
 
-Teachers can enter marks **after the last exam date** in the exam timetable. This is true for all parts, also for CA1 and CA2. Keep the marks of tests during the term in your own list until then.
+Teachers can enter CA1 to CA5 **at any time during the term**, also before the exam. The mark for the exam itself opens **after the last exam date** in the timetable.
+
+Before teachers start, the School Admin must have:
+
+- Created the exam and configured its CAs
+- Added the subject to the exam timetable. The date can still change later
 
 1. Go to **Offline Exam → Upload Exam Marks**
 2. Choose the class section, exam and subject
 3. Choose the **Assessment Type**, for example CA1
 4. Choose **Draft** or **Published** and click **Search**
 5. Enter the marks and submit
-6. Repeat for CA2 and for the final exam
+6. Do the same for CA2 when you have those marks, and for **Exam** after the exam
 
 The highest mark for each part follows its weightage. If CA1 counts 20%, it has 20 marks.
+
+:::note CA marks alone are not a result
+Students and parents see nothing until the exam is published. The exam can be published only when the **Exam** marks are in. Until then, **Track Exam Marks** shows the subject as pending.
+:::
 
 In the staff app, see [CA on Mobile Apps](./continuous-assessment-mobile.md).
 

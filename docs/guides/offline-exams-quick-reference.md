@@ -33,7 +33,7 @@ The full guide is [Offline Exams](./offline-exams.md).
 | Enter marks | **Upload Exam Marks** | **Offline Exam → Exam Result** |
 | Upload a file | **Bulk Upload Exam Marks** | Not available |
 
-- You can enter marks after the last exam date has passed
+- You can enter CA marks during the term, and exam marks after the last exam date has passed
 - Obtained marks can't be higher than total marks
 - **Draft** is only for you. **Published** counts for the result
 
