@@ -6,7 +6,7 @@
 | **For** | Teachers and staff |
 | **Length** | About 1:10 (minutes:seconds) |
 | **Goal** | Use chat and the student diary to reach a parent |
-| **Guides** | [Teacher Guide](https://docs.4sch.com/guides/teachers/), [Student Diary, Announcements & Notifications](https://docs.4sch.com/guides/diary-and-announcements/) |
+| **Guides** | [Teacher Guide](https://docs.4sch.com/guides/teacher-guide/), [Student Diary, Announcements & Notifications](https://docs.4sch.com/guides/diary-and-announcements/) |
 
 ## Before Recording
 

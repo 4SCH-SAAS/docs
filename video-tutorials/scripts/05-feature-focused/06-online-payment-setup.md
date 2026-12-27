@@ -6,7 +6,7 @@
 | **For** | Parents |
 | **Length** | About 1:15 (minutes:seconds) |
 | **Goal** | Pay a fee in the app and get the receipt |
-| **Guides** | [Parent Guide](https://docs.4sch.com/guides/parents/) |
+| **Guides** | [Parent Guide](https://docs.4sch.com/guides/parent-guide/) |
 
 ## Before Recording
 

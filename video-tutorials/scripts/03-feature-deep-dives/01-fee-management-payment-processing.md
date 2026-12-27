@@ -6,7 +6,7 @@
 | **For** | School Admins and accountants |
 | **Length** | About 2:00 (minutes:seconds) |
 | **Goal** | Follow a fee from its creation to the receipt and the report |
-| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant/), [Fee Relief, Manual Payments & Cheques](https://docs.4sch.com/guides/fee-relief-and-manual-payments/) |
+| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant-guide/), [Fee Relief, Manual Payments & Cheques](https://docs.4sch.com/guides/fee-relief-and-manual-payments/) |
 
 ## Before Recording
 

@@ -6,7 +6,7 @@
 | **For** | Parents and guardians |
 | **Length** | About 2:20 (minutes:seconds) |
 | **Goal** | Use the app to follow your child, pay fees and reach the school |
-| **Guides** | [Parent Guide](https://docs.4sch.com/guides/parents/) |
+| **Guides** | [Parent Guide](https://docs.4sch.com/guides/parent-guide/) |
 
 ## Before Recording
 

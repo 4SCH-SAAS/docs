@@ -6,7 +6,7 @@
 | **For** | The 4SCH team |
 | **Length** | About 2:05 (minutes:seconds) |
 | **Goal** | Create schools, manage plans and payments, and keep the platform healthy |
-| **Guides** | [Super Admin Guide](https://docs.4sch.com/guides/super-admin/) |
+| **Guides** | [Super Admin Guide](https://docs.4sch.com/guides/super-admin-guide/) |
 
 ## Before Recording
 

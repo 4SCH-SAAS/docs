@@ -6,7 +6,7 @@
 | **For** | Bus drivers and helpers |
 | **Length** | About 2:00 (minutes:seconds) |
 | **Goal** | Run a bus trip in the staff app safely |
-| **Guides** | [School Driver Guide](https://docs.4sch.com/guides/driver/) |
+| **Guides** | [School Driver Guide](https://docs.4sch.com/guides/driver-guide/) |
 
 ## Before Recording
 

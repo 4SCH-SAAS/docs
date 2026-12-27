@@ -6,7 +6,7 @@
 | **For** | Parents |
 | **Length** | About 1:05 (minutes:seconds) |
 | **Goal** | See where the bus is, and know what to do if it does not move |
-| **Guides** | [Transportation](https://docs.4sch.com/guides/transportation/), [Parent Guide](https://docs.4sch.com/guides/parents/) |
+| **Guides** | [Transportation](https://docs.4sch.com/guides/transportation/), [Parent Guide](https://docs.4sch.com/guides/parent-guide/) |
 
 ## Before Recording
 
