@@ -9,7 +9,6 @@ keywords: [4SCH documentation, school management system Nigeria, teacher guide, 
 
 import Link from '@docusaurus/Link';
 import CardGrid from '@site/src/components/CardGrid';
-import ComplianceBadges from '@site/src/components/ComplianceBadges';
 
 import DashboardIcon from '@site/src/components/icons/Dashboard';
 import AcademicIcon from '@site/src/components/icons/Academic';
@@ -26,7 +25,7 @@ import StaffIcon from '@site/src/components/icons/Staff';
 
 Use these docs to set up 4SCH and run day-to-day school operations. Start with the guide that matches your role.
 
-**Search tip:** use short keywords such as `attendance`, `invoice`, `timetable`, or `grades`.
+**Search tip:** use short keywords such as `attendance`, `fees`, `timetable`, or `leave`.
 
 <div style={{display: 'flex', gap: '0.75rem', flexWrap: 'wrap', margin: '1rem 0 1.25rem'}}>
   <Link className="button button--primary" to="/intro/quick-start">Quick Start</Link>
@@ -69,13 +68,13 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
     {
       to: '/guides/parent-guide',
       title: 'Parent/Guardian',
-      description: 'Monitor children, pay fees, and communicate with school',
+      description: 'Follow your child, pay fees, ask for leave',
       icon: <UsersIcon />,
     },
     {
       to: '/guides/student-guide',
       title: 'Student',
-      description: 'Web portal & mobile app access to timetable, assignments, grades',
+      description: 'Lessons, homework, exams and results on the web and in the app',
       icon: <AcademicIcon />,
     },
   ]}
@@ -88,19 +87,19 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
     {
       to: '/guides/accountant-guide',
       title: 'Accountant/Bursar',
-      description: 'Fee management, invoicing, and financial reports',
+      description: 'Fees, expenses, income, payroll and reports',
       icon: <FinanceIcon />,
     },
     {
       to: '/guides/non-teaching-staff-guide',
       title: 'Non-Teaching Staff',
-      description: 'Admissions, office support, and operational workflows',
+      description: 'Admissions, office work, leave and tasks',
       icon: <StaffIcon />,
     },
     {
       to: '/guides/driver-guide',
       title: 'Driver',
-      description: 'Route management, student attendance, and trip tracking',
+      description: 'Bus trips, passengers and reporting problems',
       icon: <StaffIcon />,
     },
   ]}
@@ -111,9 +110,9 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
 <CardGrid
   cards={[
     {
-      to: '/guides/school-admin#academic-management',
-      title: 'Set up academic session & classes',
-      description: 'Sessions, terms, classes, subjects',
+      to: '/intro/quick-start',
+      title: 'Set up a new school',
+      description: 'Session year, classes, subjects, people',
       icon: <AcademicIcon />,
     },
     {
@@ -124,8 +123,8 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
     },
     {
       to: '/guides/school-admin#fee-management',
-      title: 'Create fees and invoices',
-      description: 'Fee heads, structures, and payments',
+      title: 'Create fees',
+      description: 'Fee types, due dates, installments and payments',
       icon: <FinanceIcon />,
     },
     {
@@ -143,6 +142,10 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
   ]}
 />
 
+## What's New
+
+See [What's New in v1.14.0](../reference/v1.14.0-end-user-changes.md).
+
 ## Need Help?
 
 - If something is not working, start with the **[Troubleshooting](/support/troubleshooting)** guide.
@@ -156,21 +159,15 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
 It supports:
 - **Student & staff records**
 - **Attendance tracking**
-- **Grading & report cards**
+- **Results & report cards**
 - **Timetables**
 - **Fee management & online payments**
 - **Messaging & announcements**
 - **Reports & insights**
 - **Online and Offline Exams**
-- **Payroll Management**
-- **Transportation Magment**
-- **School Website Management (addon)**
-
----
-
-<ComplianceBadges />
-
----
+- **Staff leave and payroll**
+- **Transportation**
+- **School website**
 
 ## Get Started Today
 

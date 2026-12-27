@@ -166,7 +166,7 @@ const sidebars = {
             'guides/super-admin-guide',
             {
               type: 'link',
-              label: '🏗️ Provisioning a New School',
+              label: '🏗️ Creating a School',
               href: '/guides/super-admin-guide#provisioning-a-new-school',
             },
             {
@@ -187,7 +187,7 @@ const sidebars = {
             'guides/accountant-guide',
             {
               type: 'link',
-              label: '💰 Fee Structure Management',
+              label: '💰 Creating Fees',
               href: '/guides/accountant-guide#fee-structure-management',
             },
             {
@@ -202,7 +202,7 @@ const sidebars = {
             },
             {
               type: 'link',
-              label: '🧾 Invoice Management',
+              label: '🧾 Fee Receipts',
               href: '/guides/accountant-guide#invoice-management',
             },
             {
@@ -218,7 +218,7 @@ const sidebars = {
             },
             {
               type: 'link',
-              label: '👥 Student Management',
+              label: '👥 Your Passengers',
               href: '/guides/driver-guide#student-management',
             },
             {
@@ -228,7 +228,7 @@ const sidebars = {
             },
             {
               type: 'link',
-              label: '📊 Trip Reports & History',
+              label: '📊 Trip History',
               href: '/guides/driver-guide#trip-reports--history',
             },
           ],
@@ -255,12 +255,14 @@ const sidebars = {
             },
             {
               type: 'link',
-              label: '🔁 How Holidays Affect Other Modules',
+              label: '🔁 How Holidays Affect Other Features',
               href: '/guides/holidays#how-holidays-interact-with-other-modules',
             },
             'guides/teacher-subject-assignment',
-            'guides/notification-settings-management',
-            'guides/push-notifications',
+            'guides/homepage-content-management',
+            'guides/ai-assistant',
+            'guides/tasks',
+            'guides/transportation',
             'guides/subscription-expiry-retention-policy',
             'guides/subscription-billing',
           ],
@@ -270,6 +272,8 @@ const sidebars = {
           label: '💰 Financial Management',
           collapsed: false,
           items: [
+            'guides/fee-relief-and-manual-payments',
+            'guides/income-and-financial-summary',
             'guides/expense-management',
             'guides/payroll',
             {
@@ -302,7 +306,7 @@ const sidebars = {
             },
             {
               type: 'link',
-              label: '🏖️ Leave Types',
+              label: '🏖️ Setting Up Leave',
               href: '/guides/staff-attendance-and-leave#setting-up-leave-types',
             },
             {
@@ -310,6 +314,7 @@ const sidebars = {
               label: '✅ Approving Leave',
               href: '/guides/staff-attendance-and-leave#approving-or-rejecting-leave',
             },
+            'guides/qr-staff-attendance',
             'guides/certificates',
             {
               type: 'link',
@@ -333,6 +338,8 @@ const sidebars = {
           label: '📚 Teaching & Learning',
           collapsed: false,
           items: [
+            'guides/timetable',
+            'guides/online-classes',
             'guides/lessons-and-topics',
             {
               type: 'link',
@@ -364,10 +371,24 @@ const sidebars = {
         },
         {
           type: 'category',
-          label: '📊 Reports & Analytics',
+          label: '✅ Student Attendance',
           collapsed: false,
           items: [
+            'guides/student-leave',
+            'guides/student-entry-exit',
             'guides/attendance-reports',
+          ],
+        },
+        {
+          type: 'category',
+          label: '📢 Communication',
+          collapsed: false,
+          items: [
+            'guides/diary-and-announcements',
+            'guides/reminders-and-whatsapp',
+            'guides/notification-settings-management',
+            'guides/push-notifications',
+            'guides/gallery-management',
           ],
         },
         {
@@ -378,11 +399,13 @@ const sidebars = {
             'guides/exams-master-index',
             'guides/online-exams',
             'guides/offline-exams',
+            'guides/result-assessment',
             'guides/continuous-assessment',
             'guides/continuous-assessment-mobile',
             'guides/continuous-assessment-quick-reference',
             'guides/online-exams-quick-reference',
             'guides/offline-exams-quick-reference',
+            'guides/online-exams-quick-reference-printable',
           ],
         },
       ],
@@ -392,10 +415,15 @@ const sidebars = {
       label: 'Reference',
       collapsed: false,
       items: [
+        'reference/v1.14.0-end-user-changes',
         'reference/roles-permissions',
         'reference/data-import-export',
         'reference/keyboard-shortcuts',
         'reference/integrations',
+        'reference/admin-quick-reference',
+        'reference/teacher-quick-reference',
+        'reference/parent-quick-reference',
+        'reference/student-quick-reference',
       ],
     },
     {
