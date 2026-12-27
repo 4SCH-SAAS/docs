@@ -70,6 +70,8 @@ Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `dob`, `s
 
 Choose the class section, exam and subject, then download the file. It already has the students and total marks. Fill in only `obtained_marks`. The last exam date must have passed.
 
+Uploaded marks are a draft. Open **Upload Exam Marks** and submit them as **Published**.
+
 ---
 
 ## Online Exam Questions

@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 - Every end-user guide was checked against the real screens of the website, the student website and the mobile apps, and rewritten in short, plain steps.
 - Teachers can enter CA marks during the term. Exam marks still open after the last exam date.
+- An exam can't be published while marks are still a draft, and marks are locked after publication.
 - The sidebar has new groups for student attendance and communication, and links to the quick reference cards.
 
 ### Removed
