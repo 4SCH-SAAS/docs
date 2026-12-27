@@ -64,7 +64,7 @@ Find your problem below. If you need more help, see [Contact & Support](./contac
 
 | Problem | What to do |
 |---|---|
-| "Exam not completed yet" | Wait until the last exam date has passed |
+| "Exam not completed yet" | Wait until the last exam date has passed. CA marks can be entered already |
 | Results can't be published | Check **Exam Grade** and **Track Exam Marks** |
 | The CA total can't be saved | It must be exactly 100% |
 | The exam key is refused | Check the key, the exam and the start time |
