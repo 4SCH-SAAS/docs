@@ -6,7 +6,7 @@
 | **For** | Teachers |
 | **Length** | About 2:20 (minutes:seconds) |
 | **Goal** | Do your daily work in 4SCH: attendance, lessons, homework, marks and messages |
-| **Guides** | [Teacher Guide](https://docs.4sch.com/guides/teachers/) |
+| **Guides** | [Teacher Guide](https://docs.4sch.com/guides/teacher-guide/) |
 
 ## Before Recording
 

@@ -6,7 +6,7 @@
 | **For** | School Admins and accountants |
 | **Length** | About 1:15 (minutes:seconds) |
 | **Goal** | Create a term fee with installments and optional fees |
-| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant/) |
+| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant-guide/) |
 
 ## Before Recording
 

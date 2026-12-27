@@ -6,7 +6,7 @@
 | **For** | Secretaries, admission officers, librarians and other staff |
 | **Length** | About 1:55 (minutes:seconds) |
 | **Goal** | Use the menus of your role, and find your own leave, payslips and tasks |
-| **Guides** | [Non-Teaching Staff Guide](https://docs.4sch.com/guides/non-teaching-staff/) |
+| **Guides** | [Non-Teaching Staff Guide](https://docs.4sch.com/guides/non-teaching-staff-guide/) |
 
 ## Before Recording
 

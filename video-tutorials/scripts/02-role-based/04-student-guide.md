@@ -6,7 +6,7 @@
 | **For** | Students |
 | **Length** | About 2:05 (minutes:seconds) |
 | **Goal** | Find lessons, homework, exams and results in 4SCH |
-| **Guides** | [Student Guide](https://docs.4sch.com/guides/students/) |
+| **Guides** | [Student Guide](https://docs.4sch.com/guides/student-guide/) |
 
 ## Before Recording
 

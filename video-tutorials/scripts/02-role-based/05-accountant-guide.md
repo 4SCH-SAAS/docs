@@ -6,7 +6,7 @@
 | **For** | Accountants and bursars |
 | **Length** | About 2:30 (minutes:seconds) |
 | **Goal** | Create fees, collect and check payments, and follow the school's money |
-| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant/), [Fee Relief, Manual Payments & Cheques](https://docs.4sch.com/guides/fee-relief-and-manual-payments/), [Income & Financial Summary](https://docs.4sch.com/guides/income-and-financial-summary/) |
+| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant-guide/), [Fee Relief, Manual Payments & Cheques](https://docs.4sch.com/guides/fee-relief-and-manual-payments/), [Income & Financial Summary](https://docs.4sch.com/guides/income-and-financial-summary/) |
 
 ## Before Recording
 

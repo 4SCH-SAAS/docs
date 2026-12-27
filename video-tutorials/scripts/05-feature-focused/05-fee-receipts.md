@@ -6,7 +6,7 @@
 | **For** | Accountants and parents |
 | **Length** | About 0:55 (minutes:seconds) |
 | **Goal** | Find and download the receipt of a payment |
-| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant/), [Parent Guide](https://docs.4sch.com/guides/parents/) |
+| **Guides** | [Accountant Guide](https://docs.4sch.com/guides/accountant-guide/), [Parent Guide](https://docs.4sch.com/guides/parent-guide/) |
 
 ## Before Recording
 
