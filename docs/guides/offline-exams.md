@@ -49,7 +49,11 @@ Students and parents see the timetable in the app.
 
 ### Publishing
 
-Choose **Publish** in the exam's action menu when all marks are in. Students and parents get a notification. Choose **Unpublish** if you must correct something, and publish again afterwards.
+Choose **Publish** in the exam's action menu when all marks are in. Students and parents get a notification.
+
+An exam can't be published while some marks are still a draft. The message names the subject, the class section and the assessment type. Ask the teacher to submit those marks as **Published**.
+
+Teachers can't change marks of a published exam. Choose **Unpublish** if something must be corrected, and publish again afterwards.
 
 **Clone** makes a copy of an exam that you can change for another use.
 
@@ -72,6 +76,7 @@ A draft is only for you. Marks count only when they are published, and students 
 2. Choose the class section, exam and subject
 3. Click **Download Dummy File**. It already has your students in it
 4. Fill in the marks, save the file as CSV and upload it
+5. Uploaded marks are a **draft**. Open **Upload Exam Marks**, check them and submit them as **Published**
 
 ---
 
@@ -95,6 +100,14 @@ A draft is only for you. Marks count only when they are published, and students 
 ### "Exam Not Completed Yet"
 
 The last date in the exam timetable has not passed. If a date is wrong, correct the timetable. To enter CA marks before the exam, choose CA1 or another CA as the **Assessment Type**.
+
+### "Some Marks Are Still a Draft"
+
+The message lists the subjects. Their teachers must open the marks and submit them as **Published**. Marks from a bulk upload are also a draft at first.
+
+### "The Results of This Exam Are Published"
+
+Marks are locked after publication. The School Admin must unpublish the exam first.
 
 ### A Subject Can't Be Removed From the Timetable
 
