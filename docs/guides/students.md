@@ -66,6 +66,10 @@ Open **Online Live Classes**. The **Join Class** button works from 30 minutes be
 3. Add your files or a link
 4. Submit before the due date
 
+Each assignment shows its subject, points and due date. Work you have sent is under **Submitted**.
+
+![The Assignments page with the Assigned and Submitted tabs, and the subject, points and due date of each assignment](/img/guides/student-assignments.webp)
+
 You can undo a submission while your teacher has not reviewed it. After the review, you see your points and feedback. If the work was rejected and you may send it again, tap **Resubmit**.
 
 ---
