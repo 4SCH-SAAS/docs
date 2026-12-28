@@ -45,7 +45,7 @@
 
 **Time:** 0:50 to 1:00
 
-**Visual:** Status **Draft** and **Published**
+**Visual:** Buttons **Save as Draft** and **Save & Publish**
 
 **Voice:** Marks are first a draft, or published by the teacher. An exam can be published only when no draft is left.
 

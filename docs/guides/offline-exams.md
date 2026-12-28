@@ -51,7 +51,7 @@ Students and parents see the timetable in the app.
 
 Choose **Publish** in the exam's action menu when all marks are in. Students and parents get a notification.
 
-An exam can't be published while some marks are still a draft. The message names the subject, the class section and the assessment type. Ask the teacher to submit those marks as **Published**.
+An exam can't be published while some marks are still a draft. The message names the subject, the class section and the assessment type. Ask the teacher to open those marks and click **Save & Publish**.
 
 Teachers can't change marks of a published exam. Choose **Unpublish** if something must be corrected, and publish again afterwards.
 
@@ -66,7 +66,22 @@ You can enter exam marks **after the last exam date** in the timetable. Marks fo
 1. Go to **Upload Exam Marks**, or **Offline Exam → Exam Result** in the staff app
 2. Choose the class section, exam and subject, and the **Assessment Type** if there is one
 3. Enter the obtained marks for each student
-4. Choose **Draft** or **Published** as the status and submit. In the app, tap **Save as Draft** or **Submit & Publish**
+4. Click **Save as Draft** or **Save & Publish**. In the app, tap **Save as Draft** or **Submit & Publish**
+
+![Upload Exam Marks: three marks typed, one of them too high and shown in red, with Save as Draft and Save & Publish at the bottom](/img/guides/marks.webp)
+
+On the website:
+
+- The students appear as soon as everything is chosen
+- **Enter** and the arrow keys go to the next student
+- A mark that is higher than allowed turns red and can't be saved
+- A draft may have gaps. To publish, every student needs a mark
+- You can change a saved mark, but not empty it. Type 0 if the student got nothing
+- The bar at the bottom shows how many students have a mark, and **Not saved yet** until you save
+
+On a phone, the marks and the two buttons fit the screen:
+
+<img src={require('@site/static/img/guides/marks-phone.webp').default} alt="Entering marks on a phone" width="300" />
 
 A draft is only for you. Marks count only when they are published, and students see them only when the School Admin publishes the exam.
 
@@ -76,7 +91,7 @@ A draft is only for you. Marks count only when they are published, and students 
 2. Choose the class section, exam and subject
 3. Click **Download Dummy File**. It already has your students in it
 4. Fill in the marks, save the file as CSV and upload it
-5. Uploaded marks are a **draft**. Open **Upload Exam Marks**, check them and submit them as **Published**
+5. Uploaded marks are a **draft**. Open **Upload Exam Marks**, check them and click **Save & Publish**
 
 ---
 
@@ -103,7 +118,11 @@ The last date in the exam timetable has not passed. If a date is wrong, correct 
 
 ### "Some Marks Are Still a Draft"
 
-The message lists the subjects. Their teachers must open the marks and submit them as **Published**. Marks from a bulk upload are also a draft at first.
+The message lists the subjects. Their teachers must open the marks and click **Save & Publish**, or **Submit & Publish** in the app. Marks from a bulk upload are also a draft at first.
+
+### Some Students Have No Mark Yet
+
+You can save a draft with gaps, but you can't publish it. Fill in the missing marks, or type 0.
 
 ### "The Results of This Exam Are Published"
 

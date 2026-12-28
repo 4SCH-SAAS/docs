@@ -21,9 +21,9 @@
 
 **Time:** 0:05 to 0:30
 
-**Visual:** **ng.4sch.com**, button **Demo School**, then the website of 4SCH Demo College
+**Visual:** **4sch.com**, button **Visit the demo school**, then the website of 4SCH Demo College
 
-**Voice:** Are you thinking about 4SCH for your school? Start with the demo school. Click Demo School on our home page. 4SCH Demo College is an invented Nigerian school with example data, so you can see how a school looks in 4SCH. To see the admin panel or the apps, ask us for a demo sign-in.
+**Voice:** Are you thinking about 4SCH for your school? Start with the demo school. Go to 4sch dot com and click Visit the demo school. 4SCH Demo College is an invented Nigerian school with example data, so you can see how a school looks in 4SCH. To see the admin panel or the apps, ask us for a demo sign-in.
 
 ### Scene 2: A Word About the Demo
 
@@ -39,7 +39,7 @@
 
 **Visual:** Button **Register your school**, form filled with example details
 
-**Voice:** When you are ready, click Register your school. Enter the school's name, email, phone number, address, country and tagline, and submit. If a free trial is offered, you can choose Start trial instead.
+**Voice:** When you are ready, click Register your school. Enter the school's name, email, phone number, address, country and tagline, and submit.
 
 ### Scene 4: What Happens Next
 
@@ -53,9 +53,9 @@
 
 **Time:** 1:15 to 1:35
 
-**Visual:** Email link, then **Login** with email, password and School Code, then **Change Password**
+**Visual:** Email link, then **Sign in** with email, password and School Code, then **Change Password**
 
-**Voice:** Open the link in the email to verify your address. Then go to ng dot 4sch dot com, click Login, and enter your email, password and School Code. Click your name at the top and change the first password straight away.
+**Voice:** Open the link in the email to verify your address. Then click Sign in on 4sch dot com, choose staff or teacher, and enter your email, password and School Code. Click your name at the top and change the first password straight away.
 
 ### Scene 6: Next Step
 

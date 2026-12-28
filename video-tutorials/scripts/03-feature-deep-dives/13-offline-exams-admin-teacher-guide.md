@@ -46,9 +46,9 @@
 
 **Time:** 0:45 to 1:00
 
-**Visual:** **Upload Exam Marks**: class section, exam, subject, **Assessment Type**
+**Visual:** **Upload Exam Marks**: class section, exam, subject, **Assessment Type**, then **Save as Draft** and **Save & Publish**
 
-**Voice:** Now the teacher. Open Upload Exam Marks and choose the class section, exam and subject. Enter the marks. Use Draft while you are working, and Published when you are finished.
+**Voice:** Now the teacher. Open Upload Exam Marks and choose the class section, exam and subject. The students appear by themselves. Type the marks and press Enter for the next student. Save as Draft while you are working, and Save and Publish when you are finished.
 
 ### Scene 5: Teacher: Use a File
 
@@ -56,7 +56,7 @@
 
 **Visual:** **Bulk Upload Exam Marks → Download Dummy File**
 
-**Voice:** For a big class, download the dummy file. It already has your students in it. Fill in the marks and upload it. These marks are a draft, so open them once more and submit them as Published.
+**Voice:** For a big class, download the dummy file. It already has your students in it. Fill in the marks and upload it. These marks are a draft, so open them once more and click Save and Publish.
 
 ### Scene 6: Admin: Check
 

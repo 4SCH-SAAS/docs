@@ -12,11 +12,17 @@ This page is for a school that is new to 4SCH. If your school already uses 4SCH,
 
 ---
 
+Everything starts at [4sch.com](https://4sch.com). There you can visit the demo school, see the prices, register and sign in.
+
+![The 4sch.com home page with Sign in, Register your school and Visit the demo school](/img/guides/home.webp)
+
+---
+
 ## Try It First
 
 4SCH has a demo school with example data: **4SCH Demo College**, a Nigerian school from Nursery to SS 3 with three terms, fees in naira and WAEC grades.
 
-1. Go to [ng.4sch.com](https://ng.4sch.com) and click **Demo School**, or open [demo.ng.4sch.com](https://demo.ng.4sch.com)
+1. Go to [4sch.com](https://4sch.com) and click **Visit the demo school**, or open [demo.ng.4sch.com](https://demo.ng.4sch.com)
 2. Look around the school's public website
 3. To see the admin panel or the apps, [ask us](../support/contact-support.md) for a demo sign-in
 
@@ -26,9 +32,13 @@ Other visitors can see what you enter. Never enter the details of real students,
 
 ## Register Your School
 
-1. Go to [ng.4sch.com](https://ng.4sch.com) and choose **Register your school**. If a free trial is offered, choose **Start trial**
+1. Go to [4sch.com](https://4sch.com) and click **Register your school**
 2. Enter your school's name, email, phone number, address, country and tagline
-3. Submit the form
+3. Tick **I'm not a robot** and click **Submit**
+
+![The registration form with name, email, mobile, address, country and tagline](/img/guides/register.webp)
+
+To compare what each plan includes, open [ng.4sch.com/plans](https://ng.4sch.com/plans).
 
 Our team checks the request and contacts you. When your school is ready, you get an email. If you don't see the form, write to us:
 
@@ -42,9 +52,13 @@ Our team checks the request and contacts you. When your school is ready, you get
 The welcome email contains your **School Code**, your email address and a first password.
 
 1. Open the link in the email to verify your email address
-2. Go to [ng.4sch.com](https://ng.4sch.com) and click **Login**
-3. Enter your email address, password and School Code
+2. Open [ng.4sch.com/login](https://ng.4sch.com/login), or click **Sign in** on [4sch.com](https://4sch.com) and choose **as staff or teacher**
+3. Enter your email address, password and School Code, and click **Sign in**
 4. Click your name at the top and choose **Change Password**
+
+![The sign-in page with email address, password and School Code](/img/guides/sign-in.webp)
+
+Students have their own website: [ngs.4sch.com](https://ngs.4sch.com).
 
 Can't find the email? Look in your spam folder, then [contact us](../support/contact-support.md).
 

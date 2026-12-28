@@ -46,9 +46,9 @@
 
 **Time:** 0:45 to 1:05
 
-**Visual:** **Attendance → Add Attendance**, mark two students absent, tick the option to notify guardians, submit
+**Visual:** **Attendance → Add Attendance**, **Mark all present**, then two students absent, tick the option to notify guardians, submit
 
-**Voice:** If you are a class teacher, you take the attendance. Choose the class section and the date, mark who is absent, and submit. Tick the option to notify the guardian, and the parents of absent students are told. Made a mistake? Open the same date and submit again.
+**Voice:** If you are a class teacher, you take the attendance. Choose the class section and the date, click Mark all present, change who is absent, and submit. Tick the option to notify the guardian, and the parents of absent students are told. Made a mistake? Open the same date and submit again.
 
 ### Scene 5: Lessons and Homework
 
@@ -62,9 +62,9 @@
 
 **Time:** 1:20 to 1:45
 
-**Visual:** **Offline Exam → Upload Exam Marks**, choose **Assessment Type** CA1, status **Draft**, then **Published**
+**Visual:** **Offline Exam → Upload Exam Marks**, choose **Assessment Type** CA1, type marks, **Save as Draft**, then **Save & Publish**
 
-**Voice:** Marks for CA1, CA2 and other continuous assessments can be entered at any time during the term. The exam mark opens after the last exam date. Save a draft while you are working. When you are finished, choose Published. An exam can't go out while your marks are still a draft.
+**Voice:** Marks for CA1, CA2 and other continuous assessments can be entered at any time during the term. The exam mark opens after the last exam date. Save as Draft while you are working. When every student has a mark, click Save and Publish. An exam can't go out while your marks are still a draft.
 
 ### Scene 7: After Publication
 

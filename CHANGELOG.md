@@ -16,6 +16,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
+- New steps and the first real pictures for attendance, marks entry, collecting fees, registering a school and signing in. The pictures show the invented demo school.
+- Registration, prices and the demo school now start at 4sch.com.
 - Every end-user guide was checked against the real screens of the website, the student website and the mobile apps, and rewritten in short, plain steps.
 - Teachers can enter CA marks during the term. Exam marks still open after the last exam date.
 - An exam can't be published while marks are still a draft, and marks are locked after publication.

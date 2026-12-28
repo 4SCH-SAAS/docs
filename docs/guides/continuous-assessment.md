@@ -89,9 +89,9 @@ Before teachers start, the School Admin must have:
 
 1. Go to **Offline Exam → Upload Exam Marks**
 2. Choose the class section, exam and subject
-3. Choose the **Assessment Type**, for example CA1
-4. Choose **Draft** or **Published** and click **Search**
-5. Enter the marks and submit
+3. Choose the **Assessment Type**, for example CA1. The students appear by themselves
+4. Type the marks
+5. Click **Save as Draft** or **Save & Publish**
 6. Do the same for CA2 when you have those marks, and for **Exam** after the exam
 
 The highest mark for each part follows its weightage. If CA1 counts 20%, it has 20 marks.
@@ -99,6 +99,8 @@ The highest mark for each part follows its weightage. If CA1 counts 20%, it has 
 :::note CA marks alone are not a result
 Students and parents see nothing until the exam is published. The exam can be published only when the **Exam** marks are in. Until then, **Track Exam Marks** shows the subject as pending.
 :::
+
+![Upload Exam Marks: three marks typed, one of them too high and shown in red, with Save as Draft and Save & Publish at the bottom](/img/guides/marks.webp)
 
 In the staff app, see [CA on Mobile Apps](./continuous-assessment-mobile.md).
 

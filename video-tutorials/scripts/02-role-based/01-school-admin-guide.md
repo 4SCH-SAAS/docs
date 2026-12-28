@@ -21,7 +21,7 @@
 
 **Time:** 0:05 to 0:20
 
-**Visual:** Sign-in at **ng.4sch.com**, then the dashboard
+**Visual:** Sign-in at **ng.4sch.com/login**, then the dashboard
 
 **Voice:** As School Admin, you set up the school in 4SCH and keep it running. This video follows the menu from top to bottom, so that you know where everything is.
 

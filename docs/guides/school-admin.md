@@ -18,7 +18,7 @@ Some menu items appear only if your plan includes them, or if your role has perm
 
 ## Signing In
 
-1. Go to [ng.4sch.com](https://ng.4sch.com) and click **Login**
+1. Open [ng.4sch.com/login](https://ng.4sch.com/login), or click **Sign in** on [4sch.com](https://4sch.com) and choose **as staff or teacher**
 2. Enter your email address, your password and your **School Code**
 3. Click **Sign in**
 

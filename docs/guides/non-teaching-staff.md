@@ -22,7 +22,7 @@ Your School Admin creates roles under **Role & Permission** and gives you one. Y
 
 You need your **email address**, your **password** and the **School Code**.
 
-- **Website**: [ng.4sch.com](https://ng.4sch.com), then **Login**
+- **Website**: [ng.4sch.com/login](https://ng.4sch.com/login)
 - **Phone**: the 4SCH staff app
 
 If you forget your password, use **Forgot password** and check your email.

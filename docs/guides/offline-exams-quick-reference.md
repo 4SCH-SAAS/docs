@@ -35,7 +35,7 @@ The full guide is [Offline Exams](./offline-exams.md).
 
 - You can enter CA marks during the term, and exam marks after the last exam date has passed
 - Obtained marks can't be higher than total marks
-- **Draft** is only for you. **Published** counts for the result
+- A **draft** is only for you. On the website it may have gaps. **Published** marks count for the result, and every student needs one
 
 ---
 

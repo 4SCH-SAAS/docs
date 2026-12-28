@@ -32,7 +32,7 @@ The full guides are [Continuous Assessment](./continuous-assessment.md) and [CA 
 - A part with a weightage of 20% has 20 marks
 - CA marks can be entered at any time during the term
 - Exam marks can be entered after the last exam date has passed
-- **Draft** can be changed and does not count yet. **Published** counts
+- **Save as Draft**: the marks can be changed and don't count yet. **Save & Publish**: the marks count
 
 ---
 
@@ -50,5 +50,5 @@ The full guides are [Continuous Assessment](./continuous-assessment.md) and [CA 
 ## Correcting Published Marks
 
 1. The School Admin chooses **Unpublish** for the exam
-2. The teacher corrects the marks and submits them
+2. The teacher corrects the marks and clicks **Save & Publish**
 3. The School Admin publishes the exam again
