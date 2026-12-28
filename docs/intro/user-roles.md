@@ -31,7 +31,7 @@ Your role decides what you see in 4SCH.
 
 | Who | Website | App |
 |---|---|---|
-| Admin, teachers and staff | [ng.4sch.com](https://ng.4sch.com) | 4SCH staff app |
+| Admin, teachers and staff | [ng.4sch.com/login](https://ng.4sch.com/login) | 4SCH staff app |
 | Students | [ngs.4sch.com](https://ngs.4sch.com) | 4SCH student and parent app |
 | Parents | None | 4SCH student and parent app |
 

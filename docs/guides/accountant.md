@@ -14,7 +14,7 @@ This guide is for the person who sets up fees, collects payments and follows the
 **Accountant** is a role your School Admin creates under **Role & Permission**. What you see depends on the permissions in that role. If a page described here is missing, ask your School Admin.
 :::
 
-Sign in at [ng.4sch.com](https://ng.4sch.com) with your email, password and **School Code**. The menus for this guide are under **Institutional finance**.
+Sign in at [ng.4sch.com/login](https://ng.4sch.com/login) with your email, password and **School Code**. The menus for this guide are under **Institutional finance**.
 
 ---
 
@@ -59,10 +59,18 @@ Once someone has paid, changing a fee is difficult. Check the amounts and dates 
 ### Collecting Cash or a Cheque
 
 1. Go to **Fees → Student Fees**
-2. Choose the fee and class section, and find the student
-3. Open the student's compulsory or optional fees
-4. Choose **Cash** or **Cheque**. For a cheque, enter the number
-5. Enter the amount and date, and submit
+2. Choose the fee at the top and find the student. The three boxes show the total, collected and pending fees
+3. Click the action button at the end of the student's row and choose **Compulsory Fees** or **Optional Fees**
+
+![Student Fees: totals, filters and the action menu with Compulsory Fees, Optional Fees and Receipt](/img/guides/student-fees.webp)
+
+For **compulsory fees**, the payment box is next to the student's details, or below them on a phone:
+
+1. Choose **Cash** or **Cheque**. For a cheque, enter the number
+2. Check the **Collection Date** and the **Amount to Collect**. If the fee has installments, the next one is filled in for you
+3. Click **Collect fees**
+
+![The payment page: what is paid and pending, and the Process Payment box](/img/guides/collect-payment.webp)
 
 If the parent pays an installment and gives more than its amount, the extra is recorded as an **advance** towards the next installments.
 

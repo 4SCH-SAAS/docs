@@ -22,7 +22,7 @@
 
 **Time:** 0:05 to 0:20
 
-**Visual:** Teacher's status **Published** next to the admin's action **Publish**
+**Visual:** Teacher's button **Save & Publish** next to the admin's action **Publish**
 
 **Voice:** The word published is used twice. A teacher publishes marks, which means they are finished. The School Admin publishes the exam, and only then families see it.
 
@@ -46,9 +46,9 @@
 
 **Time:** 0:45 to 0:55
 
-**Visual:** **Upload Exam Marks**, status **Published**
+**Visual:** **Upload Exam Marks**, button **Save & Publish**
 
-**Voice:** The teacher opens these marks, checks them and submits them as Published.
+**Voice:** The teacher opens these marks, checks them and clicks Save and Publish.
 
 ### Scene 5: Publish Again
 

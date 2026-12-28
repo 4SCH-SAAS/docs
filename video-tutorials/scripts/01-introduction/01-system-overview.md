@@ -21,7 +21,7 @@
 
 **Time:** 0:05 to 0:20
 
-**Visual:** 4SCH logo, then the home page of **ng.4sch.com**
+**Visual:** 4SCH logo, then the home page of **4sch.com**
 
 **Voice:** Welcome to 4SCH, a school management system for the website and the phone. In the next few minutes you will see what it does for a school, and which part of it is for you.
 

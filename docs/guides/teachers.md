@@ -16,7 +16,7 @@ Teachers can use 4SCH on the website and in the staff app. Use what suits you: t
 
 You need your **email address**, your **password** and the **School Code**. Your school gives them to you.
 
-- **Website**: [ng.4sch.com](https://ng.4sch.com), then **Login**
+- **Website**: [ng.4sch.com/login](https://ng.4sch.com/login)
 - **Phone**: open the 4SCH staff app
 
 Change your first password as soon as you can. On the website, click your name and choose **Change Password**. In the app, go to **Profile → Change Password**. If you forget it, use **Forgot password** and check your email.
@@ -51,15 +51,24 @@ Only the **Class Teacher** takes attendance for a section.
 
 1. Open **Attendance → Add Attendance**
 2. Choose the class section and date
-3. Set each student to present or absent
+3. Click **Mark all present**, then change only the students who are **Absent** or on **Leave**
 4. Tick the option to notify the guardian if a student is absent
-5. Submit
+5. Check the totals at the bottom and click **Submit**
+
+![Add Attendance: each student has Present, Absent and Leave, with the totals and Submit at the bottom](/img/guides/attendance.webp)
 
 If the section has a day off, tick **Holiday** instead.
 
+- **Find a student** searches the list. What you already chose stays
+- **Not saved yet** means that you still have to submit. 4SCH warns you before unsaved changes are lost
+- **Mark all present** does not change students on leave. If you choose **Leave** yourself, 4SCH also records an approved leave for that day
 - To correct a day, open the same date, change it and submit again
 - If your school scans ID cards at the gate, the list is filled in for you. Check it before you submit
-- Students with approved leave are shown as **Leave**. If a student with one day of leave comes to school anyway, mark them present and the leave is removed. For a leave of several days, ask the school to change the leave first
+- Students with approved leave are already shown as **Leave**. If a student with one day of leave comes to school anyway, mark them present and the leave is removed. For a leave of several days, ask the school to change the leave first
+
+The website also works on your phone. The totals and **Submit** stay at the bottom while you scroll:
+
+<img src={require('@site/static/img/guides/attendance-phone.webp').default} alt="Attendance on a phone, with three large buttons for each student" width="300" />
 
 ---
 
@@ -83,9 +92,11 @@ You can enter CA marks, such as CA1, at any time during the term. Exam marks ope
 
 1. On the website, open **Offline Exam → Upload Exam Marks**. In the app, open **Offline Exam → Exam Result**
 2. Choose the class section, exam and subject
-3. Choose the **Assessment Type** if the exam has continuous assessment, for example CA1
-4. Enter the marks. They can't be higher than the total
-5. Save as **Draft** if you are not finished, or choose **Published** or **Submit & Publish**
+3. Choose the **Assessment Type** if the exam has continuous assessment, for example CA1. On the website, the students then appear by themselves
+4. Type the marks. On the website, **Enter** goes to the next student. A mark that is higher than allowed turns red
+5. Click **Save as Draft** if you are not finished, or **Save & Publish** when every student has a mark. In the app, the second button is **Submit & Publish**
+
+![Upload Exam Marks: three marks typed, one of them too high and shown in red, with Save as Draft and Save & Publish at the bottom](/img/guides/marks.webp)
 
 To upload marks from a file, use **Bulk Upload Exam Marks** on the website.
 

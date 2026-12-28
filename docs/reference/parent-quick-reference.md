@@ -19,7 +19,7 @@ Open the 4SCH app, choose **Parent**, and enter the **School Code**, your **emai
 
 ## Where Is It
 
-Choose your child on the home screen first.
+Choose your child on the home screen, then tap the **three dots** to open the **Menu**.
 
 | I want to | Tap |
 |---|---|
@@ -30,9 +30,9 @@ Choose your child on the home screen first.
 | See marks | **Exam Results** |
 | Get the report card | **Consolidated Result → Download Report Card** |
 | Pay fees | **Fees → Pay Now** |
-| Get a receipt | **Fees → Transaction History → Download Receipt** |
+| Get a receipt | **Fees**, open the fee, **three dots → Transaction History → Download Receipt** |
 | Read notes from teachers | **Student Diary** |
-| Write to a teacher | Chat |
+| Write to a teacher | The chat button on the home screen |
 | Follow the bus | **Transportation → Live Tracking** |
 
 ---

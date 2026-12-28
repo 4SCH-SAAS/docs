@@ -508,8 +508,8 @@ const config = {
           type: 'docsVersionDropdown',
           position: 'right',
         },
-        {href: 'https://www.4sch.com/?openRegister=true', label: 'Register School', position: 'right'},
-        {href: 'https://ng.4sch.com', label: '4SCH Home', position: 'right'},
+        {href: 'https://ng.4sch.com/?openRegister=true', label: 'Register School', position: 'right'},
+        {href: 'https://4sch.com', label: '4SCH Home', position: 'right'},
       ],
     },
     footer: {
@@ -535,8 +535,8 @@ const config = {
         {
           title: 'Connect',
           items: [
-            {label: 'Register Your School', href: 'https://www.4sch.com'},
-            {label: '4SCH Home', href: 'https://ng.4sch.com'},
+            {label: 'Register Your School', href: 'https://ng.4sch.com/?openRegister=true'},
+            {label: '4SCH Home', href: 'https://4sch.com'},
             {label: 'WhatsApp: +234 704 151 8843', href: 'https://wa.me/2347041518843'},
           ],
         },

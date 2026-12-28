@@ -32,8 +32,9 @@ Print this page or save it on your phone. The full guide is the [Teacher Guide](
 ## Remember
 
 - Only class teachers take attendance
+- On the website, click **Mark all present** first, then change only the students who are absent
 - CA marks can be entered during the term, exam marks after the last exam date
-- **Draft** marks don't count until you publish them
+- **Draft** marks don't count until you click **Save & Publish**, or **Submit & Publish** in the app
 - Obtained marks can't be higher than total marks
 - Check the gate list before you submit attendance
 

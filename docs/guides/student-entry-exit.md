@@ -61,7 +61,7 @@ If a student forgot the card, use **Mark entry** to record them by hand. Teacher
 
 ## Taking Attendance After the Scans
 
-When the class teacher opens attendance, the list is **pre-filled from the gate scans** of that date. The teacher checks the list, changes anyone if needed and submits. The app asks for confirmation when students would be marked absent because they have no gate entry.
+When the class teacher opens attendance, the list is **pre-filled from the gate scans** of that date. The teacher checks the list, changes anyone if needed and submits. 4SCH asks for confirmation when students would be marked absent because they have no gate entry.
 
 ---
 

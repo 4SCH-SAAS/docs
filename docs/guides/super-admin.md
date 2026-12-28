@@ -14,7 +14,7 @@ The **Super Admin** runs the 4SCH platform for all schools. If you work in one s
 
 ## Signing In
 
-Sign in at [ng.4sch.com](https://ng.4sch.com) with your email address and password, and leave the School Code empty.
+Sign in at [ng.4sch.com/login](https://ng.4sch.com/login) with your email address and password, and leave the School Code empty.
 
 The dashboard shows the number of schools, active and inactive schools, packages, recent transactions and the state of the server. If **View setup** is shown under the server part, open it. Something there needs attention.
 
