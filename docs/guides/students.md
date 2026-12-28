@@ -25,6 +25,8 @@ You need three things from your school:
 | **Website** | Go to [ngs.4sch.com](https://ngs.4sch.com) |
 | **App** | Open the 4SCH student and parent app and choose **Student** |
 
+![The student website sign-in page with School Code, GR Number and Password](/img/guides/student-sign-in.webp)
+
 Change your first password under **Change Password** and don't share it.
 
 ### Forgot Your Password
@@ -35,7 +37,11 @@ Click **Reset Password?** and enter your School Code, GR number and date of birt
 
 ## Your Dashboard
 
-The first page shows your subjects, today's lessons, assignments, exams and the latest notices. On your first visit you may be asked to **choose your elective subjects**. Choose carefully and ask your teacher if you are not sure.
+**Home** on the website shows your attendance for the month, your online classes and the latest notices. Everything else is in the menu on the left. The home screen of the app shows your subjects and the latest notices too.
+
+![The student home page with the menu, the attendance calendar and online live classes](/img/guides/student-home.webp)
+
+On your first visit you may be asked to **choose your elective subjects**. Choose carefully and ask your teacher if you are not sure.
 
 ---
 
@@ -68,17 +74,21 @@ You can undo a submission while your teacher has not reviewed it. After the revi
 
 Open **Timetable** to see your lessons for each day, with the times and teachers.
 
+![The Timetable page with the lessons, times and teachers of each day](/img/guides/student-timetable.webp)
+
 ---
 
 ## Exams
 
 ### Offline Exams
 
-These are written exams at school. Open **Exams** to see the dates, times and total marks.
+These are written exams at school. Open **Exams**, then **Offline Exam**, to see the exams and their dates. Click **View Timetable** for the day and time of each paper.
+
+![The Exams page with one upcoming and one completed exam](/img/guides/student-exams.webp)
 
 ### Online Exams
 
-1. Open **Exams**, then **Online**
+1. Open **Exams**, then **Online Exam**
 2. Choose the exam when it is **Ongoing**
 3. Enter the **exam key** from your teacher
 4. Read and accept the rules
@@ -99,13 +109,15 @@ More help is in the [Online Exams Guide](./online-exams.md#for-students).
 - **Consolidated Result**: your final result from exams and other work, if your school uses it, with **Download Report Card**
 - **Report**: how you are doing in assignments, exams and behaviour
 
+![An offline result with the CA breakdown of one subject open](/img/guides/student-result.webp)
+
 You see results after your school publishes them.
 
 ---
 
 ## Your Attendance {#attendance}
 
-Open **Attendance** in the app to see the days you were present, absent or on leave. If a day is wrong, tell your class teacher. Your parent asks for leave, not you.
+On the website, your attendance calendar is on the **Home** page. In the app, open **Attendance**. Green days are present and red days are absent. If a day is wrong, tell your class teacher. Your parent asks for leave, not you.
 
 ---
 

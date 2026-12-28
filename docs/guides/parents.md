@@ -17,17 +17,25 @@ As a parent or guardian, you use the **4SCH app for students and parents** on yo
 1. Install the 4SCH student and parent app
 2. Choose to sign in as **Parent**
 3. Enter the **School Code**, your **email address** and your **password**. The school sends them to you
-4. Accept the terms and sign in
+4. Tap **Sign in**
+
+<img src={require('@site/static/img/guides/parent-sign-in.webp').default} alt="The parent sign-in screen with School Code, Email and Password" width="300" />
 
 If you forget your password, tap **Forgot password** and follow the link in the email. Change your first password under **Settings → Change password**.
 
 ### More Than One Child
 
-All your children in the same school are in one account. Choose a child on the home screen. If a child is missing, ask the school to connect them to your email address.
+All your children in the same school are in one account. Tap a child on the home screen to open their page. If a child is missing, ask the school to connect them to your email address.
+
+<img src={require('@site/static/img/guides/parent-home.webp').default} alt="The home screen of the parent app with the My Children list" width="300" />
 
 ---
 
 ## What You Find on Your Child's Page
+
+Your child's page shows the subjects, the latest notices and pictures from school. Tap the **three dots** in the top corner to open the **Menu**. Everything in this table is there.
+
+<img src={require('@site/static/img/guides/parent-menu.webp').default} alt="The menu with Assignments, Teachers, Attendance, Gate History, Transportation, Timetable and Holidays" width="300" />
 
 | Menu | What you see |
 |---|---|
@@ -51,7 +59,9 @@ Some items appear only if your school uses them.
 
 ## Checking Attendance {#checking-attendance}
 
-Open your child's page and tap **Attendance**. Change the month to look back. Attendance is taken by the class teacher. If something is wrong, contact the teacher.
+Open your child's **Menu** and tap **Attendance**. Green days are present and red days are absent. The totals for the month are below. Use the arrows to change the month. Attendance is taken by the class teacher. If something is wrong, contact the teacher.
+
+<img src={require('@site/static/img/guides/parent-attendance.webp').default} alt="The attendance calendar with green and red days and the totals" width="300" />
 
 ### Asking for Leave
 
@@ -66,8 +76,10 @@ You can cancel a request while it is pending. You can't ask for days in the past
 
 ## Results {#viewing-grades}
 
-- **Exam Results** shows the marks of each exam after the school publishes them. Tap **View CA Breakdown** for the parts, such as CA1 and CA2
+- **Exam Results** shows each exam after the school publishes it. Tap an exam to see the marks and grade of every subject. Tap **View CA Breakdown** for the parts, such as CA1 and CA2
 - **Consolidated Result** combines exams and other work into one result. When it is ready, tap **Download Report Card**
+
+<img src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result with the CA breakdown of one subject open" width="300" />
 
 If you have questions about a mark, write to the subject teacher.
 
@@ -75,10 +87,14 @@ If you have questions about a mark, write to the subject teacher.
 
 ## Paying School Fees {#paying-school-fees}
 
-1. Open your child's page and tap **Fees**
+1. Open your child's **Menu** and tap **Fees**
 2. Choose the fee
 3. For compulsory fees, pay the full amount or an installment. For optional fees, tick the ones you want
 4. Tap **Pay Now** and choose the payment method
+
+<img src={require('@site/static/img/guides/parent-fees.webp').default} alt="The fee details with three installments, the total paid and the remaining amount" width="300" />
+
+You see **Pay Now** only if your school has set up a payment method. If it is missing, pay at the school.
 
 ### Online Payment
 
@@ -98,7 +114,7 @@ The payment is **Under Review** until the school approves it. If it is rejected,
 - A late charge can be added after the due date
 - If the school gave you a relief, you see it with the reduced amount
 - If you pay more than an installment, the extra counts towards the next one
-- Find all payments under **Transaction History** and tap **Download Receipt** for a receipt
+- To see your payments, open the fee, tap the **three dots** in the top corner and choose **Transaction History**. Tap **Download Receipt** for a receipt
 
 :::caution Paid but still pending
 Don't pay twice. Wait 30 minutes, then check again. If it is still pending, send the school the transaction ID.

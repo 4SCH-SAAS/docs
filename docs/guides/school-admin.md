@@ -22,9 +22,13 @@ Some menu items appear only if your plan includes them, or if your role has perm
 2. Enter your email address, your password and your **School Code**
 3. Click **Sign in**
 
+![The sign-in page with the School Code, email and password fields](/img/guides/sign-in.webp)
+
 If you forgot your password, click **Forgot password?** and follow the link in the email. With **Two Factor Verification** switched on for your account, you also enter a code we send by email.
 
 At the top of every page you can search for any page or setting, change the session year and term you are viewing, choose the language, and switch between light and dark mode.
+
+![The dashboard with totals for teachers, students, guardians, classes and streams, and the menu on the left](/img/guides/admin-dashboard.webp)
 
 ---
 
@@ -44,6 +48,18 @@ Do these steps in order. Each one needs the one before it.
 | 8 | **Academics → Class Section & Teachers** | Choose class teachers and subject teachers |
 | 9 | **Students** | Add students and their guardians |
 | 10 | **Fees**, **Timetable**, **Exams** | Set up the rest |
+
+**Step 2, session year.** Give the year a name and enter its first and last day.
+
+![The Session Years page with the form for a new year and the list of years](/img/guides/admin-session-year.webp)
+
+**Step 5, classes.** Enter the class name and tick its sections.
+
+![The Class page with the class name, shift, stream and sections](/img/guides/admin-class.webp)
+
+**Step 8, teachers.** Each row shows the class teacher and the teacher of every subject. Click the pencil to change them.
+
+![The Class Section and Teachers page with class teachers and subject teachers](/img/guides/admin-class-teachers.webp)
 
 See [Session Year Setup](./session-year-calendar-setup.md) and [Teacher Subject Assignment](./teacher-subject-assignment.md).
 
@@ -67,6 +83,10 @@ See [Session Year Setup](./session-year-calendar-setup.md) and [Teacher Subject 
 | **Promote students** | Moves students to their next class and session year |
 | **Students reset password** | Lists students who asked for a new password |
 
+On **Students Admission**, choose the class section first, then fill in the student's details and the guardian's details further down.
+
+![The Students Admission form with the GR number, class section, status and personal details](/img/guides/admin-admission.webp)
+
 :::note Accepted applicants start as inactive
 After you accept an application, open **Student Details** and activate the student. Active students count towards your subscription.
 :::
@@ -87,7 +107,9 @@ When someone leaves, **deactivate** the account. This keeps their records. New u
 2. Go to **Students → Promote students**
 3. Choose the current class section, then the new session year and class section
 4. For each student, set the result (pass or fail) and whether they continue or leave
-5. Submit
+5. Click **Save changes**
+
+![The Promote students page with the current session on the left and the next session on the right](/img/guides/admin-promote.webp)
 
 ---
 
@@ -118,6 +140,10 @@ When someone leaves, **deactivate** the account. This keeps their records. New u
 4. **Optional Fee**: see who chose optional fees
 5. **Relief**: give a discount or waiver
 6. **Fees Transaction Logs**: follow online payments
+
+On **Manage Fee** you choose the classes, then add each fee type with its amount.
+
+![The Manage Fee page with classes, compulsory fees, due date and late charges](/img/guides/admin-manage-fee.webp)
 
 The full steps are in the [Accountant Guide](./accountant.md) and in [Fee Relief, Manual Payments & Cheques](./fee-relief-and-manual-payments.md).
 
@@ -171,6 +197,8 @@ Set up vehicles, pickup points, routes and drivers, then assign people to a bus.
 | **Expense**, **Income** and **Financial Summary** | See [Income & Financial Summary](./income-and-financial-summary.md) |
 
 Most lists have a search box and an export button in the corner.
+
+![The Financial Summary report with total income, total expense and the net result](/img/guides/admin-financial-summary.webp)
 
 ---
 
