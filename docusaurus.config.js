@@ -18,7 +18,7 @@ const config = {
     {
       tagName: 'script',
       attributes: {
-        src: 'https://www.googletagmanager.com/gtag/js?id=G-9DY20V8FQD',
+        src: 'https://www.googletagmanager.com/gtag/js?id=G-G88EVMC8K4',
         async: 'async',
       },
     },
@@ -28,10 +28,12 @@ const config = {
       innerHTML: `
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
+        // Only count visits: nothing for advertising, and never what people type into forms
+        gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
         gtag('js', new Date());
         
         // Configure GA4 with enhanced measurement
-        gtag('config', 'G-9DY20V8FQD', {
+        gtag('config', 'G-G88EVMC8K4', {
           'send_page_view': true,
           'anonymize_ip': true,
           'cookie_flags': 'SameSite=None;Secure',

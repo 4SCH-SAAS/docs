@@ -76,7 +76,7 @@ These events are automatically tracked and ready to mark as conversions:
 ### Step 1: Access Events Configuration
 
 1. Go to [Google Analytics](https://analytics.google.com/)
-2. Select property: `G-9DY20V8FQD`
+2. Select property: `G-G88EVMC8K4`
 3. Click **Admin** (bottom left)
 4. Under **Data display**, click **Events**
 
