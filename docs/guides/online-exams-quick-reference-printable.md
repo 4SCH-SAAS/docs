@@ -48,4 +48,6 @@ Print this page for the classroom or staff room. The full guide is [Online Exams
 
 - You have one attempt
 - Don't leave the app. Leaving ends the exam
+- On the website, don't switch tabs. The second time ends the exam
+- If the browser closes, click **Continue Exam** and enter the key again
 - When the time is over, your answers are sent in
