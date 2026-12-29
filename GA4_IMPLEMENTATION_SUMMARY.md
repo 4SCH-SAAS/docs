@@ -9,7 +9,7 @@ Google Analytics 4 has been successfully integrated into the 4SCH documentation 
 ## 📊 What Was Implemented
 
 ### 1. **Core GA4 Setup**
-- **Tracking ID**: `G-9DY20V8FQD`
+- **Tracking ID**: `G-G88EVMC8K4`
 - **Location**: `docusaurus.config.js` (headTags section)
 - **Features**:
   - Automatic page view tracking
@@ -83,7 +83,7 @@ Three custom dimensions configured:
 ### Method 2: Real-Time Reports (Production Test)
 
 1. Go to [Google Analytics](https://analytics.google.com/)
-2. Select property: `G-9DY20V8FQD`
+2. Select property: `G-G88EVMC8K4`
 3. Navigate: **Reports** → **Realtime**
 4. Open the documentation site in another tab
 5. Watch events appear in real-time
@@ -104,7 +104,7 @@ node scripts/verify-ga4.js
 2. Filter by: `google-analytics` or `gtag`
 3. Navigate the documentation
 4. Look for successful requests to:
-   - `https://www.googletagmanager.com/gtag/js?id=G-9DY20V8FQD`
+   - `https://www.googletagmanager.com/gtag/js?id=G-G88EVMC8K4`
    - `https://www.google-analytics.com/g/collect`
 
 ---
@@ -135,7 +135,7 @@ node scripts/verify-ga4.js
 
 ### View Analytics Dashboard
 ```
-https://analytics.google.com/ → Property: G-9DY20V8FQD
+https://analytics.google.com/ → Property: G-G88EVMC8K4
 ```
 
 ### Test in Console
@@ -190,7 +190,7 @@ gtag('event', 'custom_event_name', {
 
 ```javascript
 // GA4 Configuration (in docusaurus.config.js)
-gtag('config', 'G-9DY20V8FQD', {
+gtag('config', 'G-G88EVMC8K4', {
   'send_page_view': true,           // Auto page views
   'anonymize_ip': true,              // Privacy protection
   'cookie_flags': 'SameSite=None;Secure',  // Secure cookies
@@ -256,5 +256,5 @@ For questions or issues:
 ---
 
 **Implementation Date**: 2026-04-28  
-**Tracking ID**: G-9DY20V8FQD  
+**Tracking ID**: G-G88EVMC8K4  
 **Status**: ✅ Active and Tracking

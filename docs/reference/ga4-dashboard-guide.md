@@ -11,7 +11,7 @@ Learn how to create powerful dashboards and reports to understand how users inte
 
 ## Quick Start
 
-**Access your analytics**: [Google Analytics Dashboard](https://analytics.google.com/) → Select property `G-9DY20V8FQD`
+**Access your analytics**: [Google Analytics Dashboard](https://analytics.google.com/) → Select property `G-G88EVMC8K4`
 
 ---
 
@@ -459,7 +459,7 @@ Download the Google Analytics app to monitor on the go:
 
 | Resource | URL |
 |----------|-----|
-| GA4 Property | [G-9DY20V8FQD Dashboard](https://analytics.google.com/) |
+| GA4 Property | [G-G88EVMC8K4 Dashboard](https://analytics.google.com/) |
 | Realtime Report | Admin → Reports → Realtime |
 | Custom Dashboards | Admin → Explore |
 | Event Configuration | Admin → Events |

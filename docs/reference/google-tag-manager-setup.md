@@ -135,7 +135,7 @@ module.exports.plugins.push(function(context, options) {
 
 1. **Tags** → **New**
 2. **Tag Configuration** → **Google Analytics: GA4 Configuration**
-3. **Measurement ID**: `G-9DY20V8FQD`
+3. **Measurement ID**: `G-G88EVMC8K4`
 4. **Configuration Settings**:
    ```
    send_page_view: true

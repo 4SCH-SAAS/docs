@@ -45,12 +45,12 @@ const verifyGA4InBrowser = () => {
   // Check 4: Tracking ID configured
   if (checks.dataLayerExists) {
     const configEvent = window.dataLayer.find(item => 
-      Array.isArray(item) && item[0] === 'config' && item[1] === 'G-9DY20V8FQD'
+      Array.isArray(item) && item[0] === 'config' && item[1] === 'G-G88EVMC8K4'
     );
     checks.trackingIdConfigured = !!configEvent;
     console.log(
       checks.trackingIdConfigured ? '✅' : '❌',
-      'Tracking ID (G-9DY20V8FQD) configured:',
+      'Tracking ID (G-G88EVMC8K4) configured:',
       checks.trackingIdConfigured
     );
   }
@@ -179,7 +179,7 @@ const verifyGA4WithPuppeteer = async (url = 'http://localhost:3000') => {
         dataLayerExists: typeof window.dataLayer !== 'undefined',
         gtagFunctionExists: typeof window.gtag === 'function',
         dataLayerLength: window.dataLayer ? window.dataLayer.length : 0,
-        trackingId: 'G-9DY20V8FQD'
+        trackingId: 'G-G88EVMC8K4'
       };
       
       return checks;

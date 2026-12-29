@@ -11,7 +11,7 @@ This documentation site uses Google Analytics 4 (GA4) to understand how users in
 
 ## Overview
 
-**Tracking ID**: `G-9DY20V8FQD`
+**Tracking ID**: `G-G88EVMC8K4`
 
 Our GA4 implementation includes:
 - Standard page view tracking
@@ -147,7 +147,7 @@ await verifyGA4WithPuppeteer('https://docs.4sch.com');
 
 ### Real-Time Reports
 1. Go to [Google Analytics](https://analytics.google.com/)
-2. Select property with ID: `G-9DY20V8FQD`
+2. Select property with ID: `G-G88EVMC8K4`
 3. Navigate to: **Reports** → **Realtime**
 4. View:
    - Active users
@@ -175,7 +175,7 @@ await verifyGA4WithPuppeteer('https://docs.4sch.com');
 The GA4 implementation is configured in `docusaurus.config.js`:
 
 ```javascript
-gtag('config', 'G-9DY20V8FQD', {
+gtag('config', 'G-G88EVMC8K4', {
   'send_page_view': true,
   'anonymize_ip': true,
   'cookie_flags': 'SameSite=None;Secure',
@@ -202,7 +202,7 @@ console.log('gtag function:', typeof window.gtag);
 1. Open Developer Tools → Network tab
 2. Filter by: `google-analytics.com` or `googletagmanager.com`
 3. Check for:
-   - `/gtag/js?id=G-9DY20V8FQD` (script load)
+   - `/gtag/js?id=G-G88EVMC8K4` (script load)
    - `/g/collect` or `/j/collect` (event tracking)
 
 ### Common Issues
