@@ -63,6 +63,21 @@ Workflow file: `.github/workflows/deploy.yml`.
 Manual trigger:
 - Go to GitHub → Actions tab → "Deploy Docusaurus to GitHub Pages" → Run workflow.
 
+## Versions and release notes
+
+All schools use the same version of 4SCH, so there is one set of guides: the one for the live version. Docusaurus versions (`versioned_docs`) are not used.
+
+With every new platform version:
+
+1. Change `version` in `package.json`. The number at the top of the site follows
+2. Move the entries from `[Unreleased]` in `CHANGELOG.md` under the new number and date
+3. Add a post in `blog/` with the tag `release`. It appears under What's New and in the RSS feed
+4. Update the guides that changed
+
+For a 4SCH update between two versions, keep the number. Add "x.y.z, update of date" to `CHANGELOG.md`, and a post with the tag `update` when users notice the change.
+
+`CHANGELOG.md` is the full list for the team. The posts are the short version for users.
+
 ## Custom domain: docs.4sch.com
 This project is configured to serve at `https://docs.4sch.com`.
 
