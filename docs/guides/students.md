@@ -98,9 +98,13 @@ These are written exams at school. Open **Exams**, then **Offline Exam**, to see
 4. Read and accept the rules
 5. Answer the questions and submit
 
+![A question with two correct answers on the student website. Both are chosen, and the time left is at the top](/img/guides/student-exam-question.webp)
+
 :::danger Don't leave the exam
-You can take an online exam only once. In the app, leaving the exam ends it and sends in your answers. Charge your phone, switch off calls and use a good connection.
+You can hand in an online exam only once. In the app, leaving the exam ends it and sends in your answers. On the website, switching to another tab twice does the same. Charge your phone, switch off calls and use a good connection.
 :::
+
+If the browser closes, open the exam again on the website, click **Continue Exam** and enter the key. The time does not stop.
 
 More help is in the [Online Exams Guide](./online-exams.md#for-students).
 

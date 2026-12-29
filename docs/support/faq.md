@@ -61,7 +61,7 @@ After the school publishes the exam.
 
 ### Can I Take an Online Exam Again
 
-No. There is one attempt.
+No. There is one attempt. If the browser closed on the student website before you submitted, you can [continue the exam](/guides/online-exams#continue-exam).
 
 ### What Is the Difference Between a Semester and a Term Exam
 

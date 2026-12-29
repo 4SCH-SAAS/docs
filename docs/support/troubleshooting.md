@@ -69,6 +69,7 @@ Find your problem below. If you need more help, see [Contact & Support](./contac
 | The CA total can't be saved | It must be exactly 100% |
 | The exam key is refused | Check the key, the exam and the start time |
 | The connection dropped during an online exam | Keep the app open. It sends your answers when you are online again. Tell your teacher |
+| The browser closed during an online exam | On the student website, click **Continue Exam** and enter the key again. The time does not stop |
 | The final result is incomplete | A mark is missing or an assignment is not reviewed. See [Result Assessment](../guides/result-assessment.md) |
 
 ---

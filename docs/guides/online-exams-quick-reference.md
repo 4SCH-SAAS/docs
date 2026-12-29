@@ -40,7 +40,7 @@ The full guide is [Online Exams](./online-exams.md).
 1. **Exams → Online**, then open the exam
 2. Accept the rules and enter the key
 3. Answer, check and submit
-4. Don't leave the app during the exam
+4. Don't leave the app or the page during the exam
 
 ---
 
@@ -51,4 +51,5 @@ The full guide is [Online Exams](./online-exams.md).
 | Key not accepted | Type it again. Check that the exam has started |
 | Exam not in the list | Check class section and subject |
 | Connection lost | Keep the app open until it reconnects |
+| Browser closed | On the website, open the exam again and click **Continue Exam**. The time does not stop |
 | Already attempted | Talk to your teacher |
