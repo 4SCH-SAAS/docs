@@ -1,5 +1,8 @@
 // @ts-check
 
+// The 4SCH version these guides describe. Change it in package.json only
+const {version} = require('./package.json');
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: '4SCH Docs',
@@ -443,7 +446,7 @@ const config = {
             lastVersion: 'current',
             versions: {
               current: {
-                label: 'Latest',
+                label: `v${version}`,
                 path: '',
               },
             },
@@ -507,7 +510,8 @@ const config = {
         {to: '/changelog', label: "What's New", position: 'left'},
         {to: '/support/faq', label: 'Support', position: 'left'},
         {
-          type: 'docsVersionDropdown',
+          type: 'docsVersion',
+          to: '/changelog',
           position: 'right',
         },
         {href: 'https://ng.4sch.com/?openRegister=true', label: 'Register School', position: 'right'},

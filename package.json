@@ -1,6 +1,6 @@
 {
   "name": "4sch-docs",
-  "version": "1.0.0",
+  "version": "1.14.0",
   "private": true,
   "description": "Docusaurus documentation site for 4SCH School Management System",
   "scripts": {

@@ -1,12 +1,50 @@
 # Changelog
 
-All notable changes to the 4SCH Documentation are documented in this file.
+All notable changes to 4SCH and its documentation, newest first.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+
+**How the numbers work**
+
+- A number is the version of the 4SCH platform. The guides always describe the version that is live
+- 4SCH updates between two versions keep the number and are listed by date, such as "1.14.0, update of 2026-12-29"
+- 1.9.4 to 1.9.6 were numbers for 4SCH's own updates on top of 1.9.3. The numbers 2.0.0 and 2.1.0 belonged to the documentation only. Neither series is used any more
+
+The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ---
 
 ## [Unreleased]
+
+Nothing yet.
+
+---
+
+## [1.14.0, update of 2026-12-29]
+
+### Added
+
+- Online exams on the student website can be continued after the browser closes. The time does not stop.
+- A question with several correct answers gives marks only when exactly those answers are chosen.
+- Assignments and exam questions can be searched by subject.
+- Guides: pictures of the online exam screens for teachers and students.
+
+### Changed
+
+- Quicker screens for attendance, marks entry and collecting fees.
+- Calmer blue and quieter buttons on the website and the student website. List filters are wide enough to read.
+- Guides: all pictures show the new look and the 4SCH logo.
+
+### Fixed
+
+- Certificates for students and staff print again, with the right joining date.
+- Login emails to parents contain the right student password for every date format.
+- Birth and joining dates stay as they are when a profile or a driver is saved.
+- Teachers' and parents' messages arrive at once in the chat.
+
+---
+
+## [1.14.0] - 2026-12-26
 
 ### Added
 
@@ -31,13 +69,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
-## [1.9.3 stabilisation pass] - 2026-06-14
+## [1.9.3, update of 2026-06-14]
 
 This entry documents the post-merge stabilisation work that followed the 1.9.3 vendor platform update on `ng.4sch.com`. The vendor merge itself (Phases 1–5 of `update/1.9.3-merge`) covered hundreds of internal file changes; the items below are the **end-user-visible improvements** that were either part of the vendor update or layered on top during the live-stabilisation period.
 
 ### Added
 
-- **End-user release notes:** new [`v1.9.3 End-User Changes`](./reference/v1-9-3-end-user-changes) reference page summarising every user-visible improvement.
+- **End-user release notes:** new [`v1.9.3 End-User Changes`](./docs/reference/v1.9.3-end-user-changes.md) reference page summarising every user-visible improvement.
 - **"Renew / Pay in advance" dashboard CTA:** dismissible card at the top of every School Admin's dashboard whenever an active prepaid plan exists. Click `×` to hide for current cycle; reappears next cycle.
 - **CA-aware Student Exam Report:** Reports → Student Reports → Exam Report tab now shows CA-enabled exams as one row per subject with `Max=100`, weighted obtained marks, and grade letter. Works automatically with existing CA-shaped marks (no re-config / re-publish required).
 - **Branded verify-email success page:** first-time sign-in now lands on a friendly success page with a brief countdown and auto-login (replaces the older silent redirect).
@@ -59,10 +97,10 @@ This entry documents the post-merge stabilisation work that followed the 1.9.3 v
 
 ### Updated (guides)
 
-- [Continuous Assessment](./guides/continuous-assessment) — added "CA in Reports" section.
-- [Certificates](./guides/certificates) — recent improvements callout.
-- [Subscription Billing](./guides/subscription-billing) — recent improvements callout.
-- [School Admin](./guides/school-admin) — verify-email-link note in First Login.
+- [Continuous Assessment](./docs/guides/continuous-assessment.md) — added "CA in Reports" section.
+- [Certificates](./docs/guides/certificates.md) — recent improvements callout.
+- [Subscription Billing](./docs/guides/subscription-billing.md) — recent improvements callout.
+- [School Admin](./docs/guides/school-admin.md) — verify-email-link note in First Login.
 
 ### Updated (video scripts)
 
@@ -243,7 +281,7 @@ Full per-commit detail of the `ng.4sch.com/update/1.9.3-merge` branch is capture
 
 ---
 
-## [2.1.0] - 2026-03-08
+## [Documentation 2.1.0] - 2026-03-08
 
 ### Added
 
@@ -328,7 +366,7 @@ Full per-commit detail of the `ng.4sch.com/update/1.9.3-merge` branch is capture
 
 ---
 
-## [2.0.0] - 2026-02-01
+## [Documentation 2.0.0] - 2026-02-01
 
 ### 🎉 Major Documentation Overhaul
 
