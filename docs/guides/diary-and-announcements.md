@@ -30,6 +30,8 @@ They are under **Communication & media** on the website.
 
 In the staff app, use **Academics → Student Diary**. Families see the entries under **Student Diary**, and can filter positive and negative notes.
 
+![The Manage Diaries page with the diary entry on the left and the students on the right](/img/guides/diary.webp)
+
 ---
 
 ## Announcements
@@ -40,6 +42,8 @@ In the staff app, use **Academics → Student Diary**. Families see the entries 
 4. Submit
 
 Teachers can send announcements to the classes and subjects they teach. Students find them on the **Noticeboard**, or inside the subject.
+
+![The list of announcements with the class sections they were sent to](/img/guides/announcements.webp)
 
 ---
 

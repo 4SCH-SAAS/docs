@@ -29,6 +29,8 @@ Keep the title short. Only the first words show on a locked phone. Messages can'
 
 In the staff app, use **Academics → Message → Manage Notification**.
 
+![The Notification page with a title and message on the left and the people to choose on the right](/img/guides/notification.webp)
+
 ---
 
 ## Reminders and WhatsApp
@@ -44,6 +46,8 @@ Automatic reminders for fees, exams and assignments are under **System Settings 
 Email is sent by 4SCH. Schools don't need to set up a mail server.
 
 See [Emails from 4SCH](./emails.md) for a picture of every email and who gets it.
+
+![The Email Template page with one tab for each email and the text to change](/img/guides/email-template.webp)
 
 ---
 

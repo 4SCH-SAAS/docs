@@ -39,6 +39,8 @@ In the staff app, open the task, then tap **Start Task**. When you have finished
 
 On the **Tasks** page, filter by status. The School Admin can also filter by task type and staff member.
 
+![The task list with the assigned person, due date and status of each task](/img/guides/tasks.webp)
+
 ---
 
 ## Related Reading

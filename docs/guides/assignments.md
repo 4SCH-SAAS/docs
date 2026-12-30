@@ -25,6 +25,8 @@ Give homework online, collect the answers, and return them with points and feedb
 
 Students get a notification.
 
+![The Create Assignment form with class, class section, subject, instructions, last submission date and points](/img/guides/assignment-create.webp)
+
 ---
 
 ## How Students Submit
@@ -48,6 +50,8 @@ Students open the assignment in the app or on the student website, attach files 
 | **Accepted** | Done, with points and feedback |
 | **Rejected** | Not accepted. They can send it again if you allowed it |
 | **Resubmitted** | They sent it again after a rejection |
+
+![The list of submitted assignments with the student, status, points and feedback](/img/guides/assignment-submissions.webp)
 
 ---
 

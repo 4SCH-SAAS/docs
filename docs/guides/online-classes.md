@@ -38,6 +38,8 @@ Teachers can also do this in the staff app under **Academics → Online Class**.
 
 To change the link later, edit the online class. If you delete it, only the link is removed. The lesson stays in the timetable.
 
+![The Create Online Class form set to Weekly, with the periods to choose and the meeting link](/img/guides/online-class.webp)
+
 ---
 
 ## Joining a Class (Students)

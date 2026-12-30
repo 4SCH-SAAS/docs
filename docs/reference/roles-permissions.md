@@ -37,6 +37,8 @@ Roles such as **Accountant** or **Librarian** are created by your school.
 
 Then go to **Staff** and choose this role when you add or edit a person.
 
+![The Create New Role page with the name and the permissions to tick](/img/guides/role-create.webp)
+
 ### What the Words Mean
 
 | Permission | Allows |

@@ -23,6 +23,8 @@ The pages are under **Certificate & ID Card**.
 5. Add elements, drag them into place and change their font, size and colour
 6. Click **Save Template**
 
+![The list of certificate templates with type and layout, and the Create Certificate button](/img/guides/certificate-templates.webp)
+
 ### What You Can Add
 
 | Group | Examples |
@@ -47,6 +49,8 @@ Use a computer for this. The designer needs a large screen.
 3. For a certificate with results, also select the **Exam**, and check that you are in the right session year
 4. Tick the students
 5. Click **Generate**, then print or save the PDF
+
+![The Student Certificate page with the template, class section and list of students](/img/guides/certificate-students.webp)
 
 ---
 

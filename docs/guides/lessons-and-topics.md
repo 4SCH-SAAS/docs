@@ -26,6 +26,8 @@ The School Admin and the teacher of the subject. Teachers see only their own cla
 4. Add study material if you have it
 5. Click **Submit**
 
+![The list of lessons with description, class section and subject](/img/guides/lessons.webp)
+
 ---
 
 ## Creating a Topic
@@ -33,6 +35,8 @@ The School Admin and the teacher of the subject. Teachers see only their own cla
 1. Go to **Create Topic**, or **Manage Topic** in the app
 2. Choose the class, section, subject and lesson
 3. Enter the topic name and description, add study material and submit
+
+![The list of topics with the lesson each topic belongs to](/img/guides/lesson-topics.webp)
 
 ---
 

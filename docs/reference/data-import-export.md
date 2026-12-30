@@ -46,6 +46,8 @@ Don't rename, move or delete columns. Write dates as day-month-year, for example
 
 Use the **same guardian email** for brothers and sisters, so that the parent has one account. Tick **Send email** to send the sign-in details.
 
+![The Add Bulk Data page with session year, class section, file upload and the Download Dummy File button](/img/guides/bulk-import.webp)
+
 ---
 
 ## Teachers {#teacher-import}

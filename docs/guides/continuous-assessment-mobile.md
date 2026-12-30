@@ -32,6 +32,8 @@ You can enter CA marks at any time during the term. **Exam** appears in the list
 
 You see the marks for each part, how much it counts, and the **Term Total**. The colour of the bar shows how good the mark is, from green for very good to red for weak.
 
+<img src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result in the parent app with the CA breakdown of one subject open" width="300" />
+
 ---
 
 ## Troubleshooting

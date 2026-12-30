@@ -43,6 +43,8 @@ If you forget your password, use **Forgot password** and check your email.
 
 More about these: [Staff Attendance & Leave](./staff-attendance-and-leave.md), [QR Staff Attendance](./qr-staff-attendance.md) and [Tasks](./tasks.md).
 
+![The Apply Leave page with the reason, the dates and the list of your own leaves](/img/guides/leave-apply.webp)
+
 ---
 
 ## Common Office Work

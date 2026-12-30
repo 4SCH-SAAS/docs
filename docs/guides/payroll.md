@@ -22,6 +22,8 @@ Payroll works out each person's net salary for a month from their basic salary, 
 
 Then open each staff member or teacher and set the **Salary**, and the allowances and deductions that apply to them.
 
+![The Payroll Settings form for an allowance or a deduction, as a fixed amount or a percentage](/img/guides/payroll-settings.webp)
+
 ---
 
 ## Monthly: Generating Payroll {#monthly-generating-payroll}
@@ -49,6 +51,8 @@ Submitting marks the month as paid, records the salary as an expense, and notifi
 :::note A paid month is locked
 Leave and absences in a month that is already paid can't be changed. To correct a mistake, delete that person's payroll entry, make the correction, and submit it again.
 :::
+
+![Manage Payroll for one month, with salary, leaves, allowances and deductions for each staff member](/img/guides/payroll.webp)
 
 ---
 

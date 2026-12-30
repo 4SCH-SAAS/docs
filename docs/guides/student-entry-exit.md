@@ -45,6 +45,8 @@ The start time comes from **Timetable setup**, or from the class's shift.
 Parents are notified in the app. If your school also uses [WhatsApp](./reminders-and-whatsapp.md), the message goes there too, and WhatsApp messages have a cost.
 :::
 
+![The Student Entry and Exit Settings with the grace minutes, exit scans and messages to parents](/img/guides/gate-settings.webp)
+
 ---
 
 ## Scanning at the Gate
@@ -72,6 +74,8 @@ When the class teacher opens attendance, the list is **pre-filled from the gate 
 - **Reports → Late entry**: how often each student came late
 
 Gate scans are deleted automatically after **1 month**. The teacher's attendance is never deleted.
+
+![The Gate Log of one class with entry time, exit time and status](/img/guides/gate-log.webp)
 
 ---
 
