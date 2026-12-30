@@ -29,6 +29,8 @@ The dashboard is the first page after you sign in. It shows how your school is d
 
 A part is missing if your plan does not include it, or if your role can't see it. Teachers have a smaller dashboard with today's schedule, holidays, leaves, attendance and exam results.
 
+![The dashboard with the income and expense chart, attendance and announcements](/img/guides/dashboard-charts.webp)
+
 ---
 
 ## Changing What You Look At {#filtering}

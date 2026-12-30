@@ -18,9 +18,13 @@ Where to find attendance for a class, one student or a staff member.
 
 **Attendance → View Attendance**: choose the class section and date. The list shows **Present**, **Absent**, **Holiday** or **Leave** for each student. You can filter by status.
 
+![View Attendance for one class section on one day, with Present or Absent for each student](/img/guides/attendance-day.webp)
+
 ### One Month
 
 **Attendance → Month Wise**: choose the class section and month. Each student has one row, with a column for each day.
+
+![Month Wise attendance, with one row for each student and one column for each day](/img/guides/attendance-month.webp)
 
 ### One Student
 

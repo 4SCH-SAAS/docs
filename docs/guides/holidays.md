@@ -23,6 +23,8 @@ Add one entry for each day. For a mid-term break of three days, add three holida
 
 The date must be inside the current session year.
 
+![The list of holidays with date, title and description](/img/guides/holidays.webp)
+
 ---
 
 ## How Holidays Affect Other Features {#how-holidays-interact-with-other-modules}

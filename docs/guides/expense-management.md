@@ -31,6 +31,8 @@ Create these once, and keep the list short. It makes reports easier to read. Cat
 
 You can edit or delete an expense from the list. Filter the list by category and month.
 
+![The list of expenses with reference number, title, category, date and amount](/img/guides/expense-list.webp)
+
 ---
 
 ## Expenses Added by 4SCH
@@ -54,6 +56,8 @@ If you add salaries by hand after you submit payroll, your totals will be too hi
 
 - **Expense Dashboard** shows the totals, a chart, the breakdown by category and recent entries
 - **Reports → Expense Report** lists every expense, with filters for category, vehicle and month, and an export button
+
+![The Expense Dashboard with the totals, a chart for each month and the breakdown](/img/guides/expense-dashboard.webp)
 
 ---
 

@@ -36,6 +36,8 @@ Go to **Subscription & Plans → Subscription**. You see:
 
 Set your country under **System Settings → General Settings**, because it decides the tax.
 
+![The Subscription page with the bill amount, students, staff, days until renewal and the features of the plan](/img/guides/subscription.webp)
+
 ---
 
 ## Paying a Bill
@@ -65,6 +67,8 @@ Your plan starts right away, and the payment is **under review**. If 4SCH reject
 2. Compare the plans and choose one
 
 The new plan usually starts with the next billing cycle. Until then, you can cancel it under **Upcoming Changes**. To stop your plan from renewing, use the option to discontinue the upcoming plan.
+
+![The Plans page with the price and features of each plan](/img/guides/plans.webp)
 
 ### Addons
 

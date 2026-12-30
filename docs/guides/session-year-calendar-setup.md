@@ -19,6 +19,8 @@ A **session year** is your school year, for example 2026/2027. Attendance, fees,
 3. To copy your setup from an earlier year, select it under **Migrate Data From**
 4. Tick what you want to copy, check the review step and submit
 
+![The Session Years page with the form for a new year and the list of years](/img/guides/admin-session-year.webp)
+
 ### What You Can Copy {#copying-configuration}
 
 - Semesters, with the dates moved to the new year

@@ -30,6 +30,8 @@ For each reminder you can:
 - Choose app notifications, WhatsApp, or both. App notifications are preselected
 - Edit the message. Words in double brackets, such as `{{student_name}}`, are filled in for each person. Use the placeholders listed on the page
 
+![Reminders and Automation with a tab each for assignments, online exams, offline exams and fees](/img/guides/reminders.webp)
+
 ### Sending a Reminder Now
 
 Use **Send Now** when you don't want to wait. The same button is available on exams. It uses your saved settings, and skips anyone who already received that reminder today.

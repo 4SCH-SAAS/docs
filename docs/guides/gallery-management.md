@@ -23,6 +23,8 @@ Share photos and videos of school events. Students and parents see them under **
 
 To change an album, click edit in the list. You can add pictures, remove single pictures, or delete the whole album.
 
+![The list of albums with thumbnail, title and description](/img/guides/gallery.webp)
+
 ---
 
 ## Tips

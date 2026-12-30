@@ -31,6 +31,8 @@ In the staff app, use **Academics → Attendance → Add Staff Attendance**. Sta
 
 If your staff punch in themselves, read [QR Staff Attendance](./qr-staff-attendance.md).
 
+![The Staff Attendance page for one day, with the status of each staff member and an Update button](/img/guides/staff-attendance.webp)
+
 ---
 
 ## Setting Up Leave {#setting-up-leave-types}
@@ -56,6 +58,8 @@ Holidays and weekly days off inside a leave are not counted. Someone who joins d
 :::tip Set this up before the session year starts
 Parents can't ask for [student leave](./student-leave.md) either until the leave settings for the session year are saved.
 :::
+
+![The Leave Settings page with the yearly leave and what happens to unused leave](/img/guides/leave-settings.webp)
 
 ---
 
@@ -83,6 +87,8 @@ You see an estimate of how much will be CL and how much LWP. The final split is 
 The staff member gets a notification.
 
 Click **Create Leave** to add leave for someone, including past dates. This is not possible for a month whose salary is already paid.
+
+![The Staff Leave list with dates, reason and how each leave is counted](/img/guides/staff-leave.webp)
 
 ---
 

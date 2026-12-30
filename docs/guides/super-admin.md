@@ -30,6 +30,8 @@ The dashboard shows the number of schools, active and inactive schools, packages
 
 4SCH then prepares the school's own database. This takes a little time, and you can follow it under **Active Provisioning**. The school gets a welcome email, and an email to verify the address. You can change the school admin's name and email later from the school's action menu.
 
+![The Manage Schools page with the Create Schools form](/img/guides/super-school-create.webp)
+
 ### If the Creation Fails
 
 The school appears under **Failed schools**. Open its action menu to read the error, fix the cause and choose **Retry creation**.
@@ -89,6 +91,8 @@ The sign-in page of a demo school shows the admin's email address to every visit
 | **Subscription → Manual Payments & Cheques** | Lets you check payments made by bank transfer or cheque |
 
 Only **published** packages are shown to schools. Drag the rows and click **Update Rank** to change their order.
+
+![The list of packages with type, days and how many schools use each one](/img/guides/super-packages.webp)
 
 ### Checking Manual Payments
 

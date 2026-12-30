@@ -52,6 +52,8 @@ You need:
 Phones are not always exact, especially indoors. If staff at school are told they are outside the area, increase the radius a little.
 :::
 
+![QR Attendance Settings with school times, location and the Readiness list, which shows what is still missing](/img/guides/qr-settings.webp)
+
 ---
 
 ## Punching In and Out (Staff)

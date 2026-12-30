@@ -22,6 +22,8 @@ Teachers see only the classes and subjects you give them. This page shows how to
 
 If the class uses semesters, do this for each semester.
 
+![The Class Subject page with core subjects and elective groups for each class](/img/guides/class-subjects.webp)
+
 ---
 
 ## Step 2: Choose the Teachers
@@ -39,11 +41,15 @@ If the class uses semesters, do this for each semester.
 
 One person can be both.
 
+![The Class Section and Teachers page with the class teacher and subject teachers of each class section](/img/guides/class-teachers.webp)
+
 ---
 
 ## Step 3: Assign Elective Subjects
 
 Go to **Students → Assign Elective Subject** and choose the subjects for each student. Students can also choose their electives in the app or on the student website.
+
+![The Assign Elective Subject page with the chosen subject of each student](/img/guides/elective-subjects.webp)
 
 ---
 

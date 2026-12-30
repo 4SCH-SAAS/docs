@@ -39,6 +39,8 @@ There are four ready designs: **Default** and **Templates 1 to 3**. You can also
 
 Changing the template changes only the design. Your content stays the same.
 
+![Web Settings with the menu of sections on the left and the website templates to choose from](/img/guides/web-settings.webp)
+
 ---
 
 ## Content From Other Pages

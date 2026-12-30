@@ -26,6 +26,8 @@ Work in this order, because each step uses the one before it.
 | 4 | **Driver/Helper** | The staff account, including the licence number |
 | 5 | **Route Vehicles** | Which vehicle, driver and helper run the route, and the start and end times of the pickup and drop trips |
 
+![The list of routes with distance, shift and number of pickup points](/img/guides/routes.webp)
+
 ---
 
 ## Requests and Allocation
@@ -38,6 +40,8 @@ Parents, students and staff ask for transport in their app. They choose the rout
 4. Choose the vehicle and route
 5. Under **Include Amount**, choose whether the person pays
 6. Click **Submit**
+
+![The Transportation Requests page with the requests that still need a vehicle](/img/guides/transport-requests.webp)
 
 ### Offline Request Entry
 

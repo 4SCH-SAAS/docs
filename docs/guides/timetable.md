@@ -28,6 +28,8 @@ Everything is under **Schedule & attendance → Timetable**.
 6. Click **Add break** for each break, for example assembly or lunch, and enter its name and times
 7. Check the **Bell schedule**, which shows every period and break of the day
 
+![Timetable Setup with school hours, period length, working days and the bell schedule](/img/guides/timetable-setup.webp)
+
 ### Schools with Shifts
 
 Each shift has its own tab. Its hours come from the **Shift** page, and it can have its own breaks. The period length and working days are the same for all shifts.
@@ -43,6 +45,8 @@ Each shift has its own tab. Its hours come from the **Shift** page, and it can h
 Teachers must already be assigned to the subjects under **Academics → Class Section & Teachers**.
 
 If that is all you need, you can stop here.
+
+![The timetable editor with the subjects on the left and the week on the right](/img/guides/timetable-edit.webp)
 
 ---
 

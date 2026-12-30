@@ -34,6 +34,8 @@ Good to know:
 - If you **roll back** a relief, that expense is removed too, and the rollback is kept in the history
 - Parents see the relief and the reduced payable amount in the app
 
+![The Fees Relief page with the class, the student and what the student still has to pay](/img/guides/fee-relief.webp)
+
 ---
 
 ## Manual Payments

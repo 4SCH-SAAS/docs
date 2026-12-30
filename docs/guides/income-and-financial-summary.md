@@ -38,6 +38,8 @@ You don't need to enter school fees or transport fees. 4SCH adds those by itself
 - **Manual Income**: what you entered yourself
 - **Total Income**, with an overview, a breakdown and your latest entries
 
+![The Income Dashboard with fees, transport and other income, a chart for each month and the breakdown](/img/guides/income-dashboard.webp)
+
 ---
 
 ## Reports

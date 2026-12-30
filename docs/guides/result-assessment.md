@@ -74,6 +74,8 @@ Each class gets one result per semester plus a **Final** result, or a single **A
 Use **Copy as draft** to reuse a setup, then select the exams and assignments that belong to the other class.
 :::
 
+![The Result Assessments page with the components, weightage and progress of each class](/img/guides/result-assessments.webp)
+
 ### Rules for Weightage
 
 - The weightages must add up to **exactly 100%** before you can activate
@@ -116,6 +118,8 @@ The **Subject coverage** table shows which component covers which subject. Look 
 
 Click a student to see how the result was worked out.
 
+![Consolidated Results of one class with the average, highest and lowest result and a row for each student](/img/guides/consolidated-results.webp)
+
 ### When Marks Change Later
 
 If a mark changes after the calculation, you see a notice that the results may be out of date. Click **Recalculate**. This also applies when you change the **weightage of a CA exam** after the results were calculated.
@@ -155,6 +159,8 @@ To give several students the same remark, tick them, choose the remark and click
 
 Class teachers see only the sections where they are the class teacher. They can also write remarks in the staff app under **Academics → Result Assessments → Student Remarks**.
 
+![The Student Remarks page with the result of each student and a box for the remark](/img/guides/student-remarks.webp)
+
 ---
 
 ## Publishing
@@ -186,6 +192,8 @@ Students and guardians can now see the result and its report card.
 6. Click **Print / Save as PDF**
 
 A card can only be printed when the student's result is complete. For a Final result, both semester results must be complete as well.
+
+![The Report Cards page with how many are ready to print and a Preview / Print button for each student](/img/guides/report-cards.webp)
 
 ---
 

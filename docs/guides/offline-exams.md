@@ -47,6 +47,8 @@ Under **Exam Grade**, enter a **Starting Range**, an **Ending Range** and a **Gr
 
 Students and parents see the timetable in the app.
 
+![The exam timetable of one class with date, time and marks of each subject](/img/guides/exam-timetable.webp)
+
 ### Publishing
 
 Choose **Publish** in the exam's action menu when all marks are in. Students and parents get a notification.
@@ -56,6 +58,8 @@ An exam can't be published while some marks are still a draft. The message names
 Teachers can't change marks of a published exam. Choose **Unpublish** if something must be corrected, and publish again afterwards.
 
 **Clone** makes a copy of an exam that you can change for another use.
+
+![The Exam Result page with total marks, percentage and grade of each student](/img/guides/exam-result.webp)
 
 ---
 

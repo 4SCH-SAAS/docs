@@ -19,6 +19,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 ### Added
 
 - Guides: a page with a picture of every email 4SCH sends, and who gets it.
+- Guides: 53 more pictures in 32 pages, so that nearly every guide now shows the screen it explains.
 
 ### Changed
 
