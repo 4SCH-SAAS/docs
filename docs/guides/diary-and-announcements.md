@@ -64,6 +64,8 @@ The message arrives on people's phones. See [Push Notifications](./push-notifica
 2. Add a link if a tap should open a page
 3. Choose where it shows: the student app, the school website, or both
 
+![The Sliders page with the list of pictures and where each one is shown](/img/guides/sliders.webp)
+
 ---
 
 ## Related Reading

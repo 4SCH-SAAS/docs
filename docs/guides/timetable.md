@@ -67,6 +67,8 @@ Also set the **Free periods per week**. Lessons and free periods together must f
 
 Click **Save rules**. Use **Copy rules to...** for classes with the same plan.
 
+![The Subject Rules page with the weekly periods of one class](/img/guides/timetable-rules.webp)
+
 ### Enter Teacher Availability
 
 Go to **Timetable → Teacher availability** and choose a teacher. Click a period to switch between:
@@ -77,6 +79,8 @@ Go to **Timetable → Teacher availability** and choose a teacher. Click a perio
 
 You can also set **Max periods per day**. You only need to do this for teachers with restrictions.
 
+![The Teacher Availability page with the week of one teacher](/img/guides/timetable-availability.webp)
+
 ### Generate
 
 1. Go to **Timetable → Auto generate**
@@ -86,6 +90,8 @@ You can also set **Max periods per day**. You only need to do this for teachers 
 3. Choose the **Effort**: **Quick**, **Normal** or **Thorough**
 4. **Readiness checks**: fix every error in the list. Warnings do not stop you
 5. Click **Generate timetable**
+
+![The Auto Generate page with the choices, the readiness checks and the summary](/img/guides/timetable-generate.webp)
 
 ### Review and Apply the Draft
 

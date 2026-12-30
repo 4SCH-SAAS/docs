@@ -24,6 +24,8 @@ The full guide is [Offline Exams](./offline-exams.md).
 | Publish or unpublish | Exam action menu |
 | Compare results | **Reports → Exam reports** |
 
+![The page for creating an offline exam](/img/guides/exam-create.webp)
+
 ---
 
 ## Teachers
@@ -36,6 +38,8 @@ The full guide is [Offline Exams](./offline-exams.md).
 - You can enter CA marks during the term, and exam marks after the last exam date has passed
 - Obtained marks can't be higher than total marks
 - A **draft** is only for you. On the website it may have gaps. **Published** marks count for the result, and every student needs one
+
+![The page for entering exam marks](/img/guides/marks.webp)
 
 ---
 

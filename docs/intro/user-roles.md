@@ -25,6 +25,8 @@ Your role decides what you see in 4SCH.
 | **Other staff** | Website and staff app | What the School Admin allows | [Non-Teaching Staff](../guides/non-teaching-staff.md) |
 | **Super Admin** | Website | The 4SCH team that runs the platform | [Super Admin](../guides/super-admin.md) |
 
+![The page for creating a role, with the permissions to tick](/img/guides/role-create.webp)
+
 ---
 
 ## Which App and Website

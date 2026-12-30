@@ -56,6 +56,8 @@ Use the **same guardian email** for brothers and sisters, so that the parent has
 
 Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `gender`, `dob`, `qualification`, `current address`, `permanent address`, `salary`, `joining_date` and the staff shift. Every email address must be different.
 
+![The Teacher Bulk Upload page with the file field and the Download Dummy File button](/img/guides/teachers-upload.webp)
+
 ---
 
 ## Staff {#staff-import}
@@ -63,6 +65,8 @@ Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `gender`,
 **Page**: **Staff Management → Bulk Upload**. Choose the role first.
 
 Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `dob`, `salary`, `joining_date` and `shift`.
+
+![The Staff Bulk Upload page with the role, the file field and the Download Dummy File button](/img/guides/staff-upload.webp)
 
 ---
 
@@ -79,6 +83,8 @@ Uploaded marks are a draft. Open **Upload Exam Marks** and click **Save & Publis
 ## Online Exam Questions
 
 **Page**: **Online Exam → Add Bulk Questions**. Choose the class and subject. To add more than four options, add the columns `option e`, `option f` and so on after `option d`.
+
+![The Add Bulk Questions page with class, subject and file](/img/guides/questions-upload.webp)
 
 ---
 

@@ -57,6 +57,8 @@ Use semesters if classes have different subjects or timetables in each part of t
 
 Semesters organise teaching. For terms in results, use **Manage Term Exams**. See [Continuous Assessment](./continuous-assessment.md#common-questions).
 
+![The Semester page with name, start date and end date](/img/guides/semester.webp)
+
 ---
 
 ## Looking at an Earlier Year

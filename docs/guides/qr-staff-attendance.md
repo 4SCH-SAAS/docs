@@ -27,6 +27,8 @@ You need:
 - The school's location
 - A printed QR code, placed where staff arrive
 
+![The Shift page with the form for a new shift and the list of shifts](/img/guides/shift.webp)
+
 ---
 
 ## Setting It Up

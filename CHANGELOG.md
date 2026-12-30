@@ -20,11 +20,14 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 - Guides: a page with a picture of every email 4SCH sends, and who gets it.
 - Guides: 53 more pictures in 32 pages, so that nearly every guide now shows the screen it explains.
+- Guides: 56 new pictures, among them the first ones of the driver's screens, student leave and the AI Assistant. Quick Start and the quick references have pictures too.
 
 ### Changed
 
 - Emails use more of the screen on phones.
 - Guides: phone pictures are shown in a phone frame.
+- Guides: every picture without a phone frame has a border, so that white screens stand out from the page.
+- Guides: steps for bus attendance, parent notifications, leave requests and chat now match the apps.
 
 ---
 

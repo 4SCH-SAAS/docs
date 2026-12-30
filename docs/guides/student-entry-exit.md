@@ -30,6 +30,8 @@ You find it under **Schedule & attendance → Student Entry & Exit** if your pla
 
 Cards that already have the code keep working if you change these settings later.
 
+![The ID Card Settings with the position of the QR code and a preview of the card](/img/guides/id-card-settings.webp)
+
 ### 2. Switch It On
 
 1. Go to **Student Entry & Exit → Settings**

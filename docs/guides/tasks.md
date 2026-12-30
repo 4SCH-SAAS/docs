@@ -33,6 +33,8 @@ In the staff app, open the task, then tap **Start Task**. When you have finished
 | **Completed** | Done |
 | **Overdue** | The due date has passed and it is not done |
 
+![The task list of a staff member with due date and status](/img/guides/my-tasks.webp)
+
 ---
 
 ## Following Progress

@@ -24,6 +24,8 @@ The full guides are [Continuous Assessment](./continuous-assessment.md) and [CA 
 | Publish | School Admin | **Manage Exam** → action menu |
 | See the parts | Students and parents | **Exam Results** → **View CA Breakdown** |
 
+![The Manage Term Exams page, where the CA types are set with the Action button](/img/guides/term-exams.webp)
+
 ---
 
 ## Rules

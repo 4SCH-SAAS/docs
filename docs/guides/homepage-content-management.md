@@ -64,6 +64,8 @@ For the sliders, use pictures of **1920 × 1080** pixels and set the type to the
 
 To stop automatic spam, set up Google reCAPTCHA under **System Settings → Third party apis**.
 
+![The list of messages sent with the contact form of the school website](/img/guides/contact-inquiries.webp)
+
 ---
 
 ## Troubleshooting

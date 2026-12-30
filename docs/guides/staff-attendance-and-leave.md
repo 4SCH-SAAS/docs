@@ -76,6 +76,8 @@ You see an estimate of how much will be CL and how much LWP. The final split is 
 
 **Leave Report** shows your balance: CL available now, CL used, LWP days and CL that lapsed, month by month.
 
+<img className="phone-picture" src={require('@site/static/img/guides/staff-leave-apply.webp').default} alt="The Apply Leave form in the staff app with the reason, the dates and Upload file" width="300" />
+
 ---
 
 ## Approving or Rejecting Leave {#approving-or-rejecting-leave}

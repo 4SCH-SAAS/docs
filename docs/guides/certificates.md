@@ -60,6 +60,8 @@ Use a computer for this. The designer needs a large screen.
 2. Select the template
 3. Tick the staff members and click **Generate**
 
+![The Staff Certificate page with the template and the list of staff](/img/guides/staff-certificates.webp)
+
 ---
 
 ## Where People Find Their Certificates

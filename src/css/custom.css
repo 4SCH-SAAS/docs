@@ -42,3 +42,16 @@
   font-size: 0.9rem;
   text-align: center;
 }
+
+/* Pictures in the guides: many screens are white, so a border shows where the
+   picture ends. Pictures in a phone frame have their own outline. */
+.theme-doc-markdown img:not(.phone-picture) {
+  border: 1px solid #b4bcc8;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(16, 35, 63, 0.12);
+}
+
+html[data-theme='dark'] .theme-doc-markdown img:not(.phone-picture) {
+  border-color: #56606f;
+  box-shadow: none;
+}

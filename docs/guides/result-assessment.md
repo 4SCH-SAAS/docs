@@ -136,6 +136,8 @@ Go to **Result Assessments → Remark Templates** and click **Add template**. Ch
 
 Editing a template later does not change remarks that were already written. If a template is in use, deactivate it instead of deleting it.
 
+![The Remark Templates page with ready-made remarks in four categories](/img/guides/remark-templates.webp)
+
 ### Co-Scholastic Achievements (School Admin)
 
 These are activities such as sports, music or yoga that appear on the report card.
@@ -146,6 +148,8 @@ These are activities such as sports, music or yoga that appear on the report car
 4. Click **Save assignments**
 
 For a new session, **Copy from previous session** brings the class assignments over. Remarks are never copied.
+
+![The Co-Scholastic Achievements page with a list of activities](/img/guides/co-scholastic.webp)
 
 ### Student Remarks (Class Teacher)
 

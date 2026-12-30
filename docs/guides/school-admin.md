@@ -101,6 +101,8 @@ You can set each person's salary, allowances, deductions and staff shift on thei
 
 When someone leaves, **deactivate** the account. This keeps their records. New users get their sign-in details by email. Ask everyone to change the first password.
 
+![The list of teachers with contact details and qualification](/img/guides/teachers-list.webp)
+
 ### Promoting Students at the End of the Year
 
 1. Create the new session year first

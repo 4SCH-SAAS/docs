@@ -33,6 +33,8 @@ There are two kinds of trips:
 - **Pickup Trip**: from the stops to school
 - **Drop Trip**: from school to the stops
 
+<img className="phone-picture" src={require('@site/static/img/guides/driver-home.webp').default} alt="The home screen of a driver with the next trip" width="300" />
+
 ### Start a Trip
 
 1. Open the home screen or **My Trip**
@@ -41,11 +43,17 @@ There are two kinds of trips:
 
 While the trip runs, your location is shared with the school and the families, so that they can follow the bus. Sharing stops when you complete the trip.
 
+<img className="phone-picture" src={require('@site/static/img/guides/driver-start.webp').default} alt="Choosing Pickup Trip or Drop Trip before the start" width="300" />
+
 ### At Each Stop
 
-1. Open the stop and tap **Mark Attendance**
-2. Mark each passenger as present or absent, or use **Mark All Present**
-3. Tap **Mark Reached** when you have arrived
+1. In **Trip Details**, scroll down to the list of stops and tap the stop
+2. Tap **P** for each passenger who is present and **A** for each who is absent
+3. Tap **Mark Attendance**. The stop is then marked as reached
+
+If you don't see the passengers right after the start, go back and open the trip again.
+
+<img className="phone-picture" src={require('@site/static/img/guides/driver-passengers.webp').default} alt="The passengers of one stop with the buttons P for present and A for absent" width="300" />
 
 ### Finish the Trip
 
@@ -57,11 +65,15 @@ After the last stop, tap **Complete Trip**.
 
 Open a trip to see the stops and the passengers at each stop. A new passenger is shown as **New Student**. You can call a family from the list if a number is saved.
 
+<img className="phone-picture" src={require('@site/static/img/guides/driver-trip.webp').default} alt="Trip details with the time and the number of passengers at each stop" width="300" />
+
 ---
 
 ## Reporting a Problem
 
-Tap **Report Issues** on the trip, choose what happened, for example **Vehicle Problem** or **Route Blockage**, add a description and send it. In an emergency, call the school first.
+Scroll to the end of the trip, tap **Report Issues**, choose what happened, for example **Vehicle Problem** or **Route Blockage**, add a description and send it. In an emergency, call the school first.
+
+<img className="phone-picture" src={require('@site/static/img/guides/driver-report.webp').default} alt="The Report Issues window with the problems to choose from" width="300" />
 
 ---
 
@@ -73,6 +85,8 @@ If you pay for fuel or a repair:
 2. Choose the vehicle and category
 3. Enter the amount and reason, and attach a photo of the receipt
 4. Submit
+
+<img className="phone-picture" src={require('@site/static/img/guides/driver-expenses.webp').default} alt="The My Expenses form with vehicle, category, amount, reason and file" width="300" />
 
 ---
 

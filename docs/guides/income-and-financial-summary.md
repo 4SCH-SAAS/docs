@@ -19,6 +19,8 @@ Schools receive money from more than fees: donations, uniform sales, hall rental
 1. Go to **Institutional finance → Income → Manage Category**
 2. Enter a name, for example "Donations" or "Uniform sales", and submit
 
+![The Manage Income Category page with the form and the list of categories](/img/guides/income-categories.webp)
+
 ### Add an Income
 
 1. Go to **Income → Manage Income**
@@ -26,6 +28,8 @@ Schools receive money from more than fees: donations, uniform sales, hall rental
 3. Submit
 
 You don't need to enter school fees or transport fees. 4SCH adds those by itself when they are paid.
+
+![The list of incomes with reference number, title, category, date and amount](/img/guides/income-list.webp)
 
 ---
 
@@ -51,6 +55,8 @@ You don't need to enter school fees or transport fees. 4SCH adds those by itself
 | **Reports → Financial Summary Report** | **Total Income**, **Total Expense** and the **Net Result** for a session year |
 
 The net result is income minus expenses. It is a management summary, not a set of audited accounts.
+
+![The Income Report with the totals for fees, transport and other income](/img/guides/report-income.webp)
 
 ---
 

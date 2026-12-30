@@ -72,6 +72,8 @@ Students and parents can be reminded automatically when an assignment has not be
 - **Reports → Student reports → Assignments** shows how a student is doing
 - Points can count towards the final result with [Result Assessment](./result-assessment.md). An assignment that is still waiting for review keeps that result incomplete
 
+![The Assignments tab of a student report with the points and the number of accepted, pending and overdue assignments](/img/guides/student-report-assignments.webp)
+
 ---
 
 ## Troubleshooting

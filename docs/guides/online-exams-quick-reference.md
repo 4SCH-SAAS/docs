@@ -33,6 +33,8 @@ The full guide is [Online Exams](./online-exams.md).
 4. Give students the key just before the start
 5. Open the result from the action menu afterwards
 
+![The list of online exams](/img/guides/exam-list.webp)
+
 ---
 
 ## Students
@@ -41,6 +43,8 @@ The full guide is [Online Exams](./online-exams.md).
 2. Accept the rules and enter the key
 3. Answer, check and submit
 4. Don't leave the app or the page during the exam
+
+![The list of online exams on the student website](/img/guides/student-exams.webp)
 
 ---
 
