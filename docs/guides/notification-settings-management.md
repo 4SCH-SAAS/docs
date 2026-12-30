@@ -43,6 +43,8 @@ Automatic reminders for fees, exams and assignments are under **System Settings 
 
 Email is sent by 4SCH. Schools don't need to set up a mail server.
 
+See [Emails from 4SCH](./emails.md) for a picture of every email and who gets it.
+
 ---
 
 ## The Notification Settings Page {#push-notifications}
