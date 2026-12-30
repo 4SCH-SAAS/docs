@@ -63,6 +63,8 @@ Leave and absences in a month that is already paid can't be changed. To correct 
 
 Staff can also see their **Allowances & Deductions** in the app.
 
+![The payslips of one staff member with basic and net salary for each month](/img/guides/payroll-slips.webp)
+
 ---
 
 ## Troubleshooting

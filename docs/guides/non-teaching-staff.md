@@ -59,6 +59,8 @@ You need the matching permission for each of these.
 
 To add a student yourself, use **Students Admission**. Before you enter a guardian, search for their email address. If they already have a child in the school, choose the existing account.
 
+![The Admission Inquiries page with the applications that wait for a decision](/img/guides/admission-inquiries.webp)
+
 ### Student Records
 
 - Correct names, addresses and pictures under **Student Details**

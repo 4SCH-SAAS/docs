@@ -49,6 +49,8 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
   ]}
 />
 
+![The dashboard of a school admin](/img/guides/admin-dashboard.webp)
+
 ### Teaching & Academic Staff
 
 <CardGrid
@@ -61,6 +63,8 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
     },
   ]}
 />
+
+<img className="phone-picture" src={require('@site/static/img/guides/staff-menu.webp').default} alt="The Academics menu of a teacher in the staff app" width="300" />
 
 ### Parents & Students
 
@@ -80,6 +84,8 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
     },
   ]}
 />
+
+![The home page of the student website](/img/guides/student-home.webp)
 
 ### Support & Finance Staff
 

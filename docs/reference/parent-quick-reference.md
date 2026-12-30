@@ -35,6 +35,8 @@ Choose your child on the home screen, then tap the **three dots** to open the **
 | Write to a teacher | The chat button on the home screen |
 | Follow the bus | **Transportation → Live Tracking** |
 
+<img className="phone-picture" src={require('@site/static/img/guides/parent-menu.webp').default} alt="The menu of the parent app" width="300" />
+
 ---
 
 ## Quick Fixes

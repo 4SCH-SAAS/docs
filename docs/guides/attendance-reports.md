@@ -30,9 +30,13 @@ Where to find attendance for a class, one student or a staff member.
 
 **Reports → Student reports**: open a student and choose the **Attendance** tab. You see total days, present, absent, holidays, the percentage and a calendar.
 
+![The Attendance tab of a student report with the totals and a calendar of one month](/img/guides/student-report-attendance.webp)
+
 ### Mismatch at the Gate
 
 If your school scans ID cards, **Student Entry & Exit → Reports → Mismatch** lists students who entered the gate but were marked absent. See [Student Entry & Exit](./student-entry-exit.md).
+
+![The Mismatch report with students who came through the gate but were marked absent](/img/guides/gate-reports.webp)
 
 ---
 
@@ -44,6 +48,8 @@ If your school scans ID cards, **Student Entry & Exit → Reports → Mismatch**
 | **My Attendance** | Your own record |
 | **Staff Reports** and **Teacher reports** | One person's record |
 | **Attendance Register** and **Attendance Reports** | Working hours and punches, for schools that use [QR Staff Attendance](./qr-staff-attendance.md) |
+
+![Staff attendance of one month, with one row for each person and a coloured dot for each day](/img/guides/staff-attendance-month.webp)
 
 ---
 

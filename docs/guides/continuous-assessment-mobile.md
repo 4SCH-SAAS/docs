@@ -23,6 +23,8 @@ This page shows how teachers enter Continuous Assessment (CA) marks in the staff
 
 You can enter CA marks at any time during the term. **Exam** appears in the list after the last exam date has passed. Marks of the other assessment types stay as they are when you switch.
 
+<img className="phone-picture" src={require('@site/static/img/guides/staff-marks.webp').default} alt="Entering CA1 marks for one class in the staff app" width="300" />
+
 ---
 
 ## For Students & Parents — Viewing CA Breakdown
@@ -32,7 +34,7 @@ You can enter CA marks at any time during the term. **Exam** appears in the list
 
 You see the marks for each part, how much it counts, and the **Term Total**. The colour of the bar shows how good the mark is, from green for very good to red for weak.
 
-<img src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result in the parent app with the CA breakdown of one subject open" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result in the parent app with the CA breakdown of one subject open" width="300" />
 
 ---
 

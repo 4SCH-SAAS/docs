@@ -34,23 +34,23 @@ If something looks wrong, don't click. [Contact support](../support/contact-supp
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/parent-welcome.webp').default} alt="Email to a parent with sign-in details for the parent and the child" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/parent-welcome.webp').default} alt="Email to a parent with sign-in details for the parent and the child" width="280" loading="lazy" />
     <figcaption>Welcome, parent</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/staff-welcome.webp').default} alt="Email to a staff member with the sign-in details" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/staff-welcome.webp').default} alt="Email to a staff member with the sign-in details" width="280" loading="lazy" />
     <figcaption>Welcome, staff</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/confirm-email.webp').default} alt="Email with a button to confirm the email address" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/confirm-email.webp').default} alt="Email with a button to confirm the email address" width="280" loading="lazy" />
     <figcaption>Confirm your email address</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/new-password.webp').default} alt="Email with a button to choose a new password" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/new-password.webp').default} alt="Email with a button to choose a new password" width="280" loading="lazy" />
     <figcaption>Choose a new password</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/sign-in-code.webp').default} alt="Email with a six-digit sign-in code" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/sign-in-code.webp').default} alt="Email with a six-digit sign-in code" width="280" loading="lazy" />
     <figcaption>Sign-in code</figcaption>
   </figure>
 </div>
@@ -68,11 +68,11 @@ To stop the first one, open **Web Settings → Online Registration** and switch 
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/new-application.webp').default} alt="Email to the school about a new application, with the child, the class and the number waiting" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/new-application.webp').default} alt="Email to the school about a new application, with the child, the class and the number waiting" width="280" loading="lazy" />
     <figcaption>New application</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/application-declined.webp').default} alt="Email to a parent that the school cannot offer a place" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/application-declined.webp').default} alt="Email to a parent that the school cannot offer a place" width="280" loading="lazy" />
     <figcaption>Application declined</figcaption>
   </figure>
 </div>
@@ -85,7 +85,7 @@ The **Missing Punch Out Report** lists staff who punched in and never punched ou
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/missing-punch-out.webp').default} alt="Email with a table of staff who did not punch out" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/missing-punch-out.webp').default} alt="Email with a table of staff who did not punch out" width="280" loading="lazy" />
     <figcaption>Missing Punch Out Report</figcaption>
   </figure>
 </div>
@@ -108,23 +108,23 @@ Payments made by cheque have their own short emails in the same design. See [Sub
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/school-welcome.webp').default} alt="Email to a new school with sign-in details and first steps" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/school-welcome.webp').default} alt="Email to a new school with sign-in details and first steps" width="280" loading="lazy" />
     <figcaption>Your school is ready</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/plan-ending.webp').default} alt="Email with the plan name and its end date" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/plan-ending.webp').default} alt="Email with the plan name and its end date" width="280" loading="lazy" />
     <figcaption>Your plan ends soon</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/payment-approved.webp').default} alt="Email that a payment is approved" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/payment-approved.webp').default} alt="Email that a payment is approved" width="280" loading="lazy" />
     <figcaption>Payment approved</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/payment-refused.webp').default} alt="Email that a receipt was not accepted, with the reason and the date to pay by" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/payment-refused.webp').default} alt="Email that a receipt was not accepted, with the reason and the date to pay by" width="280" loading="lazy" />
     <figcaption>Please pay again</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/message-from-4sch.webp').default} alt="Email to schools about an update on Saturday" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/message-from-4sch.webp').default} alt="Email to schools about an update on Saturday" width="280" loading="lazy" />
     <figcaption>Message from 4SCH</figcaption>
   </figure>
 </div>
@@ -141,15 +141,15 @@ Payments made by cheque have their own short emails in the same design. See [Sub
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/school-inquiry.webp').default} alt="Email to the 4SCH team about a school that wants to join" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/school-inquiry.webp').default} alt="Email to the 4SCH team about a school that wants to join" width="280" loading="lazy" />
     <figcaption>New school inquiry</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/school-application-declined.webp').default} alt="Email to a school that its application is not approved" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/school-application-declined.webp').default} alt="Email to a school that its application is not approved" width="280" loading="lazy" />
     <figcaption>School application declined</figcaption>
   </figure>
   <figure style={{margin: 0, width: 280}}>
-    <img src={require('@site/static/img/guides/emails/contact-message.webp').default} alt="Email with a message from a contact form, and a button to answer it" width="280" loading="lazy" />
+    <img className="phone-picture" src={require('@site/static/img/guides/emails/contact-message.webp').default} alt="Email with a message from a contact form, and a button to answer it" width="280" loading="lazy" />
     <figcaption>Contact message</figcaption>
   </figure>
 </div>

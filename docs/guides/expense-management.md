@@ -20,6 +20,8 @@ Record what your school spends, such as electricity, repairs and supplies, and s
 
 Create these once, and keep the list short. It makes reports easier to read. Categories you no longer need can be moved to the trash and restored later.
 
+![The Manage Expense Category page with the form and the list of categories](/img/guides/expense-categories.webp)
+
 ---
 
 ## Recording an Expense

@@ -43,6 +43,8 @@ Change your first password as soon as you can. On the website, click your name a
 
 You see only the classes and subjects your School Admin gave you. If one is missing, ask them to check [Teacher Subject Assignment](./teacher-subject-assignment.md).
 
+![The dashboard of a teacher with holidays, leaves and the lessons of the day](/img/guides/teacher-dashboard.webp)
+
 ---
 
 ## Marking Attendance {#marking-attendance}
@@ -68,7 +70,7 @@ If the section has a day off, tick **Holiday** instead.
 
 The website also works on your phone. The totals and **Submit** stay at the bottom while you scroll:
 
-<img src={require('@site/static/img/guides/attendance-phone.webp').default} alt="Attendance on a phone, with three large buttons for each student" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/attendance-phone.webp').default} alt="Attendance on a phone, with three large buttons for each student" width="300" />
 
 ---
 
@@ -129,6 +131,8 @@ Be careful with personal topics. Write about facts, and invite the parent to a m
 - **Attendance → View Attendance** and **Month Wise**
 - **Offline Exam → Exam Result** for marks
 - In the app, open **Class Section** and tap a student for their profile, attendance and results
+
+![The timetable of one teacher for the week](/img/guides/teacher-timetable.webp)
 
 ---
 

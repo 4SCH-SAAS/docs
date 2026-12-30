@@ -27,6 +27,8 @@ You need your own key from **Google Gemini** or **OpenAI**. Your school pays tha
 
 The same page shows how much the assistant was used and an estimate of the cost.
 
+![The AI Assistant settings with the provider, the daily question limit and the usage](/img/guides/ai-settings.webp)
+
 ---
 
 ## Asking a Question

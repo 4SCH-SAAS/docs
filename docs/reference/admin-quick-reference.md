@@ -44,6 +44,8 @@ Print this page and keep it on your desk. The full guide is the [School Admin Gu
 
 Press **Ctrl + K** to search for any page.
 
+![The admin dashboard with the menu on the left](/img/guides/admin-dashboard.webp)
+
 ---
 
 ## Quick Fixes

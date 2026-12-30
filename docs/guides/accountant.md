@@ -35,6 +35,8 @@ Sign in at [ng.4sch.com/login](https://ng.4sch.com/login) with your email, passw
 
 Go to **Fees → Fees Type** and add a name for everything you charge, such as Tuition, Exam Fee or Uniform.
 
+![The list of fee types with name and description](/img/guides/fees-type.webp)
+
 ### Step 2: Create the Fee
 
 1. Go to **Fees → Manage Fee**
@@ -51,6 +53,8 @@ Optional fees have no installments and no late charges.
 :::caution Check before parents pay
 Once someone has paid, changing a fee is difficult. Check the amounts and dates before you tell parents.
 :::
+
+![The Manage Fee page with the form for a new fee](/img/guides/admin-manage-fee.webp)
 
 ---
 
@@ -122,6 +126,8 @@ The School Admin's dashboard also lists **Fees Over Due**. From there, the admin
 | Did we end the year with more than we spent | **Reports → Financial Summary Report** |
 
 Use the export button on a list to open it in a spreadsheet.
+
+![The Expense Report with the totals and the list of expenses](/img/guides/report-expense.webp)
 
 ### Comparing With the Bank
 

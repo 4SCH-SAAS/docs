@@ -31,6 +31,8 @@ Offline exams are written or practical exams at school. You plan them in 4SCH, t
 
 Under **Exam Grade**, enter a **Starting Range**, an **Ending Range** and a **Grade** for each step, for example 70 to 100 is A. Cover everything from 0 to 100 without gaps. You can't publish results without grades.
 
+![The Exam Grade page with a range of marks for each grade](/img/guides/exam-grades.webp)
+
 ### Creating an Exam
 
 1. Go to **Manage Exam**
@@ -85,7 +87,7 @@ On the website:
 
 On a phone, the marks and the two buttons fit the screen:
 
-<img src={require('@site/static/img/guides/marks-phone.webp').default} alt="Entering marks on a phone" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/marks-phone.webp').default} alt="Entering marks on a phone" width="300" />
 
 A draft is only for you. Marks count only when they are published, and students see them only when the School Admin publishes the exam.
 
@@ -96,6 +98,8 @@ A draft is only for you. Marks count only when they are published, and students 
 3. Click **Download Dummy File**. It already has your students in it
 4. Fill in the marks, save the file as CSV and upload it
 5. Uploaded marks are a **draft**. Open **Upload Exam Marks**, check them and click **Save & Publish**
+
+![The page for uploading marks with class section, exam, subject and file](/img/guides/marks-upload.webp)
 
 ---
 
@@ -111,6 +115,8 @@ A draft is only for you. Marks count only when they are published, and students 
 ## Reports
 
 **Reports → Exam reports** has three views: **rank-wise**, **subject-wise** and **yearly**. For one student, use **Student reports → Exam**.
+
+![The exam report with marks, percentage, grade and rank of each student](/img/guides/report-exams.webp)
 
 ---
 

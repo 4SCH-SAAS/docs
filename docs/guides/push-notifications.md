@@ -27,11 +27,14 @@ Your school decides which reminders it sends.
 
 ## Reading Them Again
 
-- **Student and parent app**: tap the bell on the home screen
+- **Student app**: tap the bell on the home screen
+- **Parent app**: tap the gear on the home screen, then **Notifications**
 - **Staff app**: **Profile → Notifications**
 - **Student website**: click the bell at the top, or open **Notifications**
 
 Old notifications are removed automatically after about a month. If a message is important, write it down or take a screenshot.
+
+<img className="phone-picture" src={require('@site/static/img/guides/parent-notifications.webp').default} alt="The list of notifications in the parent app" width="300" />
 
 ---
 

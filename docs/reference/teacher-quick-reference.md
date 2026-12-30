@@ -27,6 +27,8 @@ Print this page or save it on your phone. The full guide is the [Teacher Guide](
 | Ask for leave | **Leave → Apply Leave** | **Leave → Apply Leave** |
 | Decide student leave | **Student Leave** | **Leave → Student Leave** |
 
+![The dashboard of a teacher with the menu on the left](/img/guides/teacher-dashboard.webp)
+
 ---
 
 ## Remember

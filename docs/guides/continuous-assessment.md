@@ -57,6 +57,8 @@ CA is optional. Exams without CA work as normal [offline exams](./offline-exams.
 
 A term exam with linked exams can't be deleted.
 
+![The list of term exams with start and end date and the number of exams](/img/guides/term-exams.webp)
+
 ### Step 2: Create the Exam
 
 1. Go to **Offline Exam → Manage Exam**
@@ -128,6 +130,8 @@ Students and parents get a notification.
 ## CA in Reports {#ca-in-reports}
 
 In **Reports → Student reports → Exam**, an exam with CA has one row per subject with the total of all parts.
+
+![The Exam tab of a student report with the marks and grade of the term exam and the online exams](/img/guides/student-report-exam.webp)
 
 ---
 

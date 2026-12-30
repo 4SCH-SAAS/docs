@@ -53,6 +53,8 @@ If someone pays at the office, click **Offline Request Entry** and choose the pe
 
 Record fuel, repairs and similar costs under **Transportation Module → Expenses**. Choose the vehicle and category, enter the amount and date, and attach the receipt. Drivers can also send expenses from the staff app under **My Expenses**.
 
+![The list of transport expenses with vehicle, title, date and amount](/img/guides/transport-expenses.webp)
+
 ---
 
 ## What Families See

@@ -19,7 +19,7 @@ As a parent or guardian, you use the **4SCH app for students and parents** on yo
 3. Enter the **School Code**, your **email address** and your **password**. The school sends them to you
 4. Tap **Sign in**
 
-<img src={require('@site/static/img/guides/parent-sign-in.webp').default} alt="The parent sign-in screen with School Code, Email and Password" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-sign-in.webp').default} alt="The parent sign-in screen with School Code, Email and Password" width="300" />
 
 If you forget your password, tap **Forgot password** and follow the link in the email. Change your first password under **Settings → Change password**.
 
@@ -27,7 +27,7 @@ If you forget your password, tap **Forgot password** and follow the link in the 
 
 All your children in the same school are in one account. Tap a child on the home screen to open their page. If a child is missing, ask the school to connect them to your email address.
 
-<img src={require('@site/static/img/guides/parent-home.webp').default} alt="The home screen of the parent app with the My Children list" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-home.webp').default} alt="The home screen of the parent app with the My Children list" width="300" />
 
 ---
 
@@ -35,7 +35,7 @@ All your children in the same school are in one account. Tap a child on the home
 
 Your child's page shows the subjects, the latest notices and pictures from school. Tap the **three dots** in the top corner to open the **Menu**. Everything in this table is there.
 
-<img src={require('@site/static/img/guides/parent-menu.webp').default} alt="The menu with Assignments, Teachers, Attendance, Gate History, Transportation, Timetable and Holidays" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-menu.webp').default} alt="The menu with Assignments, Teachers, Attendance, Gate History, Transportation, Timetable and Holidays" width="300" />
 
 | Menu | What you see |
 |---|---|
@@ -61,16 +61,18 @@ Some items appear only if your school uses them.
 
 Open your child's **Menu** and tap **Attendance**. Green days are present and red days are absent. The totals for the month are below. Use the arrows to change the month. Attendance is taken by the class teacher. If something is wrong, contact the teacher.
 
-<img src={require('@site/static/img/guides/parent-attendance.webp').default} alt="The attendance calendar with green and red days and the totals" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-attendance.webp').default} alt="The attendance calendar with green and red days and the totals" width="300" />
 
 ### Asking for Leave
 
-1. Tap **Leaves**, then **Apply Leave**
+1. Open your child's **Menu**, tap **Leaves**, then the **+** button
 2. Choose the first and last day and enter the reason
 3. Attach a file if you have one, such as a doctor's note
 4. Tap **Submit Leave**
 
 You can cancel a request while it is pending. You can't ask for days in the past. See [Student Leave](./student-leave.md).
+
+<img className="phone-picture" src={require('@site/static/img/guides/parent-leave-apply.webp').default} alt="The Apply Leave form with the reason, the dates and Add Files" width="300" />
 
 ---
 
@@ -79,7 +81,7 @@ You can cancel a request while it is pending. You can't ask for days in the past
 - **Exam Results** shows each exam after the school publishes it. Tap an exam to see the marks and grade of every subject. Tap **View CA Breakdown** for the parts, such as CA1 and CA2
 - **Consolidated Result** combines exams and other work into one result. When it is ready, tap **Download Report Card**
 
-<img src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result with the CA breakdown of one subject open" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-result.webp').default} alt="An exam result with the CA breakdown of one subject open" width="300" />
 
 If you have questions about a mark, write to the subject teacher.
 
@@ -92,7 +94,7 @@ If you have questions about a mark, write to the subject teacher.
 3. For compulsory fees, pay the full amount or an installment. For optional fees, tick the ones you want
 4. Tap **Pay Now** and choose the payment method
 
-<img src={require('@site/static/img/guides/parent-fees.webp').default} alt="The fee details with three installments, the total paid and the remaining amount" width="300" />
+<img className="phone-picture" src={require('@site/static/img/guides/parent-fees.webp').default} alt="The fee details with three installments, the total paid and the remaining amount" width="300" />
 
 You see **Pay Now** only if your school has set up a payment method. If it is missing, pay at the school.
 
@@ -125,10 +127,12 @@ Don't pay twice. Wait 30 minutes, then check again. If it is still pending, send
 ## Messaging Teachers {#messaging-teachers}
 
 1. Open the chat from the home screen
-2. Choose **Connect With Teachers** or **Connect With Staff**
+2. Choose **Teachers** or **Staff**, then tap **Let's Start Chat**
 3. Select the person and write your message. You can attach pictures and files
 
 Teachers answer when they are free. In an emergency, call the school.
+
+<img className="phone-picture" src={require('@site/static/img/guides/parent-chat.webp').default} alt="The contacts of a parent with the teachers of the child" width="300" />
 
 ---
 
@@ -145,6 +149,8 @@ Teachers write **positive** and **negative** notes about your child's day. Filte
 3. Review and send the request
 
 When the school has assigned a bus, you see your plan, the bus and driver, and attendance on the bus. During a trip, **Live Tracking** shows where the bus is. Use **Report Issue** if something is wrong. Renew the plan before it ends.
+
+<img className="phone-picture" src={require('@site/static/img/guides/parent-bus.webp').default} alt="The Transportation screen with the plan, the bus, the driver and live tracking" width="300" />
 
 ---
 

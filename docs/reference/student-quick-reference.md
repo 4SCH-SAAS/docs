@@ -31,6 +31,8 @@ Go to [ngs.4sch.com](https://ngs.4sch.com) or open the app and choose **Student*
 | Write to a teacher | **Chats** |
 | Change my password | **Change Password** |
 
+![The home page of the student website](/img/guides/student-home.webp)
+
 ---
 
 ## Online Exam Checklist
