@@ -30,7 +30,7 @@ Go to **Web Settings → Content**. The page works in steps. Save each step befo
 | **Class Group**, **Expert Teachers**, **Counter** | What you teach, who teaches, and numbers about your school |
 | **Announcement**, **Gallery**, **Faqs** | Headings for these sections |
 | **Contact Us** | Your contact details and map |
-| **Online Registration** | The text for online admission |
+| **Online Registration** | The text for online admission, and the switch for [emails about new applications](./emails.md#admission) |
 | **Footer** | The last part of every page |
 
 ### Choosing a Template

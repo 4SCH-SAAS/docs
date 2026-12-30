@@ -219,7 +219,7 @@ Under **Subscription & Plans** you see your plan, your next bill and your paymen
 | **Reminders**, **WhatsApp** and **AI Assistant** | See the pages for [reminders](./reminders-and-whatsapp.md) and the [AI Assistant](./ai-assistant.md) |
 | **Notification Settings** | Only for schools with their own mobile app |
 | **Online Exam Terms & Conditions** | The rules students accept before an online exam |
-| **Email Template** | The emails for new staff, new parents and rejected applicants |
+| **Email Template** | The emails for new staff, new parents and rejected applicants. See [Emails from 4SCH](./emails.md) |
 | **Payment Settings** | Currency and payment methods |
 | **Third party apis** | Google reCAPTCHA for the forms on your website |
 | **Contact Us**, **About Us** and the policies | Texts shown in the apps and on your website |

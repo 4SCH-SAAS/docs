@@ -16,7 +16,14 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ## [Unreleased]
 
-Nothing yet.
+### Added
+
+- Guides: a page with a picture of every email 4SCH sends, and who gets it.
+
+### Changed
+
+- Emails use more of the screen on phones.
+- Guides: phone pictures are shown in a phone frame.
 
 ---
 

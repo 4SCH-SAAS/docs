@@ -387,6 +387,7 @@ const sidebars = {
             'guides/diary-and-announcements',
             'guides/reminders-and-whatsapp',
             'guides/notification-settings-management',
+            'guides/emails',
             'guides/push-notifications',
             'guides/gallery-management',
           ],
