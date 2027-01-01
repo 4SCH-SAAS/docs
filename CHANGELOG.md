@@ -28,6 +28,8 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 - Guides: phone pictures are shown in a phone frame.
 - Guides: every picture without a phone frame has a border, so that white screens stand out from the page.
 - Guides: steps for bus attendance, parent notifications, leave requests and chat now match the apps.
+- Guides: every menu path for the website is now complete and uses the names on the screen, such as "Academic management → Academics → Class".
+- Guides: setting up a class now includes the syllabus, which each subject needs before you can add it to a class.
 
 ---
 

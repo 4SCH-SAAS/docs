@@ -23,7 +23,7 @@ Schools receive money from more than fees: donations, uniform sales, hall rental
 
 ### Add an Income
 
-1. Go to **Income → Manage Income**
+1. Go to **Institutional finance → Income → Manage Income**
 2. Choose the category and enter the title, reference number, amount and date
 3. Submit
 
@@ -35,7 +35,7 @@ You don't need to enter school fees or transport fees. 4SCH adds those by itself
 
 ## Income Dashboard
 
-**Income → Income Dashboard** shows:
+**Institutional finance → Income → Income Dashboard** shows:
 
 - **Fees Income**: what parents and guardians paid
 - **Transportation Income**: paid transport plans

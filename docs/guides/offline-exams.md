@@ -16,11 +16,11 @@ Offline exams are written or practical exams at school. You plan them in 4SCH, t
 
 | Step | Who | Where |
 |---|---|---|
-| 1. Set the grades | School Admin | **Offline Exam → Exam Grade** |
-| 2. Create the exam | School Admin | **Offline Exam → Manage Exam** |
+| 1. Set the grades | School Admin | **Exam & performance → Offline Exam → Exam Grade** |
+| 2. Create the exam | School Admin | **Exam & performance → Offline Exam → Manage Exam** |
 | 3. Add the timetable | School Admin | The exam's action menu |
-| 4. Enter marks | Teachers | **Offline Exam → Upload Exam Marks** |
-| 5. Check who is missing | School Admin | **Offline Exam → Track Exam Marks** |
+| 4. Enter marks | Teachers | **Exam & performance → Offline Exam → Upload Exam Marks** |
+| 5. Check who is missing | School Admin | **Exam & performance → Offline Exam → Track Exam Marks** |
 | 6. Publish | School Admin | The exam's action menu |
 
 ---
@@ -35,7 +35,7 @@ Under **Exam Grade**, enter a **Starting Range**, an **Ending Range** and a **Gr
 
 ### Creating an Exam
 
-1. Go to **Manage Exam**
+1. Go to **Exam & performance → Offline Exam → Manage Exam**
 2. Enter the exam name and select one or more classes
 3. If you use terms, select the **Term Exam** and the **Exam Weightage**. See [Continuous Assessment](./continuous-assessment.md)
 4. Add a description if you like, and submit
@@ -69,7 +69,7 @@ Teachers can't change marks of a published exam. Choose **Unpublish** if somethi
 
 You can enter exam marks **after the last exam date** in the timetable. Marks for [CA1 to CA5](./continuous-assessment.md#entering-ca-marks) can be entered earlier, during the term.
 
-1. Go to **Upload Exam Marks**, or **Offline Exam → Exam Result** in the staff app
+1. Go to **Exam & performance → Offline Exam → Upload Exam Marks**, or **Academics → Offline Exam → Exam Result** in the staff app
 2. Choose the class section, exam and subject, and the **Assessment Type** if there is one
 3. Enter the obtained marks for each student
 4. Click **Save as Draft** or **Save & Publish**. In the app, tap **Save as Draft** or **Submit & Publish**
@@ -93,7 +93,7 @@ A draft is only for you. Marks count only when they are published, and students 
 
 ### Uploading Marks From a File
 
-1. Go to **Bulk Upload Exam Marks**
+1. Go to **Exam & performance → Offline Exam → Bulk Upload Exam Marks**
 2. Choose the class section, exam and subject
 3. Click **Download Dummy File**. It already has your students in it
 4. Fill in the marks, save the file as CSV and upload it

@@ -25,7 +25,7 @@ They are under **Communication & media** on the website.
 ## Student Diary
 
 1. Under **Diary Category**, create categories. Each one is **Positive** or **Negative**, for example "Helped a classmate" or "Homework missing"
-2. Open **Manage Diaries** and add an entry with a title, category, class section, subject if it applies, and date
+2. Open **Communication & media → Student Diary → Manage Diaries** and add an entry with a title, category, class section, subject if it applies, and date
 3. Choose the students and submit
 
 In the staff app, use **Academics → Student Diary**. Families see the entries under **Student Diary**, and can filter positive and negative notes.
@@ -36,7 +36,7 @@ In the staff app, use **Academics → Student Diary**. Families see the entries 
 
 ## Announcements
 
-1. Open **Announcement**
+1. Open **Communication & media → Announcement**
 2. Enter the title and description
 3. Choose the class sections, and add files or a link if you need them
 4. Submit
@@ -49,7 +49,7 @@ Teachers can send announcements to the classes and subjects they teach. Students
 
 ## Notifications
 
-1. Open **Notification**
+1. Open **Communication & media → Notification**
 2. Choose who gets it: all users, specific roles, specific users, or people with **Over Due Fees**
 3. Enter a title and message, and add an image if you like
 4. Submit
@@ -60,7 +60,7 @@ The message arrives on people's phones. See [Push Notifications](./push-notifica
 
 ## Sliders
 
-1. Open **Sliders** and upload a picture. The best size is **1920 × 1080** pixels
+1. Open **Communication & media → Sliders** and upload a picture. The best size is **1920 × 1080** pixels
 2. Add a link if a tap should open a page
 3. Choose where it shows: the student app, the school website, or both
 

@@ -22,7 +22,7 @@ You find this under **Exam & performance → Result Assessments**. If the menu i
 | You want to... | Use |
 |---|---|
 | Record CA1, CA2 and exam scores | [Continuous Assessment](./continuous-assessment.md), as before |
-| See or print the result of one exam or term | **Offline Exam → Exam Result**, as before |
+| See or print the result of one exam or term | **Exam & performance → Offline Exam → Exam Result**, as before |
 | Combine a whole semester or session into one result with a report card | **Result Assessments** (this guide) |
 
 Nothing is copied or typed twice. Result Assessment points to records you already manage, so **Continuous Assessment marks remain the source of the scores**.
@@ -105,7 +105,7 @@ The **Subject coverage** table shows which component covers which subject. Look 
 
 ## Checking the Results
 
-1. Go to **Result Assessments → Consolidated Results**
+1. Go to **Exam & performance → Result Assessments → Consolidated Results**
 2. Choose the **Class**, **Section** and **Result Period**
 3. Switch between **By component** and **By subject**
 
@@ -132,7 +132,7 @@ Remarks are text only. They never change marks, percentage or grade, and you can
 
 ### Remark Templates (School Admin)
 
-Go to **Result Assessments → Remark Templates** and click **Add template**. Choose a category (**Academic**, **Behaviour**, **Attendance** or **General**) and write the remark, up to 255 characters. Class teachers can then pick it with one click.
+Go to **Exam & performance → Result Assessments → Remark Templates** and click **Add template**. Choose a category (**Academic**, **Behaviour**, **Attendance** or **General**) and write the remark, up to 255 characters. Class teachers can then pick it with one click.
 
 Editing a template later does not change remarks that were already written. If a template is in use, deactivate it instead of deleting it.
 
@@ -142,7 +142,7 @@ Editing a template later does not change remarks that were already written. If a
 
 These are activities such as sports, music or yoga that appear on the report card.
 
-1. Go to **Result Assessments → Co-Scholastic Achievements**
+1. Go to **Exam & performance → Result Assessments → Co-Scholastic Achievements**
 2. On the **Activities** tab, click **Add activity**
 3. On the **Class assignment** tab, tick the classes that take part
 4. Click **Save assignments**
@@ -153,7 +153,7 @@ For a new session, **Copy from previous session** brings the class assignments o
 
 ### Student Remarks (Class Teacher)
 
-1. Go to **Result Assessments → Student Remarks**
+1. Go to **Exam & performance → Result Assessments → Student Remarks**
 2. Choose the **Class Section** and **Result Period**
 3. On **Overall remark**, write or pick a remark for each student
 4. On **Co-Scholastic Achievements**, write a short remark for each activity, **By student** or **By activity**
@@ -169,7 +169,7 @@ Class teachers see only the sections where they are the class teacher. They can 
 
 ## Publishing
 
-1. Open **Consolidated Results** and choose the class and period
+1. Open **Exam & performance → Result Assessments → Consolidated Results** and choose the class and period
 2. Click **Publish results...**
 3. Read the summary and confirm
 
@@ -223,7 +223,7 @@ It is published. Click **Unpublish** in Consolidated Results, make the change, t
 
 ### A teacher sees no results
 
-Only **class teachers** see results, and only for their own sections. Check **Academics → Class Section & Teachers**.
+Only **class teachers** see results, and only for their own sections. Check **Academic management → Academics → Class Section & Teachers**.
 
 ### An activity cannot be deleted
 

@@ -33,8 +33,8 @@ If you forget your password, use **Forgot password** and check your email.
 
 | What | Website | Staff app |
 |---|---|---|
-| Ask for leave | **Leave → Apply Leave** | **Academics → Leave** |
-| Leave balance | **Leave → Leave Report** | **View leave balance** on the leave pages |
+| Ask for leave | **Personnel management → Leave → Apply Leave** | **Academics → Leave** |
+| Leave balance | **Personnel management → Leave → Leave Report** | **View leave balance** on the leave pages |
 | Your attendance | **My Attendance** | **My Attendance** |
 | Punch in and out | Not available | **QR Attendance**, if your school uses it |
 | Payslips | **Payroll Slips** | **Payroll** |
@@ -53,7 +53,7 @@ You need the matching permission for each of these.
 
 ### Admissions
 
-1. Open **Students → Admission Inquiries** to see applications from the school website
+1. Open **Academic management → Students → Admission Inquiries** to see applications from the school website
 2. Check the details, assign a class section, then accept or reject
 3. Activate the accepted student under **Student Details**
 

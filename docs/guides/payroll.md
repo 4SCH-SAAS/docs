@@ -30,7 +30,7 @@ Then open each staff member or teacher and set the **Salary**, and the allowance
 
 Before you start, finish staff attendance for the month and decide all pending leave requests.
 
-1. Go to **Payroll → Manage Payroll**
+1. Go to **Institutional finance → Payroll → Manage Payroll**
 2. Select the month and click **Search**
 3. Check the table
 
@@ -79,7 +79,7 @@ Check that the account is active and that the joining date is not after the mont
 
 ### The Leave Numbers Look Wrong
 
-Check **System Settings → Leave Settings** for that session year. See [Staff Attendance & Leave](./staff-attendance-and-leave.md).
+Check **Settings → System Settings → Leave Settings** for that session year. See [Staff Attendance & Leave](./staff-attendance-and-leave.md).
 
 ---
 

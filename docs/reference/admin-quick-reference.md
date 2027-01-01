@@ -27,20 +27,22 @@ Print this page and keep it on your desk. The full guide is the [School Admin Gu
 
 | Task | Menu |
 |---|---|
-| Add a student | **Students → Students Admission** |
-| Add a teacher | **Teacher → Manage Teacher** |
-| Choose class teachers | **Academics → Class Section & Teachers** |
-| Take or correct attendance | **Attendance → Add Attendance** |
-| Decide staff leave | **Staff Management → Staff Leave** |
-| Decide student leave | **Student Leave** |
-| Add a holiday | **Holiday** |
-| Create a fee | **Fees → Manage Fee** |
-| Collect a payment | **Fees → Student Fees** |
-| Publish an exam | **Offline Exam → Manage Exam**, action menu |
-| Send a message to all | **Notification** |
-| Pay salaries | **Payroll → Manage Payroll** |
+| Add a student | **Academic management → Students → Students Admission** |
+| Add a teacher | **Academic management → Teacher → Manage Teacher** |
+| Create the syllabus of a class | **Academic management → Academics → Syllabus** |
+| Give a class its subjects | **Academic management → Academics → Class Subject** |
+| Choose class teachers | **Academic management → Academics → Class Section & Teachers** |
+| Take or correct attendance | **Schedule & attendance → Attendance → Add Attendance** |
+| Decide staff leave | **Personnel management → Staff Leave → Staff Leave** |
+| Decide student leave | **Schedule & attendance → Student Leave** |
+| Add a holiday | **Schedule & attendance → Holiday** |
+| Create a fee | **Institutional finance → Fees → Manage Fee** |
+| Collect a payment | **Institutional finance → Fees → Student Fees** |
+| Publish an exam | **Exam & performance → Offline Exam → Manage Exam**, action menu |
+| Send a message to all | **Communication & media → Notification** |
+| Pay salaries | **Institutional finance → Payroll → Manage Payroll** |
 | See your plan | **Subscription & Plans → Subscription** |
-| Back up data | **Database Backup** |
+| Back up data | **Settings → Database Backup** |
 
 Press **Ctrl + K** to search for any page.
 

@@ -29,7 +29,7 @@ Don't rename, move or delete columns. Write dates as day-month-year, for example
 
 ## Students {#student-import}
 
-**Page**: **Students → Add Bulk Data**. Choose the session year and class section first. One file is for one class section.
+**Page**: **Academic management → Students → Add Bulk Data**. Choose the session year and class section first. One file is for one class section.
 
 | Column | Example |
 |---|---|
@@ -52,7 +52,7 @@ Use the **same guardian email** for brothers and sisters, so that the parent has
 
 ## Teachers {#teacher-import}
 
-**Page**: **Teacher → Bulk Upload**
+**Page**: **Academic management → Teacher → Bulk Upload**
 
 Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `gender`, `dob`, `qualification`, `current address`, `permanent address`, `salary`, `joining_date` and the staff shift. Every email address must be different.
 
@@ -62,7 +62,7 @@ Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `gender`,
 
 ## Staff {#staff-import}
 
-**Page**: **Staff Management → Bulk Upload**. Choose the role first.
+**Page**: **Personnel management → Staff Management → Bulk Upload**. Choose the role first.
 
 Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `dob`, `salary`, `joining_date` and `shift`.
 
@@ -72,7 +72,7 @@ Columns: `first_name`, `last_name`, `country_code`, `mobile`, `email`, `dob`, `s
 
 ## Exam Marks {#marks-import}
 
-**Page**: **Offline Exam → Bulk Upload Exam Marks**
+**Page**: **Exam & performance → Offline Exam → Bulk Upload Exam Marks**
 
 Choose the class section, exam and subject, then download the file. It already has the students and total marks. Fill in only `obtained_marks`. The last exam date must have passed.
 
@@ -82,7 +82,7 @@ Uploaded marks are a draft. Open **Upload Exam Marks** and click **Save & Publis
 
 ## Online Exam Questions
 
-**Page**: **Online Exam → Add Bulk Questions**. Choose the class and subject. To add more than four options, add the columns `option e`, `option f` and so on after `option d`.
+**Page**: **Exam & performance → Online Exam → Add Bulk Questions**. Choose the class and subject. To add more than four options, add the columns `option e`, `option f` and so on after `option d`.
 
 ![The Add Bulk Questions page with class, subject and file](/img/guides/questions-upload.webp)
 

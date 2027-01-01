@@ -84,7 +84,7 @@ Can't find the email? Look in your spam folder, then [contact us](../support/con
 | Attendance register | **Attendance** |
 | Mark book | **Offline Exam** |
 | Report cards | **Result Assessments** and exam result PDFs |
-| Receipt book | **Fees → Student Fees** |
+| Receipt book | **Institutional finance → Fees → Student Fees** |
 | Notice board | **Announcement** and **Notification** |
 | Leave forms | **Leave** and **Student Leave** |
 

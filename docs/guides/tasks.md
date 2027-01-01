@@ -14,7 +14,7 @@ Use tasks to give work to staff members and to keep your own to-do list. You fin
 
 ## Creating a Task
 
-1. Open **Tasks** and click **Add New Task**
+1. Open **Personnel management → Tasks** and click **Add New Task**
 2. Choose **Myself** or **Staff Members**
 3. Enter the title, description and due date
 4. For staff members, select who gets the task

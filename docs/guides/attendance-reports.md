@@ -16,13 +16,13 @@ Where to find attendance for a class, one student or a staff member.
 
 ### One Day
 
-**Attendance → View Attendance**: choose the class section and date. The list shows **Present**, **Absent**, **Holiday** or **Leave** for each student. You can filter by status.
+**Schedule & attendance → Attendance → View Attendance**: choose the class section and date. The list shows **Present**, **Absent**, **Holiday** or **Leave** for each student. You can filter by status.
 
 ![View Attendance for one class section on one day, with Present or Absent for each student](/img/guides/attendance-day.webp)
 
 ### One Month
 
-**Attendance → Month Wise**: choose the class section and month. Each student has one row, with a column for each day.
+**Schedule & attendance → Attendance → Month Wise**: choose the class section and month. Each student has one row, with a column for each day.
 
 ![Month Wise attendance, with one row for each student and one column for each day](/img/guides/attendance-month.webp)
 
@@ -34,7 +34,7 @@ Where to find attendance for a class, one student or a staff member.
 
 ### Mismatch at the Gate
 
-If your school scans ID cards, **Student Entry & Exit → Reports → Mismatch** lists students who entered the gate but were marked absent. See [Student Entry & Exit](./student-entry-exit.md).
+If your school scans ID cards, **Schedule & attendance → Student Entry & Exit → Reports → Mismatch** lists students who entered the gate but were marked absent. See [Student Entry & Exit](./student-entry-exit.md).
 
 ![The Mismatch report with students who came through the gate but were marked absent](/img/guides/gate-reports.webp)
 

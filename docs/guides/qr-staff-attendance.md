@@ -22,7 +22,7 @@ The QR menus appear under **Personnel management** if your plan includes Staff A
 
 You need:
 
-- At least one active shift, created under **Academics → Shift**
+- At least one active shift, created under **Academic management → Academics → Shift**
 - A shift assigned to **every active staff member** (open the staff member's record and choose the **Staff Shift**)
 - The school's location
 - A printed QR code, placed where staff arrive

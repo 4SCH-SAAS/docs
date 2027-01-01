@@ -16,7 +16,7 @@ The pages are under **Certificate & ID Card**.
 
 ## Building a Certificate Template {#building-a-certificate-template}
 
-1. Go to **Certificate Template** and click **Create Certificate**
+1. Go to **Certificate & ID Card → Certificate Template** and click **Create Certificate**
 2. Enter the **Certificate Name** and choose **Student Certificate** or **Staff Certificate**
 3. In the canvas settings, choose **Landscape**, **Portrait** or your own size
 4. Upload a **Background Image**, for example your border
@@ -36,7 +36,7 @@ The pages are under **Certificate & ID Card**.
 | **Images** | School logo, signature, picture of the person |
 | **Rich Text** | Your own sentences, with data fields inside them |
 
-The logo and signature come from **System Settings → General Settings**. Upload them there first.
+The logo and signature come from **Settings → System Settings → General Settings**. Upload them there first.
 
 Use a computer for this. The designer needs a large screen.
 
@@ -44,7 +44,7 @@ Use a computer for this. The designer needs a large screen.
 
 ## Issuing Student Certificates {#issuing-student-certificates}
 
-1. Go to **Student Certificate**
+1. Go to **Certificate & ID Card → Student Certificate**
 2. Select the **Certificate Template** and the **Class Section**
 3. For a certificate with results, also select the **Exam**, and check that you are in the right session year
 4. Tick the students
@@ -56,7 +56,7 @@ Use a computer for this. The designer needs a large screen.
 
 ## Issuing Staff Certificates {#issuing-staff-certificates}
 
-1. Go to **Staff Certificate**
+1. Go to **Certificate & ID Card → Staff Certificate**
 2. Select the template
 3. Tick the staff members and click **Generate**
 

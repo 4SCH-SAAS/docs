@@ -18,7 +18,7 @@ These screens are under **Institutional finance → Fees**. They are available i
 
 Use relief for scholarships, sibling discounts, hardship cases and similar reductions.
 
-1. Go to **Fees → Relief**
+1. Go to **Institutional finance → Fees → Relief**
 2. Select the **Class** and the **Student**. You see the student's dues and any relief already active
 3. Select the fee structure
 4. Choose what the relief applies to: **Compulsory fees only** or **Optional fees only**
@@ -44,7 +44,7 @@ With **Manual Payment**, parents pay outside the app, for example by bank transf
 
 ### Switch It On
 
-1. Go to **System Settings → Payment Settings**
+1. Go to **Settings → System Settings → Payment Settings**
 2. Under **Manual Payment**, set the status to enabled
 3. Enter your **Bank Details & Payment Instructions**, and upload a QR code if you have one
 4. Save
@@ -59,7 +59,7 @@ The payment shows as **Under Review** until you decide. The parent can't start a
 
 ### Review a Payment
 
-1. Go to **Fees → Student Fees**
+1. Go to **Institutional finance → Fees → Student Fees**
 2. Set **Payment Method** to **Manual** and **Review status** to **Under Review**
 3. Open the payment and compare the receipt with your bank statement
 4. Set it to **Approved**, or to **Rejected** with a reason

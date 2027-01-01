@@ -35,13 +35,13 @@ In the staff app, use **Academics → Message → Manage Notification**.
 
 ## Reminders and WhatsApp
 
-Automatic reminders for fees, exams and assignments are under **System Settings → Reminders**. See [Reminders & WhatsApp](./reminders-and-whatsapp.md).
+Automatic reminders for fees, exams and assignments are under **Settings → System Settings → Reminders**. See [Reminders & WhatsApp](./reminders-and-whatsapp.md).
 
 ---
 
 ## Emails {#email-notifications}
 
-4SCH sends emails for new accounts, password resets and rejected applications. You can change the wording under **System Settings → Email Template**. Click the buttons under the text to add details such as the name or password.
+4SCH sends emails for new accounts, password resets and rejected applications. You can change the wording under **Settings → System Settings → Email Template**. Click the buttons under the text to add details such as the name or password.
 
 Email is sent by 4SCH. Schools don't need to set up a mail server.
 
@@ -53,7 +53,7 @@ See [Emails from 4SCH](./emails.md) for a picture of every email and who gets it
 
 ## The Notification Settings Page {#push-notifications}
 
-**System Settings → Notification Settings** is only for schools that have **their own mobile app**. It asks for the Firebase project and service file of that app.
+**Settings → System Settings → Notification Settings** is only for schools that have **their own mobile app**. It asks for the Firebase project and service file of that app.
 
 If your school uses the normal 4SCH apps, leave this page empty. Notifications work without it.
 

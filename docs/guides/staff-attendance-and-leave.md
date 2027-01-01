@@ -44,7 +44,7 @@ If your staff punch in themselves, read [QR Staff Attendance](./qr-staff-attenda
 
 Staff only ask for leave. 4SCH decides how many days are CL and how many are LWP, from the rules you set.
 
-1. Go to **System Settings → Leave Settings**. The rules are for one session year
+1. Go to **Settings → System Settings → Leave Settings**. The rules are for one session year
 2. Enter how many CL days staff get in a year
 3. Choose how CL is given: **Every month**, in equal parts, or **All at the start**
 4. For monthly CL, choose whether unused days expire at the end of the month
@@ -65,7 +65,7 @@ Parents can't ask for [student leave](./student-leave.md) either until the leave
 
 ## Asking for Leave
 
-On the website, go to **Leave → Apply Leave**. In the staff app, go to **Academics → Leave → Apply Leave**.
+On the website, go to **Personnel management → Leave → Apply Leave**. In the staff app, go to **Academics → Leave → Apply Leave**.
 
 1. Choose the first and last day
 2. For each day, choose full day, first half or second half
@@ -82,7 +82,7 @@ You see an estimate of how much will be CL and how much LWP. The final split is 
 
 ## Approving or Rejecting Leave {#approving-or-rejecting-leave}
 
-1. Go to **Staff Management → Staff Leave**, or **Leave → Staff Leave** in the staff app
+1. Go to **Personnel management → Staff Leave → Staff Leave**, or **Leave → Staff Leave** in the staff app
 2. Open the request and check the dates, the reason and the **Counted as** column
 3. Set it to **Approved** or **Rejected**
 

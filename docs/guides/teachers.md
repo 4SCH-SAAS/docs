@@ -27,19 +27,19 @@ Change your first password as soon as you can. On the website, click your name a
 
 | Task | Website | Staff app, under **Academics** |
 |---|---|---|
-| Timetable | **Timetable → Teacher Timetable** | **My Timetable** |
-| Student attendance | **Attendance** | **Attendance** |
-| Lessons and topics | **Subject Lesson** | **Subject Lesson** |
-| Assignments | **Assignment** | **Student Assignment** |
-| Offline exam marks | **Offline Exam** | **Offline Exam** |
-| Online exams | **Online Exam** | Website only |
-| Results and remarks | **Result Assessments** | **Result Assessments** |
-| Announcements | **Announcement** | **Message** |
-| Student diary | **Student Diary** | **Student Diary** |
-| Your leave | **Leave** | **Leave** |
-| Student leave | **Student Leave** | **Leave → Student Leave** |
-| Tasks | **Tasks** | **My Task** |
-| Payslips | **Payroll Slips** | **Payroll** |
+| Timetable | **Schedule & attendance → Timetable → Teacher Timetable** | **My Timetable** |
+| Student attendance | **Schedule & attendance → Attendance** | **Attendance** |
+| Lessons and topics | **Academic management → Subject Lesson** | **Subject Lesson** |
+| Assignments | **Exam & performance → Assignment** | **Student Assignment** |
+| Offline exam marks | **Exam & performance → Offline Exam** | **Offline Exam** |
+| Online exams | **Exam & performance → Online Exam** | Website only |
+| Results and remarks | **Exam & performance → Result Assessments** | **Result Assessments** |
+| Announcements | **Communication & media → Announcement** | **Message** |
+| Student diary | **Communication & media → Student Diary** | **Student Diary** |
+| Your leave | **Personnel management → Leave** | **Leave** |
+| Student leave | **Schedule & attendance → Student Leave** | **Leave → Student Leave** |
+| Tasks | **Personnel management → Tasks** | **My Task** |
+| Payslips | **Personnel management → Payroll Slips** | **Payroll** |
 
 You see only the classes and subjects your School Admin gave you. If one is missing, ask them to check [Teacher Subject Assignment](./teacher-subject-assignment.md).
 
@@ -51,7 +51,7 @@ You see only the classes and subjects your School Admin gave you. If one is miss
 
 Only the **Class Teacher** takes attendance for a section.
 
-1. Open **Attendance → Add Attendance**
+1. Open **Schedule & attendance → Attendance → Add Attendance**
 2. Choose the class section and date
 3. Click **Mark all present**, then change only the students who are **Absent** or on **Leave**
 4. Tick the option to notify the guardian if a student is absent
@@ -92,7 +92,7 @@ Create assignments, check the work and give points and feedback. See [Assignment
 
 You can enter CA marks, such as CA1, at any time during the term. Exam marks open after the last exam date in the timetable.
 
-1. On the website, open **Offline Exam → Upload Exam Marks**. In the app, open **Offline Exam → Exam Result**
+1. On the website, open **Exam & performance → Offline Exam → Upload Exam Marks**. In the app, open **Academics → Offline Exam → Exam Result**
 2. Choose the class section, exam and subject
 3. Choose the **Assessment Type** if the exam has continuous assessment, for example CA1. On the website, the students then appear by themselves
 4. Type the marks. On the website, **Enter** goes to the next student. A mark that is higher than allowed turns red
@@ -128,8 +128,8 @@ Be careful with personal topics. Write about facts, and invite the parent to a m
 
 ## Class Reports {#class-reports}
 
-- **Attendance → View Attendance** and **Month Wise**
-- **Offline Exam → Exam Result** for marks
+- **Schedule & attendance → Attendance → View Attendance** and **Month Wise**
+- **Exam & performance → Offline Exam → Exam Result** for marks
 - In the app, open **Class Section** and tap a student for their profile, attendance and results
 
 ![The timetable of one teacher for the week](/img/guides/teacher-timetable.webp)
@@ -146,7 +146,7 @@ Add a meeting link to one of your periods, once or repeated. See [Online Classes
 
 - **My Attendance** shows your record, month by month
 - If your school uses QR codes, open **QR Attendance** in the app to punch in and out. See [QR Staff Attendance](./qr-staff-attendance.md)
-- **Leave → Apply Leave** sends a request, and **Leave Report** on the website shows your balance. See [Staff Attendance & Leave](./staff-attendance-and-leave.md)
+- **Personnel management → Leave → Apply Leave** sends a request, and **Leave Report** on the website shows your balance. See [Staff Attendance & Leave](./staff-attendance-and-leave.md)
 - As class teacher, you decide leave requests for your students under **Student Leave**. See [Student Leave](./student-leave.md)
 
 ---

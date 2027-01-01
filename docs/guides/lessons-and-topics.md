@@ -20,7 +20,7 @@ The School Admin and the teacher of the subject. Teachers see only their own cla
 
 ## Creating a Lesson {#creating-a-lesson}
 
-1. On the website, go to **Subject Lesson → Create Lesson**. In the staff app, go to **Subject Lesson → Manage Lesson**
+1. On the website, go to **Academic management → Subject Lesson → Create Lesson**. In the staff app, go to **Subject Lesson → Manage Lesson**
 2. Choose the class, one or more class sections, and the subject
 3. Enter the lesson name and description
 4. Add study material if you have it
@@ -32,7 +32,7 @@ The School Admin and the teacher of the subject. Teachers see only their own cla
 
 ## Creating a Topic
 
-1. Go to **Create Topic**, or **Manage Topic** in the app
+1. Go to **Academic management → Subject Lesson → Create Topic**, or **Manage Topic** in the app
 2. Choose the class, section, subject and lesson
 3. Enter the topic name and description, add study material and submit
 

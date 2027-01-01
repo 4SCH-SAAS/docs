@@ -50,7 +50,7 @@ CA is optional. Exams without CA work as normal [offline exams](./offline-exams.
 
 ### Step 1: Create the Term Exam
 
-1. Go to **Offline Exam → Manage Term Exams**
+1. Go to **Exam & performance → Offline Exam → Manage Term Exams**
 2. Click **Create Term Exam**
 3. Enter the name, session year, start date and end date
 4. Submit
@@ -61,7 +61,7 @@ A term exam with linked exams can't be deleted.
 
 ### Step 2: Create the Exam
 
-1. Go to **Offline Exam → Manage Exam**
+1. Go to **Exam & performance → Offline Exam → Manage Exam**
 2. Enter the name and select the classes
 3. Select the **Term Exam**
 4. Enter the **Exam Weightage**, for example 60
@@ -89,7 +89,7 @@ Before teachers start, the School Admin must have:
 - Created the exam and configured its CAs
 - Added the subject to the exam timetable. The date can still change later
 
-1. Go to **Offline Exam → Upload Exam Marks**
+1. Go to **Exam & performance → Offline Exam → Upload Exam Marks**
 2. Choose the class section, exam and subject
 3. Choose the **Assessment Type**, for example CA1. The students appear by themselves
 4. Type the marks

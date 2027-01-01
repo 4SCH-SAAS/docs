@@ -33,13 +33,13 @@ Sign in at [ng.4sch.com/login](https://ng.4sch.com/login) with your email, passw
 
 ### Step 1: Create Fee Types
 
-Go to **Fees → Fees Type** and add a name for everything you charge, such as Tuition, Exam Fee or Uniform.
+Go to **Institutional finance → Fees → Fees Type** and add a name for everything you charge, such as Tuition, Exam Fee or Uniform.
 
 ![The list of fee types with name and description](/img/guides/fees-type.webp)
 
 ### Step 2: Create the Fee
 
-1. Go to **Fees → Manage Fee**
+1. Go to **Institutional finance → Fees → Manage Fee**
 2. Enter a **Prefix Name**, for example "First Term 2026/2027". The class name is added to it
 3. Select one or more **Classes**
 4. Under **Compulsory Fees**, add the fee types and amounts
@@ -62,7 +62,7 @@ Once someone has paid, changing a fee is difficult. Check the amounts and dates 
 
 ### Collecting Cash or a Cheque
 
-1. Go to **Fees → Student Fees**
+1. Go to **Institutional finance → Fees → Student Fees**
 2. Choose the fee at the top and find the student. The three boxes show the total, collected and pending fees
 3. Click the action button at the end of the student's row and choose **Compulsory Fees** or **Optional Fees**
 
@@ -102,7 +102,7 @@ After a payment, open the student in **Student Fees** to download the **receipt*
 
 - In **Student Fees**, set **Status** to **Unpaid** or **Partial Paid** to see who still owes
 - Send a notification to **Over Due Fees** under **Communication & media → Notification**
-- Switch on automatic fee reminders under **System Settings → Reminders**. See [Reminders & WhatsApp](./reminders-and-whatsapp.md)
+- Switch on automatic fee reminders under **Settings → System Settings → Reminders**. See [Reminders & WhatsApp](./reminders-and-whatsapp.md)
 
 The School Admin's dashboard also lists **Fees Over Due**. From there, the admin can deactivate a student's account. Agree with your school's leadership before anyone does this.
 
@@ -120,7 +120,7 @@ The School Admin's dashboard also lists **Fees Over Due**. From there, the admin
 
 | Question | Where to look |
 |---|---|
-| Who has paid this fee | **Fees → Student Fees** |
+| Who has paid this fee | **Institutional finance → Fees → Student Fees** |
 | What did we spend this month | **Reports → Expense Report** |
 | What did we receive this month | **Reports → Income Report** |
 | Did we end the year with more than we spent | **Reports → Financial Summary Report** |

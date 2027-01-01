@@ -42,8 +42,8 @@ Find your problem below. If you need more help, see [Contact & Support](./contac
 | A menu is missing | Your role, and the school's plan |
 | "Purchase … to Continue Using This Functionality" | The plan does not include this feature |
 | Lists are empty | The session year and semester at the top of the page |
-| A teacher sees no class | **Academics → Class Section & Teachers** |
-| A student sees no elective subject | **Students → Assign Elective Subject** |
+| A teacher sees no class | **Academic management → Academics → Class Section & Teachers** |
+| A student sees no elective subject | **Academic management → Students → Assign Elective Subject** |
 | A child is missing in the parent's app | The guardian's email address on the student's record |
 
 ---

@@ -34,7 +34,7 @@ Cards that already have the code keep working if you change these settings later
 
 ### 2. Switch It On
 
-1. Go to **Student Entry & Exit → Settings**
+1. Go to **Schedule & attendance → Student Entry & Exit → Settings**
 2. Switch on **Enable Student Entry & Exit**
 3. Enter the **Grace minutes**. A student scanned later than the start time plus these minutes is tagged **Late entry**
 4. Switch on **Record exit** if you also want to scan students when they leave

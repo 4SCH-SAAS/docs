@@ -38,16 +38,17 @@ Do these steps in order. Each one needs the one before it.
 
 | Step | Where | What to do |
 |---|---|---|
-| 1 | **System Settings → General Settings** | Enter the school's name, contacts, logo and time zone |
-| 2 | **System Settings → Session Year** | Create the school year and make it the default |
-| 3 | **Academics → Medium, Section, Shift, Stream, Semester** | Create the building blocks you need |
-| 4 | **Academics → Subject** | Add the subjects |
-| 5 | **Academics → Class** | Create classes with their sections |
-| 6 | **Academics → Class Subject** | Give each class its core and elective subjects |
-| 7 | **Teacher → Manage Teacher** | Add the teachers |
-| 8 | **Academics → Class Section & Teachers** | Choose class teachers and subject teachers |
-| 9 | **Students** | Add students and their guardians |
-| 10 | **Fees**, **Timetable**, **Exams** | Set up the rest |
+| 1 | **Settings → System Settings → General Settings** | Enter the school's name, contacts, logo and time zone |
+| 2 | **Settings → System Settings → Session Year** | Create the school year and make it the default |
+| 3 | **Academic management → Academics**: **Medium**, **Section**, **Shift**, **Stream**, **Semester** | Create the building blocks you need |
+| 4 | **Academic management → Academics → Subject** | Add the subjects |
+| 5 | **Academic management → Academics → Class** | Create classes with their sections |
+| 6 | **Academic management → Academics → Syllabus** | Create a syllabus for each subject of the class |
+| 7 | **Academic management → Academics → Class Subject** | Give each class its core and elective subjects |
+| 8 | **Academic management → Teacher → Manage Teacher** | Add the teachers |
+| 9 | **Academic management → Academics → Class Section & Teachers** | Choose class teachers and subject teachers |
+| 10 | **Academic management → Students** | Add students and their guardians |
+| 11 | **Institutional finance → Fees**, **Schedule & attendance → Timetable**, **Exam & performance** | Set up the rest |
 
 **Step 2, session year.** Give the year a name and enter its first and last day.
 
@@ -57,7 +58,9 @@ Do these steps in order. Each one needs the one before it.
 
 ![The Class page with the class name, shift, stream and sections](/img/guides/admin-class.webp)
 
-**Step 8, teachers.** Each row shows the class teacher and the teacher of every subject. Click the pencil to change them.
+**Step 6, syllabus.** Select the class. For a new class every subject is ticked, so untick the ones it does not take, then click **Save Syllabuses**. A subject without a syllabus can't be added to the class.
+
+**Step 9, teachers.** Each row shows the class teacher and the teacher of every subject. Click the pencil to change them.
 
 ![The Class Section and Teachers page with class teachers and subject teachers](/img/guides/admin-class-teachers.webp)
 
@@ -93,9 +96,9 @@ After you accept an application, open **Student Details** and activate the stude
 
 ### Teachers and Staff
 
-- **Teacher → Manage Teacher** adds teachers. **Bulk Upload** adds many from a file
-- **Staff Management → Staff** adds other staff and gives them a role
-- **Staff Management → Role & Permission** decides what each role can see and do. See [Roles & Permissions](../reference/roles-permissions.md)
+- **Academic management → Teacher → Manage Teacher** adds teachers. **Bulk Upload** adds many from a file
+- **Personnel management → Staff Management → Staff** adds other staff and gives them a role
+- **Personnel management → Staff Management → Role & Permission** decides what each role can see and do. See [Roles & Permissions](../reference/roles-permissions.md)
 
 You can set each person's salary, allowances, deductions and staff shift on their form.
 
@@ -106,7 +109,7 @@ When someone leaves, **deactivate** the account. This keeps their records. New u
 ### Promoting Students at the End of the Year
 
 1. Create the new session year first
-2. Go to **Students → Promote students**
+2. Go to **Academic management → Students → Promote students**
 3. Choose the current class section, then the new session year and class section
 4. For each student, set the result (pass or fail) and whether they continue or leave
 5. Click **Save changes**
@@ -151,7 +154,7 @@ The full steps are in the [Accountant Guide](./accountant.md) and in [Fee Relief
 
 ### Payment Gateway Setup {#payment-gateway-setup}
 
-1. Go to **System Settings → Payment Settings**
+1. Go to **Settings → System Settings → Payment Settings**
 2. Choose your **Currency**
 3. Enter the keys from **Paystack**, **Flutterwave**, **Stripe** or **Razorpay**, and enable the one you use
 4. Copy the webhook URL shown on the page into your account with the provider
@@ -256,6 +259,6 @@ You may have reached the limit of a prepaid plan. Deactivate students who left, 
 
 ### Teachers Don't See Their Class
 
-Check **Academics → Class Section & Teachers**, and check that the right session year is the default.
+Check **Academic management → Academics → Class Section & Teachers**, and check that the right session year is the default.
 
 More help: [Troubleshooting](../support/troubleshooting.md) and [Contact Support](../support/contact-support.md).
