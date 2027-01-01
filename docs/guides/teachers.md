@@ -51,9 +51,11 @@ You see only the classes and subjects your School Admin gave you. If one is miss
 
 Only the **Class Teacher** takes attendance for a section.
 
+<Video id="teachers-02" />
+
 1. Open **Schedule & attendance → Attendance → Add Attendance**
 2. Choose the class section and date
-3. Click **Mark all present**, then change only the students who are **Absent** or on **Leave**
+3. On a new day every student starts as **Present**. Change only the students who are **Absent** or on **Leave**
 4. Tick the option to notify the guardian if a student is absent
 5. Check the totals at the bottom and click **Submit**
 
@@ -63,7 +65,7 @@ If the section has a day off, tick **Holiday** instead.
 
 - **Find a student** searches the list. What you already chose stays
 - **Not saved yet** means that you still have to submit. 4SCH warns you before unsaved changes are lost
-- **Mark all present** does not change students on leave. If you choose **Leave** yourself, 4SCH also records an approved leave for that day
+- To start again, click **Mark all present**. It does not change students on leave. If you choose **Leave** yourself, 4SCH also records an approved leave for that day
 - To correct a day, open the same date, change it and submit again
 - If your school scans ID cards at the gate, the list is filled in for you. Check it before you submit
 - Students with approved leave are already shown as **Leave**. If a student with one day of leave comes to school anyway, mark them present and the leave is removed. For a leave of several days, ask the school to change the leave first

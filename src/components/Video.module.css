@@ -1,0 +1,69 @@
+.video {
+  max-width: 640px;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.screen {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid #b4bcc8;
+  border-radius: 8px;
+  background: #10233f;
+}
+
+html[data-theme='dark'] .screen {
+  border-color: #56606f;
+}
+
+.screen a {
+  display: block;
+  height: 100%;
+}
+
+.screen a:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: -3px;
+}
+
+.screen iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* The box has the border already, so not the one that pictures in the guides get */
+:global(.theme-doc-markdown) .screen a img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* Over the screen on the right of the picture, so that it never covers the title */
+.play {
+  position: absolute;
+  top: 50%;
+  left: 76%;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(16, 35, 63, 0.88);
+  color: #fff;
+  transform: translate(-50%, -50%);
+}
+
+.screen a:hover /* Over the screen on the right of the picture, so that it never covers the title */
+.play {
+  background: #10233f;
+}
+
+.video figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}

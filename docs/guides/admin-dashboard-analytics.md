@@ -10,6 +10,8 @@ keywords: [admin dashboard, analytics, KPIs, metrics, school statistics, dashboa
 
 The dashboard is the first page after you sign in. It shows how your school is doing today.
 
+<Video id="setup-01" />
+
 ---
 
 ## What You See {#key-metrics}
