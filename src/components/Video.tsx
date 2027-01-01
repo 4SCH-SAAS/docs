@@ -14,18 +14,40 @@ type Entry = {
   guide?: string;
 };
 
+const YOUTUBE = 'https://www.youtube-nocookie.com';
+
 /**
  * A tutorial video. Only a picture from this site loads with the page; YouTube is contacted after a click.
+ * The picture stays in front until the video really plays, so that nobody looks at an empty box.
  * The list in src/data/videos.json holds public videos only, so an ID that is not public shows nothing.
  */
 export default function Video({ id, inList = false }: { id: string; inList?: boolean }) {
-  const [playing, setPlaying] = useState(false);
+  const [state, setState] = useState<'picture' | 'waiting' | 'playing'>('picture');
   const player = useRef<HTMLIFrameElement>(null);
   const picture = useBaseUrl(`/img/videos/${id}.webp`);
   const pictureAddress = useBaseUrl(`/img/videos/${id}.webp`, { absolute: true });
   useEffect(() => {
-    if (playing) player.current?.focus();
-  }, [playing]);
+    if (state !== 'waiting') return undefined;
+    player.current?.focus();
+    const listen = (e: MessageEvent) => {
+      if (e.source !== player.current?.contentWindow || typeof e.data !== 'string') return;
+      try {
+        const { event, info } = JSON.parse(e.data);
+        const now = event === 'onStateChange' ? info : info?.playerState;
+        // 1 is playing, 2 paused, 5 ready for a press of its own button
+        if (event === 'onError' || [1, 2, 5].includes(now)) setState('playing');
+      } catch {
+        // Not a message of the player
+      }
+    };
+    window.addEventListener('message', listen);
+    // If YouTube never says that it plays, show whatever it has to say
+    const late = setTimeout(() => setState('playing'), 6000);
+    return () => {
+      window.removeEventListener('message', listen);
+      clearTimeout(late);
+    };
+  }, [state]);
 
   const video = (videos as Record<string, Entry>)[id];
   if (!video) return null;
@@ -34,7 +56,24 @@ export default function Video({ id, inList = false }: { id: string; inList?: boo
   const seconds = video.seconds % 60;
   const length = `${minutes}:${String(seconds).padStart(2, '0')}`;
   const watch = `https://www.youtube.com/watch?v=${video.youtubeId}`;
-  const embed = `https://www.youtube-nocookie.com/embed/${video.youtubeId}`;
+  const embed = `${YOUTUBE}/embed/${video.youtubeId}`;
+  const cover = (
+    <>
+      <img src={picture} alt="" width={960} height={540} loading="lazy" />
+      <span className={styles.play} aria-hidden="true">
+        {state === 'picture' ? (
+          <svg viewBox="0 0 24 24">
+            <path d="M8 5v14l11-7z" fill="currentColor" />
+          </svg>
+        ) : (
+          <span className={styles.waiting} />
+        )}
+      </span>
+      <span className={styles.length} aria-hidden="true">
+        {length}
+      </span>
+    </>
+  );
 
   return (
     <figure className={styles.video}>
@@ -56,33 +95,40 @@ export default function Video({ id, inList = false }: { id: string; inList?: boo
         </Head>
       )}
       <div className={styles.screen}>
-        {playing ? (
+        {state !== 'picture' && (
           <iframe
             ref={player}
-            src={`${embed}?autoplay=1&rel=0`}
+            src={`${embed}?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}`}
             title={`Video: ${video.title}`}
+            onLoad={() =>
+              player.current?.contentWindow?.postMessage(
+                JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }),
+                YOUTUBE,
+              )
+            }
             allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
             referrerPolicy="strict-origin-when-cross-origin"
             allowFullScreen
           />
-        ) : (
+        )}
+        {state === 'picture' ? (
           // A real link, so that it also works before the page's scripts have loaded
           <a
+            className={styles.cover}
             href={watch}
             aria-label={`Play the video: ${video.title}, ${minutes} min ${seconds} s`}
             onClick={(event) => {
               if (event.ctrlKey || event.metaKey || event.shiftKey) return;
               event.preventDefault();
-              setPlaying(true);
+              setState('waiting');
             }}
           >
-            <img src={picture} alt="" width={960} height={540} loading="lazy" />
-            <span className={styles.play} aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="30" height="30">
-                <path d="M8 5v14l11-7z" fill="currentColor" />
-              </svg>
-            </span>
+            {cover}
           </a>
+        ) : (
+          <div className={`${styles.cover} ${styles.leaving}`} data-gone={state === 'playing'}>
+            {cover}
+          </div>
         )}
       </div>
       <figcaption>

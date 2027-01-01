@@ -27,6 +27,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ### Changed
 
+- Guides: videos have a clear play button, and their picture stays until the video plays.
 - Guides: attendance steps now say that every student starts as Present on a new day.
 - Emails use more of the screen on phones.
 - Guides: phone pictures are shown in a phone frame.
