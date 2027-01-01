@@ -16,24 +16,36 @@ html[data-theme='dark'] .screen {
   border-color: #56606f;
 }
 
-.screen a {
+.cover {
+  position: absolute;
+  inset: 0;
   display: block;
-  height: 100%;
 }
 
-.screen a:focus-visible {
+.leaving {
+  pointer-events: none;
+  transition: opacity 0.3s;
+}
+
+.leaving[data-gone='true'] {
+  opacity: 0;
+}
+
+.cover:focus-visible {
   outline: 3px solid var(--ifm-color-primary);
   outline-offset: -3px;
 }
 
 .screen iframe {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
 }
 
 /* The box has the border already, so not the one that pictures in the guides get */
-:global(.theme-doc-markdown) .screen a img {
+:global(.theme-doc-markdown) .cover img {
   display: block;
   width: 100%;
   height: 100%;
@@ -47,20 +59,61 @@ html[data-theme='dark'] .screen {
 .play {
   position: absolute;
   top: 50%;
-  left: 76%;
+  left: 74%;
   display: grid;
   place-items: center;
-  width: 64px;
-  height: 64px;
+  width: clamp(52px, 13%, 76px);
+  aspect-ratio: 1;
   border-radius: 50%;
-  background: rgba(16, 35, 63, 0.88);
+  background: rgba(10, 31, 68, 0.5);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.95);
   color: #fff;
   transform: translate(-50%, -50%);
+  transition: transform 0.15s;
 }
 
-.screen a:hover /* Over the screen on the right of the picture, so that it never covers the title */
-.play {
-  background: #10233f;
+.play svg {
+  width: 58%;
+  height: 58%;
+}
+
+a.cover:hover .play {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.waiting {
+  width: 50%;
+  aspect-ratio: 1;
+  border: 4px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: turn 1s linear infinite;
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.length {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 0.3rem 0.45rem;
+  border-radius: 4px;
+  background: rgba(10, 31, 68, 0.9);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .leaving,
+  .play {
+    transition: none;
+  }
 }
 
 .video figcaption {
