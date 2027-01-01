@@ -507,6 +507,7 @@ const config = {
             {label: '📖 All Documentation', to: '/'},
           ],
         },
+        {to: '/intro/learn-by-video', label: 'Videos', position: 'left'},
         {to: '/changelog', label: "What's New", position: 'left'},
         {to: '/support/faq', label: 'Support', position: 'left'},
         {

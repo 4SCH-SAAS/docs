@@ -10,6 +10,7 @@ const sidebars = {
         'intro/user-roles',
         'intro/quick-start',
         'intro/getting-started',
+        'intro/learn-by-video',
       ],
     },
     {

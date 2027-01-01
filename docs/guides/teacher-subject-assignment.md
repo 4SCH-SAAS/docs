@@ -16,6 +16,8 @@ Teachers see only the classes and subjects you give them. This page shows how to
 
 Every subject of a class needs a **syllabus**. Without one, you can't add the subject to the class.
 
+<Video id="setup-07" />
+
 1. Go to **Academic management → Academics → Syllabus**
 2. Under **Select Class**, choose the class. 4SCH lists all subjects
 3. Tick the subjects this class takes. For a new class all of them are ticked: untick the box at the top, then tick only the ones you need
@@ -43,6 +45,8 @@ If the class uses semesters, do this for each semester.
 ---
 
 ## Step 3: Choose the Teachers
+
+<Video id="setup-08" />
 
 1. Go to **Academic management → Academics → Class Section & Teachers**
 2. Open the class section

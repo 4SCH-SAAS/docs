@@ -103,5 +103,6 @@ You can open the page but not do this action. Ask your School Admin.
 
 ## Related Reading
 
+- [Learn 4SCH by Video](../intro/learn-by-video.md#office-and-support-staff)
 - [Roles & Permissions](../reference/roles-permissions.md)
 - [Troubleshooting](../support/troubleshooting.md)

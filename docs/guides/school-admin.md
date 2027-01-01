@@ -10,6 +10,8 @@ sidebar_position: 1
 
 This guide follows the menu you see when you sign in to the website as **School Admin**. Each section is short and links to a full page when there is one.
 
+<Video id="setup-02" />
+
 :::note Your menu may look different
 Some menu items appear only if your plan includes them, or if your role has permission. If something is missing, check **Subscription & Plans** first, then **Role & Permission**.
 :::
