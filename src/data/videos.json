@@ -55,6 +55,22 @@
     "published": "2027-01-01T15:03:03Z",
     "guide": "/intro/quick-start/"
   },
+  "setup-07": {
+    "youtubeId": "jkafKrkwmFo",
+    "title": "Give Each Class Its Subjects",
+    "description": "Assign subjects to a class in 4SCH. Create the syllabus for each subject first, then add the core subjects and the elective groups.",
+    "seconds": 99,
+    "published": "2027-01-01T18:34:47Z",
+    "guide": "/guides/teacher-subject-assignment/"
+  },
+  "setup-08": {
+    "youtubeId": "qLe_YQyHpoA",
+    "title": "Assign Class and Subject Teachers",
+    "description": "Choose class teachers and subject teachers for each section in 4SCH, so that everyone sees the right classes and subjects.",
+    "seconds": 63,
+    "published": "2027-01-01T18:34:49Z",
+    "guide": "/guides/teacher-subject-assignment/"
+  },
   "start-01": {
     "youtubeId": "_e0UZLoucR8",
     "title": "What Is 4SCH?",

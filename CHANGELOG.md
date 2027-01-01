@@ -18,7 +18,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ### Added
 
-- Guides: the video "What Is 4SCH?" on the first page, and the videos about class sections and school subjects.
+- Guides: the video "What Is 4SCH?" on the first page, and the videos about class sections, school subjects, the subjects of a class and its teachers.
 - Guides: the page "Learn 4SCH by Video", with the videos for each role in the order to watch them, and the videos about setting up a school.
 - Guides: the first four videos, on the pages for the dashboard, student admission, creating a fee and class attendance.
 - Guides: a page with a picture of every email 4SCH sends, and who gets it.
