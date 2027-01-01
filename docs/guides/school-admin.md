@@ -88,6 +88,8 @@ See [Session Year Setup](./session-year-calendar-setup.md) and [Teacher Subject 
 
 On **Students Admission**, choose the class section first, then fill in the student's details and the guardian's details further down.
 
+<Video id="students-01" />
+
 ![The Students Admission form with the GR number, class section, status and personal details](/img/guides/admin-admission.webp)
 
 :::note Accepted applicants start as inactive

@@ -1,0 +1,30 @@
+{
+  "fees-02": {
+    "youtubeId": "E6X9pjYpo84",
+    "title": "Create a Fee for a Term",
+    "description": "Set up school fees for a term in 4SCH. Add a fee type, choose the classes, enter the amounts, the due date and the late charge, and add optional fees.",
+    "seconds": 104,
+    "published": "2027-01-01T00:56:07Z"
+  },
+  "setup-01": {
+    "youtubeId": "GKNLiGur3a0",
+    "title": "A Tour of Your Dashboard",
+    "description": "Take a tour of the 4SCH school admin dashboard. See your totals, income and expense, staff on leave, attendance, exam results and fees on one page, and learn how to find any menu fast.",
+    "seconds": 77,
+    "published": "2026-12-31T17:02:41Z"
+  },
+  "students-01": {
+    "youtubeId": "wTRBCH8roHY",
+    "title": "Admit One Student",
+    "description": "Student admission in 4SCH takes one form. Choose the class, add the student and the guardian, then find the new student in your list.",
+    "seconds": 96,
+    "published": "2027-01-01T00:56:04Z"
+  },
+  "teachers-02": {
+    "youtubeId": "9SOsga-JcbE",
+    "title": "Take Class Attendance",
+    "description": "Take class attendance online in 4SCH. Every student starts as Present, so you change only the students who are away, tell guardians and submit.",
+    "seconds": 64,
+    "published": "2027-01-01T00:56:24Z"
+  }
+}

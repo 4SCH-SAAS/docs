@@ -39,6 +39,8 @@ Go to **Institutional finance → Fees → Fees Type** and add a name for everyt
 
 ### Step 2: Create the Fee
 
+<Video id="fees-02" />
+
 1. Go to **Institutional finance → Fees → Manage Fee**
 2. Enter a **Prefix Name**, for example "First Term 2026/2027". The class name is added to it
 3. Select one or more **Classes**
