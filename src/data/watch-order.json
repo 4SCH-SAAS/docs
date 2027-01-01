@@ -1,0 +1,76 @@
+{
+  "owner": [
+    {
+      "name": "Keep an eye on the school",
+      "when": "First month",
+      "videos": [
+        "setup-01"
+      ]
+    }
+  ],
+  "admin": [
+    {
+      "name": "Find your way",
+      "when": "Day 1",
+      "videos": [
+        "setup-01"
+      ]
+    },
+    {
+      "name": "Build the school",
+      "when": "Week 1, in exactly this order: each step needs the one before",
+      "videos": [
+        "setup-03",
+        "setup-04"
+      ]
+    },
+    {
+      "name": "Add students and lessons",
+      "when": "Week 1 to 2",
+      "videos": [
+        "students-01"
+      ]
+    },
+    {
+      "name": "Fees and messages",
+      "when": "Before fees are due",
+      "videos": [
+        "fees-02"
+      ]
+    },
+    {
+      "name": "Everyday work",
+      "when": "Once the school is running",
+      "videos": [
+        "setup-02"
+      ]
+    }
+  ],
+  "teacher": [
+    {
+      "name": "Every day",
+      "when": "Week 1",
+      "videos": [
+        "teachers-02"
+      ]
+    }
+  ],
+  "accountant": [
+    {
+      "name": "Set up fees",
+      "when": "Before the term",
+      "videos": [
+        "fees-02"
+      ]
+    }
+  ],
+  "office": [
+    {
+      "name": "Admissions",
+      "when": "Week 1",
+      "videos": [
+        "students-01"
+      ]
+    }
+  ]
+}

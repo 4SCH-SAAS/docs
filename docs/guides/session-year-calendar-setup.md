@@ -14,6 +14,8 @@ A **session year** is your school year, for example 2026/2027. Attendance, fees,
 
 ## Creating a Session Year {#creating-session-year}
 
+<Video id="setup-04" />
+
 1. Go to **Settings → System Settings → Session Year**
 2. Enter the name, start date and end date
 3. To copy your setup from an earlier year, select it under **Migrate Data From**

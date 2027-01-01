@@ -155,6 +155,7 @@ The due date had passed when the payment was made. The charge comes from the fee
 
 ## Related Reading
 
+- [Learn 4SCH by Video](../intro/learn-by-video.md#accountant-or-bursar)
 - [Fee Relief, Manual Payments & Cheques](./fee-relief-and-manual-payments.md)
 - [School Admin Guide](./school-admin.md)
 - [Subscription Billing](./subscription-billing.md)

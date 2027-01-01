@@ -4,27 +4,55 @@
     "title": "Create a Fee for a Term",
     "description": "Set up school fees for a term in 4SCH. Add a fee type, choose the classes, enter the amounts, the due date and the late charge, and add optional fees.",
     "seconds": 104,
-    "published": "2027-01-01T00:56:07Z"
+    "published": "2027-01-01T00:56:07Z",
+    "guide": "/guides/accountant-guide/"
   },
   "setup-01": {
     "youtubeId": "GKNLiGur3a0",
     "title": "A Tour of Your Dashboard",
     "description": "Take a tour of the 4SCH school admin dashboard. See your totals, income and expense, staff on leave, attendance, exam results and fees on one page, and learn how to find any menu fast.",
     "seconds": 77,
-    "published": "2026-12-31T17:02:41Z"
+    "published": "2026-12-31T17:02:41Z",
+    "guide": "/guides/admin-dashboard-analytics/"
+  },
+  "setup-02": {
+    "youtubeId": "0xn_P80Ue4U",
+    "title": "A School Admin's Regular Work",
+    "description": "What a school admin checks in 4SCH every day, every week and every month: attendance, admissions, staff leave, school fees, announcements, reports and backups.",
+    "seconds": 80,
+    "published": "2027-01-01T04:53:11Z",
+    "guide": "/guides/school-admin/"
+  },
+  "setup-03": {
+    "youtubeId": "Z3dVRJ4XIGA",
+    "title": "Enter Your School Details",
+    "description": "Fill in your school settings in 4SCH: the school name, contact details, time zone, date format, logos and signature.",
+    "seconds": 65,
+    "published": "2027-01-01T04:52:53Z",
+    "guide": "/intro/quick-start/"
+  },
+  "setup-04": {
+    "youtubeId": "HF6kvzI9SQo",
+    "title": "Create the Session Year and Terms",
+    "description": "Create a new academic session in 4SCH, copy settings from the last one, make it the default when it starts, and add your terms.",
+    "seconds": 88,
+    "published": "2027-01-01T04:52:25Z",
+    "guide": "/guides/session-year-calendar-setup/"
   },
   "students-01": {
     "youtubeId": "wTRBCH8roHY",
     "title": "Admit One Student",
     "description": "Student admission in 4SCH takes one form. Choose the class, add the student and the guardian, then find the new student in your list.",
     "seconds": 96,
-    "published": "2027-01-01T00:56:04Z"
+    "published": "2027-01-01T00:56:04Z",
+    "guide": "/guides/school-admin/"
   },
   "teachers-02": {
     "youtubeId": "9SOsga-JcbE",
     "title": "Take Class Attendance",
     "description": "Take class attendance online in 4SCH. Every student starts as Present, so you change only the students who are away, tell guardians and submit.",
     "seconds": 64,
-    "published": "2027-01-01T00:56:24Z"
+    "published": "2027-01-01T00:56:24Z",
+    "guide": "/guides/teacher-guide/"
   }
 }

@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Head from '@docusaurus/Head';
+import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import videos from '@site/src/data/videos.json';
 import styles from './Video.module.css';
@@ -10,13 +11,14 @@ type Entry = {
   description: string;
   seconds: number;
   published: string;
+  guide?: string;
 };
 
 /**
  * A tutorial video. Only a picture from this site loads with the page; YouTube is contacted after a click.
  * The list in src/data/videos.json holds public videos only, so an ID that is not public shows nothing.
  */
-export default function Video({ id }: { id: string }) {
+export default function Video({ id, inList = false }: { id: string; inList?: boolean }) {
   const [playing, setPlaying] = useState(false);
   const player = useRef<HTMLIFrameElement>(null);
   const picture = useBaseUrl(`/img/videos/${id}.webp`);
@@ -36,20 +38,23 @@ export default function Video({ id }: { id: string }) {
 
   return (
     <figure className={styles.video}>
-      <Head>
-        <script type="application/ld+json">
-          {JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'VideoObject',
-            name: video.title,
-            description: video.description,
-            thumbnailUrl: pictureAddress,
-            uploadDate: video.published,
-            duration: `PT${minutes}M${seconds}S`,
-            embedUrl: embed,
-          })}
-        </script>
-      </Head>
+      {/* Search engines get the details from the guide page, not from the list as well */}
+      {!inList && (
+        <Head>
+          <script type="application/ld+json">
+            {JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'VideoObject',
+              name: video.title,
+              description: video.description,
+              thumbnailUrl: pictureAddress,
+              uploadDate: video.published,
+              duration: `PT${minutes}M${seconds}S`,
+              embedUrl: embed,
+            })}
+          </script>
+        </Head>
+      )}
       <div className={styles.screen}>
         {playing ? (
           <iframe
@@ -82,9 +87,13 @@ export default function Video({ id }: { id: string }) {
       </div>
       <figcaption>
         <strong>{video.title}</strong> · {length} ·{' '}
-        <a href={watch} target="_blank" rel="noopener noreferrer">
-          Watch on YouTube
-        </a>
+        {inList && video.guide ? (
+          <Link to={video.guide}>Read the guide</Link>
+        ) : (
+          <a href={watch} target="_blank" rel="noopener noreferrer">
+            Watch on YouTube
+          </a>
+        )}
       </figcaption>
     </figure>
   );

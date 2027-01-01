@@ -171,5 +171,6 @@ The exam is already published. Ask the School Admin to unpublish it, correct the
 
 ## Related Reading
 
+- [Learn 4SCH by Video](../intro/learn-by-video.md#teacher)
 - [Teacher Quick Reference](../reference/teacher-quick-reference.md)
 - [Troubleshooting](../support/troubleshooting.md)

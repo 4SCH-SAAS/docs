@@ -30,6 +30,7 @@ Use these docs to set up 4SCH and run day-to-day school operations. Start with t
 
 <div style={{display: 'flex', gap: '0.75rem', flexWrap: 'wrap', margin: '1rem 0 1.25rem'}}>
   <Link className="button button--primary" to="/intro/quick-start">Quick Start</Link>
+  <Link className="button button--secondary" to="/intro/learn-by-video">Learn by Video</Link>
   <Link className="button button--secondary" to="/support/troubleshooting">Troubleshooting</Link>
   <Link className="button button--secondary" to="/support/contact-support">Contact Support</Link>
 </div>

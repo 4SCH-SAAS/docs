@@ -8,7 +8,7 @@ keywords: [4SCH setup, school setup guide, configure school system, add students
 
 # Quick Start
 
-This page is for a **School Admin** with a new school. Work through the steps in order.
+This page is for a **School Admin** with a new school. Work through the steps in order. If you would rather watch, see [Learn 4SCH by Video](./learn-by-video.md#school-admin).
 
 :::tip Do you have an account
 If not, read [Getting Started](./getting-started.md) first.
@@ -34,6 +34,8 @@ Go to **Subscription & Plans → Subscription**. If there is no active plan, cho
 
 ## Step 2: Enter Your School Details
 
+<Video id="setup-03" />
+
 Go to **Settings → System Settings → General Settings**. Enter your contacts, country and time zone, and upload your logo and signature.
 
 ![The General Settings page with the name, code and tagline of the school](/img/guides/general-settings.webp)
@@ -45,6 +47,10 @@ Go to **Settings → System Settings → Session Year**. Enter the name and date
 ![The Session Years page with the form and the list of years](/img/guides/admin-session-year.webp)
 
 ## Step 4: Create Classes and Subjects
+
+<Video id="setup-05" />
+
+<Video id="setup-06" />
 
 Under **Academic management → Academics**, work in this order:
 
