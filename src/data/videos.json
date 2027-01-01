@@ -39,6 +39,30 @@
     "published": "2027-01-01T04:52:25Z",
     "guide": "/guides/session-year-calendar-setup/"
   },
+  "setup-05": {
+    "youtubeId": "aitKEKd31qE",
+    "title": "Create Sections, Streams and Shifts",
+    "description": "Create class sections such as A and B, streams such as Science and Arts, and shifts for different school hours in 4SCH.",
+    "seconds": 71,
+    "published": "2027-01-01T15:03:00Z",
+    "guide": "/intro/quick-start/"
+  },
+  "setup-06": {
+    "youtubeId": "rnXmR9W6UoU",
+    "title": "Create Classes and Subjects",
+    "description": "Add school subjects with a type, code and colour in 4SCH, then create classes with their sections, streams and shifts.",
+    "seconds": 66,
+    "published": "2027-01-01T15:03:03Z",
+    "guide": "/intro/quick-start/"
+  },
+  "start-01": {
+    "youtubeId": "_e0UZLoucR8",
+    "title": "What Is 4SCH?",
+    "description": "4SCH is a school management system for Nigerian schools, from Nursery to SS 3. See one school term in under two minutes: timetable, attendance, school fees, exam marks, report cards and your own school website. Some parts depend on your plan.",
+    "seconds": 105,
+    "published": "2027-01-01T15:02:40Z",
+    "guide": "/"
+  },
   "students-01": {
     "youtubeId": "wTRBCH8roHY",
     "title": "Admit One Student",

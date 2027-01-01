@@ -26,6 +26,8 @@ import StaffIcon from '@site/src/components/icons/Staff';
 
 Use these docs to set up 4SCH and run day-to-day school operations. Start with the guide that matches your role.
 
+<Video id="start-01" />
+
 **Search tip:** use short keywords such as `attendance`, `fees`, `timetable`, or `leave`.
 
 <div style={{display: 'flex', gap: '0.75rem', flexWrap: 'wrap', margin: '1rem 0 1.25rem'}}>
