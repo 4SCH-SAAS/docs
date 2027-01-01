@@ -14,7 +14,7 @@ sidebar_position: 23
 
 ## Automatic Reminders
 
-Go to **System Settings → Reminders**. Everything is off until you switch it on. Reminders then go out from **8:00 in the morning**, in your school's time zone. A student gets at most one reminder per item per day.
+Go to **Settings → System Settings → Reminders**. Everything is off until you switch it on. Reminders then go out from **8:00 in the morning**, in your school's time zone. A student gets at most one reminder per item per day.
 
 | Reminder | Sent to | Days before (default) |
 |---|---|---|
@@ -54,7 +54,7 @@ You need a Meta business account, a phone number registered for WhatsApp Busines
 
 ### Connect Your Number
 
-1. Go to **System Settings → WhatsApp** and open **Setup**
+1. Go to **Settings → System Settings → WhatsApp** and open **Setup**
 2. Follow the steps on the page and enter the **Phone Number ID** and access token from Meta
 3. Enter the names of your approved templates
 4. Click **Test Connection**

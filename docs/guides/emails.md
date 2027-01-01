@@ -64,7 +64,7 @@ If something looks wrong, don't click. [Contact support](../support/contact-supp
 | **New application** | The school's own email address | Somebody applies on the school's website |
 | **Application declined** | The parent or guardian | The school rejects an application |
 
-To stop the first one, open **Web Settings → Online Registration** and switch it off.
+To stop the first one, go to **Settings → Web Settings → Content**, open **Online Registration** and switch it off.
 
 <div style={{display: 'flex', flexWrap: 'wrap', gap: '1.5rem', alignItems: 'flex-start'}}>
   <figure style={{margin: 0, width: 280}}>
@@ -158,7 +158,7 @@ Payments made by cheque have their own short emails in the same design. See [Sub
 
 ## Changing the Wording {#wording}
 
-School admins can change three emails under **System Settings → Email Template**: welcome for staff, welcome for parents, and application declined. The logo, colours and layout stay the same.
+School admins can change three emails under **Settings → System Settings → Email Template**: welcome for staff, welcome for parents, and application declined. The logo, colours and layout stay the same.
 
 ---
 

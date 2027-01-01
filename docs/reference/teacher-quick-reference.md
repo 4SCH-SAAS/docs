@@ -15,17 +15,17 @@ Print this page or save it on your phone. The full guide is the [Teacher Guide](
 
 | Task | Website | Staff app, under **Academics** |
 |---|---|---|
-| Take attendance | **Attendance → Add Attendance** | **Attendance → Add Attendance** |
+| Take attendance | **Schedule & attendance → Attendance → Add Attendance** | **Attendance → Add Attendance** |
 | See my lessons today | Dashboard | **My Timetable** |
-| Add a lesson | **Subject Lesson → Create Lesson** | **Manage Lesson** |
-| Give homework | **Assignment → Create Assignment** | **Manage Assignment** |
-| Check homework | **Assignment Submission** | Open the assignment |
-| Enter marks | **Offline Exam → Upload Exam Marks** | **Offline Exam → Exam Result** |
-| Create an online exam | **Online Exam** | Website only |
-| Write a diary note | **Student Diary** | **Student Diary** |
+| Add a lesson | **Academic management → Subject Lesson → Create Lesson** | **Manage Lesson** |
+| Give homework | **Exam & performance → Assignment → Create Assignment** | **Manage Assignment** |
+| Check homework | **Exam & performance → Assignment → Assignment Submission** | Open the assignment |
+| Enter marks | **Exam & performance → Offline Exam → Upload Exam Marks** | **Offline Exam → Exam Result** |
+| Create an online exam | **Exam & performance → Online Exam → Manage Online Exam** | Website only |
+| Write a diary note | **Communication & media → Student Diary → Manage Diaries** | **Student Diary** |
 | Write to a parent | Not available | **Chat** |
-| Ask for leave | **Leave → Apply Leave** | **Leave → Apply Leave** |
-| Decide student leave | **Student Leave** | **Leave → Student Leave** |
+| Ask for leave | **Personnel management → Leave → Apply Leave** | **Leave → Apply Leave** |
+| Decide student leave | **Schedule & attendance → Student Leave** | **Leave → Student Leave** |
 
 ![The dashboard of a teacher with the menu on the left](/img/guides/teacher-dashboard.webp)
 

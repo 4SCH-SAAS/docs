@@ -20,7 +20,7 @@ Everything is under **Schedule & attendance → Timetable**.
 
 ## Step 1: Set Up the School Day
 
-1. Go to **Timetable → Timetable setup**
+1. Go to **Schedule & attendance → Timetable → Timetable setup**
 2. Enter the **Start Time** and **End Time**
 3. Enter the **Period length** (10 to 180 minutes)
 4. Select the **Working days**
@@ -38,11 +38,11 @@ Each shift has its own tab. Its hours come from the **Shift** page, and it can h
 
 ## Step 2: Build a Timetable by Hand
 
-1. Go to **Timetable → Class Timetable**
+1. Go to **Schedule & attendance → Timetable → Class Timetable**
 2. Click the edit button of a class section
 3. Place the subjects in the periods
 
-Teachers must already be assigned to the subjects under **Academics → Class Section & Teachers**.
+Teachers must already be assigned to the subjects under **Academic management → Academics → Class Section & Teachers**.
 
 If that is all you need, you can stop here.
 
@@ -54,7 +54,7 @@ If that is all you need, you can stop here.
 
 ### Enter the Subject Rules
 
-Go to **Timetable → Subject rules** and choose a class. For each subject, enter:
+Go to **Schedule & attendance → Timetable → Subject rules** and choose a class. For each subject, enter:
 
 | Setting | Meaning |
 |---|---|
@@ -71,7 +71,7 @@ Click **Save rules**. Use **Copy rules to...** for classes with the same plan.
 
 ### Enter Teacher Availability
 
-Go to **Timetable → Teacher availability** and choose a teacher. Click a period to switch between:
+Go to **Schedule & attendance → Timetable → Teacher availability** and choose a teacher. Click a period to switch between:
 
 - **Available**
 - **Unavailable**: the generator never uses it
@@ -83,7 +83,7 @@ You can also set **Max periods per day**. You only need to do this for teachers 
 
 ### Generate
 
-1. Go to **Timetable → Auto generate**
+1. Go to **Schedule & attendance → Timetable → Auto generate**
 2. **What to generate**: choose all class sections or only some, then a **Mode**:
    - **Full** builds new timetables
    - **Fill empty periods** keeps the current lessons and fills the gaps

@@ -34,7 +34,7 @@ Go to **Subscription & Plans → Subscription**. You see:
 - **Upcoming Changes** for the next billing cycle
 - **History** with all your bills
 
-Set your country under **System Settings → General Settings**, because it decides the tax.
+Set your country under **Settings → System Settings → General Settings**, because it decides the tax.
 
 ![The Subscription page with the bill amount, students, staff, days until renewal and the features of the plan](/img/guides/subscription.webp)
 

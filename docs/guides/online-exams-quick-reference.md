@@ -27,7 +27,7 @@ The full guide is [Online Exams](./online-exams.md).
 
 ## Teachers
 
-1. **Online Exam → Manage Online Exam**: class, section, subject, title, key, duration, start and end
+1. **Exam & performance → Online Exam → Manage Online Exam**: class, section, subject, title, key, duration, start and end
 2. **Manage Questions** or **Add Bulk Questions**: write questions
 3. Exam action menu: assign questions and marks
 4. Give students the key just before the start

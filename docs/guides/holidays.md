@@ -38,7 +38,7 @@ The date must be inside the current session year.
 
 For a holiday in only one class section, open **Add Attendance** for that section and tick **Holiday**.
 
-Your weekly days off, such as Saturday and Sunday, are not holidays. Set them under **System Settings → Leave Settings**.
+Your weekly days off, such as Saturday and Sunday, are not holidays. Set them under **Settings → System Settings → Leave Settings**.
 
 ---
 

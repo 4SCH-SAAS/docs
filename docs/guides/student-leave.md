@@ -76,11 +76,11 @@ If a parent calls the school, use **Add Leave** on the same page: choose the cla
 
 ### A parent sees a message about leave settings
 
-The leave settings of the current session year are missing. The School Admin adds them under **System Settings → Leave Settings**.
+The leave settings of the current session year are missing. The School Admin adds them under **Settings → System Settings → Leave Settings**.
 
 ### A teacher does not see any requests
 
-Only the class teacher sees requests. Check **Academics → Class Section & Teachers**.
+Only the class teacher sees requests. Check **Academic management → Academics → Class Section & Teachers**.
 
 ---
 

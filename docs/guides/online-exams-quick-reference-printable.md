@@ -14,7 +14,7 @@ Print this page for the classroom or staff room. The full guide is [Online Exams
 
 ## For Teachers
 
-1. Create the exam: **Online Exam → Manage Online Exam**
+1. Create the exam: **Exam & performance → Online Exam → Manage Online Exam**
 2. Set the exam key, duration, start and end
 3. Assign questions and enter marks
 4. Check the number of questions

@@ -16,11 +16,11 @@ The full guides are [Continuous Assessment](./continuous-assessment.md) and [CA 
 
 | Task | Who | Where |
 |---|---|---|
-| Create a term exam | School Admin | **Offline Exam → Manage Term Exams** |
+| Create a term exam | School Admin | **Exam & performance → Offline Exam → Manage Term Exams** |
 | Set weightages | School Admin | **Manage Exam** → action menu → **Configure CAs** |
-| Enter marks on the website | Teacher | **Offline Exam → Upload Exam Marks** |
+| Enter marks on the website | Teacher | **Exam & performance → Offline Exam → Upload Exam Marks** |
 | Enter marks in the app | Teacher | **Academics → Offline Exam → Exam Result** |
-| See missing marks | School Admin | **Offline Exam → Track Exam Marks** |
+| See missing marks | School Admin | **Exam & performance → Offline Exam → Track Exam Marks** |
 | Publish | School Admin | **Manage Exam** → action menu |
 | See the parts | Students and parents | **Exam Results** → **View CA Breakdown** |
 

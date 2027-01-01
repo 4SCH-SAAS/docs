@@ -14,7 +14,7 @@ A **session year** is your school year, for example 2026/2027. Attendance, fees,
 
 ## Creating a Session Year {#creating-session-year}
 
-1. Go to **System Settings → Session Year**
+1. Go to **Settings → System Settings → Session Year**
 2. Enter the name, start date and end date
 3. To copy your setup from an earlier year, select it under **Migrate Data From**
 4. Tick what you want to copy, check the review step and submit
@@ -30,7 +30,7 @@ A **session year** is your school year, for example 2026/2027. Attendance, fees,
 - Leave settings and staff payroll settings
 - Co-scholastic achievements
 
-Students are not copied. Move them with **Students → Promote students**.
+Students are not copied. Move them with **Academic management → Students → Promote students**.
 
 ---
 
@@ -51,7 +51,7 @@ Students are not copied. Move them with **Students → Promote students**.
 
 Use semesters if classes have different subjects or timetables in each part of the year. Many schools name them First Term, Second Term and Third Term.
 
-1. Go to **Academics → Semester**
+1. Go to **Academic management → Academics → Semester**
 2. Enter a name, start date and end date. The dates of two semesters must not overlap
 3. When you create a class, tick **Include Semesters**
 
@@ -82,7 +82,7 @@ Check the session year at the top of the page, and which one is the default.
 
 ### A Subject Is Missing in the New Year
 
-Subjects of a class are kept per year. Copy them when you create the year, or add them under **Academics → Class Subject**.
+Subjects of a class are kept per year. Copy them when you create the year, or add them under **Academic management → Academics → Class Subject**. Each subject needs a [syllabus](./teacher-subject-assignment.md#create-the-syllabus) first.
 
 ---
 

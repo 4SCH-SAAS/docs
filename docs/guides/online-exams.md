@@ -27,7 +27,7 @@ Teachers and School Admins do this work on the website. Students take the exam i
 
 ### Creating an Exam
 
-1. Go to **Online Exam → Manage Online Exam**
+1. Go to **Exam & performance → Online Exam → Manage Online Exam**
 2. Choose the class, one or more sections, and the subject
 3. Enter the title
 4. 4SCH fills in the **Exam Key**. You need it later for the students
@@ -73,7 +73,7 @@ Open **Result** from the exam's action menu to see the marks of every student.
 
 A question with more than one correct answer gives marks only when the student chose all correct answers and no wrong one.
 
-The rules that students must accept are under **System Settings → Online Exam Terms & Conditions**.
+The rules that students must accept are under **Settings → System Settings → Online Exam Terms & Conditions**.
 
 ---
 

@@ -18,7 +18,7 @@ It is for the **School Admin** and is available if your plan includes it.
 
 You need your own key from **Google Gemini** or **OpenAI**. Your school pays that company directly for what it uses.
 
-1. Go to **System Settings → AI Assistant**
+1. Go to **Settings → System Settings → AI Assistant**
 2. Choose the provider and paste your key
 3. Click **Test key**
 4. Choose a **Model**

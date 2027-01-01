@@ -14,13 +14,13 @@ Your school can have its own public website with 4SCH. You choose the design and
 
 ## Your Web Address
 
-The address is set under **System Settings → General Settings**, in the domain section. Use the default 4SCH address, or enter your own domain. For your own domain, your IT person must also point it to 4SCH. [Contact support](../support/contact-support.md) for the details.
+The address is set under **Settings → System Settings → General Settings**, in the domain section. Use the default 4SCH address, or enter your own domain. For your own domain, your IT person must also point it to 4SCH. [Contact support](../support/contact-support.md) for the details.
 
 ---
 
 ## Editing the Website
 
-Go to **Web Settings → Content**. The page works in steps. Save each step before you go to the next one.
+Go to **Settings → Web Settings → Content**. The page works in steps. Save each step before you go to the next one.
 
 | Step | What you edit |
 |---|---|
@@ -49,8 +49,8 @@ Changing the template changes only the design. Your content stays the same.
 |---|---|
 | Pictures at the top | **Communication & media → Sliders** |
 | Photo gallery | **Communication & media → Gallery** |
-| Questions and answers | **Web Settings → Faqs** |
-| Logo and school details | **System Settings → General Settings** |
+| Questions and answers | **Settings → Web Settings → Faqs** |
+| Logo and school details | **Settings → System Settings → General Settings** |
 | Privacy, terms and refund pages | **System Settings** |
 
 For the sliders, use pictures of **1920 × 1080** pixels and set the type to the website or to both.
@@ -59,10 +59,10 @@ For the sliders, use pictures of **1920 × 1080** pixels and set the type to the
 
 ## Applications and Messages
 
-- **Online admission** forms arrive under **Students → Admission Inquiries**
+- **Online admission** forms arrive under **Academic management → Students → Admission Inquiries**
 - Messages from the contact form arrive under **Contact Inquiry**
 
-To stop automatic spam, set up Google reCAPTCHA under **System Settings → Third party apis**.
+To stop automatic spam, set up Google reCAPTCHA under **Settings → System Settings → Third party apis**.
 
 ![The list of messages sent with the contact form of the school website](/img/guides/contact-inquiries.webp)
 

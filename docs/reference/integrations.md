@@ -12,11 +12,11 @@ You can connect 4SCH with these services. Your school needs its own account with
 
 | Service | Used for | Where to set it up |
 |---|---|---|
-| Paystack, Flutterwave, Stripe, Razorpay | Online school fees | **System Settings → Payment Settings** |
+| Paystack, Flutterwave, Stripe, Razorpay | Online school fees | **Settings → System Settings → Payment Settings** |
 | WhatsApp Business | Messages and reminders | [Reminders & WhatsApp](../guides/reminders-and-whatsapp.md) |
 | Google Gemini or OpenAI | Questions about your school | [AI Assistant](../guides/ai-assistant.md) |
-| Google reCAPTCHA | Protects the forms on your website | **System Settings → Third party apis** |
-| Firebase | Only for schools with their own app | **System Settings → Notification Settings** |
+| Google reCAPTCHA | Protects the forms on your website | **Settings → System Settings → Third party apis** |
+| Firebase | Only for schools with their own app | **Settings → System Settings → Notification Settings** |
 
 Email is sent by 4SCH, so schools don't need to connect a mail service.
 
@@ -28,7 +28,7 @@ The steps are the same for every provider.
 
 1. Open a business account with the provider and complete its checks
 2. In the provider's dashboard, find the **API keys**
-3. In 4SCH, go to **System Settings → Payment Settings** and choose the provider
+3. In 4SCH, go to **Settings → System Settings → Payment Settings** and choose the provider
 4. Set the status to **Enable** and paste the keys
 5. Copy the **Webhook URL** shown there and enter it in the provider's dashboard. Without it, payments can stay pending
 6. Choose your **Currency** and submit
@@ -56,7 +56,7 @@ Never send them by chat or email, and don't show them in a screenshot. If someon
 ## Google reCAPTCHA
 
 1. Create a **reCAPTCHA v2** key for your school website in Google's reCAPTCHA console
-2. Go to **System Settings → Third party apis**
+2. Go to **Settings → System Settings → Third party apis**
 3. Paste the site key and secret key, and submit
 
 ---

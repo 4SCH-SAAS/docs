@@ -16,11 +16,11 @@ The full guide is [Offline Exams](./offline-exams.md).
 
 | Task | Where |
 |---|---|
-| Set grades | **Offline Exam → Exam Grade** |
-| Create an exam | **Offline Exam → Manage Exam** |
+| Set grades | **Exam & performance → Offline Exam → Exam Grade** |
+| Create an exam | **Exam & performance → Offline Exam → Manage Exam** |
 | Add dates and marks | Exam action menu → **Timetable** |
 | Configure CA | Exam action menu → **Configure CAs** |
-| See missing marks | **Offline Exam → Track Exam Marks** |
+| See missing marks | **Exam & performance → Offline Exam → Track Exam Marks** |
 | Publish or unpublish | Exam action menu |
 | Compare results | **Reports → Exam reports** |
 
@@ -32,7 +32,7 @@ The full guide is [Offline Exams](./offline-exams.md).
 
 | Task | Website | Staff app |
 |---|---|---|
-| Enter marks | **Upload Exam Marks** | **Offline Exam → Exam Result** |
+| Enter marks | **Upload Exam Marks** | **Exam & performance → Offline Exam → Exam Result** |
 | Upload a file | **Bulk Upload Exam Marks** | Not available |
 
 - You can enter CA marks during the term, and exam marks after the last exam date has passed

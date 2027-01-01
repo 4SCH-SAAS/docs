@@ -14,7 +14,7 @@ Record what your school spends, such as electricity, repairs and supplies, and s
 
 ## Creating Categories
 
-1. Go to **Expense → Manage Category**
+1. Go to **Institutional finance → Expense → Manage Category**
 2. Enter a name, for example "Utilities" or "Maintenance"
 3. Click **Submit**
 
@@ -26,7 +26,7 @@ Create these once, and keep the list short. It makes reports easier to read. Cat
 
 ## Recording an Expense
 
-1. Go to **Expense → Manage Expense**
+1. Go to **Institutional finance → Expense → Manage Expense**
 2. Select the category
 3. Enter the title, amount and date. Add the reference number from the receipt if there is one
 4. Click **Submit**

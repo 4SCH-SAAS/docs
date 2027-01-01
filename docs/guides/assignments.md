@@ -14,7 +14,7 @@ Give homework online, collect the answers, and return them with points and feedb
 
 ## Creating an Assignment {#creating-an-assignment}
 
-1. On the website, go to **Assignment → Create Assignment**. In the staff app, go to **Student Assignment → Manage Assignment**
+1. On the website, go to **Exam & performance → Assignment → Create Assignment**. In the staff app, go to **Student Assignment → Manage Assignment**
 2. Choose the class, one or more class sections, and the subject
 3. Enter the name and the instructions
 4. Add files or a web address if students need them
@@ -37,7 +37,7 @@ Students open the assignment in the app or on the student website, attach files 
 
 ## Reviewing Submissions {#reviewing-submissions}
 
-1. Go to **Assignment Submission**. In the app, open the assignment first
+1. Go to **Exam & performance → Assignment → Assignment Submission**. In the app, open the assignment first
 2. Filter by class section and subject
 3. Open a submission and look at the files or the link
 4. Choose **Accept** or **Reject**

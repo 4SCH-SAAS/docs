@@ -83,12 +83,12 @@ The sign-in page of a demo school shows the admin's email address to every visit
 
 | Page | What it does |
 |---|---|
-| **Packages → Package** | Creates the plans. **Prepaid** has a fixed price and limits. **Postpaid** is charged per active student and staff member |
-| **Packages → Addons** | Sells one feature on its own. An addon ends together with the plan |
-| **Packages → Features** | Shows the permissions that belong to each feature |
-| **Subscription → Subscription** | Shows the plan of each school, and lets you change the current cycle |
-| **Subscription → Subscription Transaction** | Shows all payments |
-| **Subscription → Manual Payments & Cheques** | Lets you check payments made by bank transfer or cheque |
+| **Packages & Subscription → Package** | Creates the plans. **Prepaid** has a fixed price and limits. **Postpaid** is charged per active student and staff member |
+| **Packages & Subscription → Addons** | Sells one feature on its own. An addon ends together with the plan |
+| **Features**, at `/features` (not in the menu) | Shows the permissions that belong to each feature |
+| **Packages & Subscription → Subscription** | Shows the plan of each school, and lets you change the current cycle |
+| **Packages & Subscription → Subscription Transaction** | Shows all payments |
+| **Packages & Subscription → Manual Payments & Cheques** | Lets you check payments made by bank transfer or cheque |
 
 Only **published** packages are shown to schools. Drag the rows and click **Update Rank** to change their order.
 
