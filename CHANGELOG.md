@@ -28,6 +28,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ### Changed
 
+- Guides: class teachers add and correct attendance; the School Admin views it. Moving students and deleting a student are explained.
 - Guides: the import guide now says that people added from a file start as inactive, and how to activate them.
 - Guides: videos have a clear play button, and their picture stays until the video plays.
 - Guides: attendance steps now say that every student starts as Present on a new day.

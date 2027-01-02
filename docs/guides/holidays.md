@@ -36,7 +36,7 @@ The date must be inside the current session year.
 | **Staff attendance** | You can't add a holiday on a date that already has staff attendance |
 | **QR attendance** | A holiday is not counted as an absence |
 
-For a holiday in only one class section, open **Add Attendance** for that section and tick **Holiday**.
+For a holiday in only one class section, its class teacher opens **Add Attendance** and ticks **Holiday**.
 
 Your weekly days off, such as Saturday and Sunday, are not holidays. Set them under **Settings → System Settings → Leave Settings**.
 
