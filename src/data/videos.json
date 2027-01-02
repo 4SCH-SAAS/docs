@@ -7,6 +7,14 @@
     "published": "2027-01-01T00:56:07Z",
     "guide": "/guides/accountant-guide/"
   },
+  "print-06": {
+    "youtubeId": "RsER8K2V5bM",
+    "title": "How Importing a File Works",
+    "description": "Import data from Excel or Google Sheets into 4SCH: the template, the rules for the file, the CSV format and the last step many people miss.",
+    "seconds": 117,
+    "published": "2027-01-02T10:58:12Z",
+    "guide": "/reference/data-import-export/"
+  },
   "setup-01": {
     "youtubeId": "GKNLiGur3a0",
     "title": "A Tour of Your Dashboard",
@@ -70,6 +78,30 @@
     "seconds": 63,
     "published": "2027-01-01T18:34:49Z",
     "guide": "/guides/teacher-subject-assignment/"
+  },
+  "staff-01": {
+    "youtubeId": "c6HyiAOQELg",
+    "title": "Add a Teacher",
+    "description": "How to add a teacher in 4SCH: sign-in email, personal details, salary, staff shift and the status that lets the teacher start.",
+    "seconds": 95,
+    "published": "2027-01-02T10:58:08Z",
+    "guide": "/guides/school-admin/"
+  },
+  "staff-03": {
+    "youtubeId": "CRlkUG8erGU",
+    "title": "Create a Role and Choose Its Permissions",
+    "description": "Create staff roles in 4SCH and choose the permissions, so that each person sees only the pages they need for their job.",
+    "seconds": 92,
+    "published": "2027-01-02T10:58:05Z",
+    "guide": "/reference/roles-permissions/"
+  },
+  "staff-04": {
+    "youtubeId": "yROMsxGTsOw",
+    "title": "Add Staff, One by One or From a File",
+    "description": "Add school staff in 4SCH one by one or from a file, give them a role, and activate them so that they can sign in.",
+    "seconds": 111,
+    "published": "2027-01-02T10:58:10Z",
+    "guide": "/guides/school-admin/"
   },
   "start-01": {
     "youtubeId": "_e0UZLoucR8",

@@ -15,11 +15,18 @@ Add many students, teachers, staff, marks or questions from a file, and export l
 
 ## How Every Import Works
 
+<Video id="print-06" />
+
 1. Open the import page
 2. Click **Download Dummy File**. This is the template
 3. Open it in Excel or Google Sheets. Delete the example row and enter your data
 4. Save it as **CSV**. Other formats are refused
 5. Upload the CSV file and submit
+6. For students, teachers and staff: open their list, click **Inactive**, tick the people, click **Active** and confirm
+
+:::note People from a file start as inactive
+They can sign in only after you activate them. Active people count in your subscription.
+:::
 
 :::caution Rules for the file
 Don't rename, move or delete columns. Write dates as day-month-year, for example 15-08-2014. Try with two or three rows first.
