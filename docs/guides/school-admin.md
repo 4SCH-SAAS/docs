@@ -78,13 +78,13 @@ See [Session Year Setup](./session-year-calendar-setup.md) and [Teacher Subject 
 |---|---|
 | **Students Admission** | Adds one student with their guardian. If the guardian already has a child in the school, search for their email so that both children are in one account |
 | **Admission Inquiries** | Shows applications from your school website. Accept or reject them and assign a class section |
-| **Student Details** | Lists, edits, activates and deactivates students |
+| **Student Details** | Lists, edits, activates and deactivates students. When a student leaves, choose **Inactive**. **Delete** removes the student with all marks, attendance and payments for good |
 | **Add Bulk Data** | Adds many students from a file. See [Data Import & Export](../reference/data-import-export.md) |
 | **Guardian** | Lists and edits guardians |
 | **Assign Roll Number** | Numbers the students of a section by first or last name |
 | **Upload Profile Images** | Adds pictures for many students and guardians on one page |
 | **Assign Elective Subject** | Chooses elective subjects for students |
-| **Transfer student** | Moves a student to another section in the current session year |
+| **Transfer student** | Moves students to another section in the current session year. Each one gets the next roll number there. Elective subjects stay when the class is the same; in a different class, choose them again |
 | **Promote students** | Moves students to their next class and session year |
 | **Students reset password** | Lists students who asked for a new password |
 
@@ -130,7 +130,7 @@ When someone leaves, **deactivate** the account. This keeps their records. New u
 
 - **Timetable**: build it by hand or let 4SCH do it. See [Automatic Timetable](./timetable.md)
 - **Online Class**: see [Online Classes](./online-classes.md)
-- **Attendance**: **Add Attendance**, **View Attendance** and **Month Wise**. See [Attendance Reports](./attendance-reports.md)
+- **Attendance**: **View Attendance** and **Month Wise**. Class teachers add and correct attendance. See [Attendance Reports](./attendance-reports.md)
 - **Student Entry & Exit**: see [gate scanning](./student-entry-exit.md)
 - **Student Leave**: see [Student Leave](./student-leave.md)
 - **Holiday**: see [Holidays](./holidays.md)

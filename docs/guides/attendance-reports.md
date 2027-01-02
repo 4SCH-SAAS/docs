@@ -86,7 +86,7 @@ The class teacher has not submitted attendance for that day.
 
 ### The Attendance Is Wrong
 
-The class teacher or School Admin can open **Add Attendance** for the same date, correct it and submit again.
+The class teacher opens **Add Attendance** for the same date, corrects it and submits again. The School Admin can view attendance, but not change it.
 
 ### I See Only Some Class Sections
 

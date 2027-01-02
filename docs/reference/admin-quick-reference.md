@@ -32,7 +32,7 @@ Print this page and keep it on your desk. The full guide is the [School Admin Gu
 | Create the syllabus of a class | **Academic management → Academics → Syllabus** |
 | Give a class its subjects | **Academic management → Academics → Class Subject** |
 | Choose class teachers | **Academic management → Academics → Class Section & Teachers** |
-| Take or correct attendance | **Schedule & attendance → Attendance → Add Attendance** |
+| View attendance | **Schedule & attendance → Attendance → View Attendance** |
 | Decide staff leave | **Personnel management → Staff Leave → Staff Leave** |
 | Decide student leave | **Schedule & attendance → Student Leave** |
 | Add a holiday | **Schedule & attendance → Holiday** |
