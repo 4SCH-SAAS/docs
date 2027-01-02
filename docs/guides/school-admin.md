@@ -104,6 +104,10 @@ After you accept an application, open **Student Details** and activate the stude
 - **Personnel management → Staff Management → Staff** adds other staff and gives them a role
 - **Personnel management → Staff Management → Role & Permission** decides what each role can see and do. See [Roles & Permissions](../reference/roles-permissions.md)
 
+<Video id="staff-01" />
+
+<Video id="staff-04" />
+
 You can set each person's salary, allowances, deductions and staff shift on their form.
 
 When someone leaves, **deactivate** the account. This keeps their records. New users get their sign-in details by email. Ask everyone to change the first password.

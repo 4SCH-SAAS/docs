@@ -29,6 +29,8 @@ Roles such as **Accountant** or **Librarian** are created by your school.
 
 ## Creating a Role
 
+<Video id="staff-03" />
+
 1. Go to **Personnel management → Staff Management → Role & Permission**
 2. Click **Create New Role**
 3. Enter a name

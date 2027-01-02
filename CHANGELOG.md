@@ -18,6 +18,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ### Added
 
+- Guides: the videos about roles and permissions, adding a teacher, adding staff and importing a file.
 - Guides: the video "What Is 4SCH?" on the first page, and the videos about class sections, school subjects, the subjects of a class and its teachers.
 - Guides: the page "Learn 4SCH by Video", with the videos for each role in the order to watch them, and the videos about setting up a school.
 - Guides: the first four videos, on the pages for the dashboard, student admission, creating a fee and class attendance.
@@ -27,6 +28,7 @@ The short version for users is [What's New](https://docs.4sch.com/changelog/).
 
 ### Changed
 
+- Guides: the import guide now says that people added from a file start as inactive, and how to activate them.
 - Guides: videos have a clear play button, and their picture stays until the video plays.
 - Guides: attendance steps now say that every student starts as Present on a new day.
 - Emails use more of the screen on phones.
